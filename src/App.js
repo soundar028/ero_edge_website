@@ -1,20 +1,22 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import index from "./pages/index";
-import blogs from './pages/blogs';
-import index_3 from './pages/index_3';
-import index_4 from './pages/index_4';
-import './App.css';
+import Index_1 from './pages/Index';
+import Index_2 from './pages/Index_2';
+import Index_3 from './pages/Index_3';
+import Index_4 from './pages/Index_4';
 
 function App() {
   return (
-    <BrowserRouter>
-    <Routes>
-      <Route index element = {index}/>
-      <Route path="/blogs" element= {blogs}/>
-      <Route path="/index_3" element= {index_3}/>
-      <Route path="/index_4" element= {index_4}/>
-    </Routes>
-    </BrowserRouter>
+    <div>
+      <BrowserRouter>
+        <Routes>
+          <Route index element={<Index_1 />} />
+          <Route path="/Index_2" element={<Index_2 />} />
+          <Route path="/Index_3" element={<Index_3 />} />
+          <Route path="/Index_4" element={<Index_4 />} />
+        </Routes>
+      </BrowserRouter>
+    </div>
+
   );
 }
 
