@@ -1,22 +1,20 @@
 import React from "react";
-import { Link } from 'react-router-dom';
 
 
 function Index() {
     return (
-        <div>
+        <div>    {/* <!--====== Start Preloader ======--> */}
 
-            {/* <!--====== Start Preloader ======--> */}
+            {/* <div id="preloader">
+          <div id="loading-center">
+            <div id="object"></div>
+          </div>
+        </div> */}
+            {/* 
+              <!--====== End Preloader ======--> */}
 
-            <div id="preloader">
-                <div id="loading-center">
-                    <div id="object"></div>
-                </div>
-            </div>
 
-            {/* <!--====== End Preloader ======-->
-
-    <!--====== Start Header ======--> */}
+            {/* <!--====== Start Header ======--> */}
 
             <header className="template-header absolute-header navbar-left header-gradient-bg sticky-header">
                 <div className="container-fluid container-1450">
@@ -30,9 +28,9 @@ function Index() {
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <a href="index.html" className="active">Home</a>
+                                        <a href="Index.js" className="active">Home</a>
                                         <ul className="submenu">
-                                            <li><a href="index.html">SEO Agency</a></li>
+                                            <li><a href="Index.js">SEO Agency</a></li>
                                             <li><a href="index-2.html">Digital Agency</a></li>
                                             <li><a href="index-3.html">Marketing Agency</a></li>
                                             <li><a href="index-4.html">Digital Agency Dark</a></li>
