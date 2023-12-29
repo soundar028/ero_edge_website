@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 
 function Index() {
@@ -21,55 +22,55 @@ function Index() {
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <a href="index.html">
+                                <Link to="/Index">
                                     <img src="assets/img/logo.png" alt="Tilke" />
-                                </a>
+                                </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <a href="Index.js" className="active">Home</a>
+                                        <Link to="/Index" className="active">Home</Link>
                                         <ul className="submenu">
-                                            <li><a href="Index.js">SEO Agency</a></li>
-                                            <li><a href="index-2.html">Digital Agency</a></li>
-                                            <li><a href="index-3.html">Marketing Agency</a></li>
-                                            <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                            <li><Link to="/Index">SEO Agency</Link></li>
+                                            <li><Link to="/Index_2">Digital Agency</Link></li>
+                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="marketing-services.html">Services</a>
+                                        <Link to="/Marketing_services">Services</Link>
                                         <ul className="submenu">
-                                            <li><a href="marketing-services.html">Marketing Services</a></li>
-                                            <li><a href="agency-services.html">Agency Services</a></li>
-                                            <li><a href="service-details.html">Services Details</a></li>
+                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                            <li><Link to="/Agency_services">Agency Services</Link></li>
+                                            <li><Link to="/Service_details">Services Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="portfolio.html">Works</a>
+                                        <Link to="/Portfolio">Works</Link>
                                         <ul className="submenu">
-                                            <li><a href="portfolio.html">Works One</a></li>
-                                            <li><a href="portfolio-2.html">Works Two</a></li>
-                                            <li><a href="portfolio-details.html">Works Details</a></li>
+                                            <li><Link to="/Portfolio">Works One</Link></li>
+                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="blog-standard.html">Blog</a>
+                                        <Link to="/Blog_standard">Blog</Link>
                                         <ul className="submenu">
-                                            <li><a href="blog-standard.html">Blog Standard</a></li>
-                                            <li><a href="blog-details.html">Blog Details</a></li>
+                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                            <li><Link to="/Blog_details">Blog Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="#">Pages</a>
+                                        <Link to="#">Pages</Link>
                                         <ul className="submenu">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="contact.html">Contact</a></li>
-                                            <li><a href="pricing.html">Pricing</a></li>
-                                            <li><a href="faq.html">Faq</a></li>
-                                            <li><a href="team.html">Our Team</a></li>
-                                            <li><a href="team-details.html">Team Details</a></li>
-                                            <li><a href="shop.html">Shop</a></li>
-                                            <li><a href="shop-details.html">Shop Details</a></li>
+                                            <li><Link to="/About">About Us</Link></li>
+                                            <li><Link to="/Contact">Contact</Link></li>
+                                            <li><Link to="/Pricing">Pricing</Link></li>
+                                            <li><Link to="/Faq">Faq</Link></li>
+                                            <li><Link to="/Team">Our Team</Link></li>
+                                            <li><Link to="/Team_details">Team Details</Link></li>
+                                            <li><Link to="/Shop">Shop</Link></li>
+                                            <li><Link to="/Shop_details">Shop Details</Link></li>
                                         </ul>
                                     </li>
                                 </ul>
@@ -78,14 +79,14 @@ function Index() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-md-block">
-                                    <a href="#" className="template-btn bordered-btn">
+                                    <Link to="#" className="template-btn bordered-btn">
                                         Sign In
                                         <i className="far fa-long-arrow-right"></i>
-                                    </a>
-                                    <a href="#" className="template-btn">
+                                    </Link>
+                                    <Link to="#" className="template-btn">
                                         Let’s Talk
                                         <i className="far fa-long-arrow-right"></i>
-                                    </a>
+                                    </Link>
                                 </li>
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
@@ -110,55 +111,55 @@ function Index() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <a href="index.html" className="active">Home</a>
+                                    <Link to="/Index" className="active">Home</Link>
                                     <ul className="submenu">
-                                        <li><a href="index.html">SEO Agency</a></li>
-                                        <li><a href="index-2.html">Digital Agency</a></li>
-                                        <li><a href="index-3.html">Marketing Agency</a></li>
-                                        <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                        <li><Link to="/Index">SEO Agency</Link></li>
+                                        <li><Link to="/Index_2">Digital Agency</Link></li>
+                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="marketing-services.html">Services</a>
+                                    <Link to="/Marketing_services">Services</Link>
                                     <ul className="submenu">
-                                        <li><a href="marketing-services.html">Marketing Services</a></li>
-                                        <li><a href="agency-services.html">Agency Services</a></li>
-                                        <li><a href="service-details.html">Services Details</a></li>
+                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                        <li><Link to="/Agency_services">Agency Services</Link></li>
+                                        <li><Link to="/Service_details">Services Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="portfolio.html">Works</a>
+                                    <Link to="/Portfolio">Works</Link>
                                     <ul className="submenu">
-                                        <li><a href="portfolio.html">Works One</a></li>
-                                        <li><a href="portfolio-2.html">Works Two</a></li>
-                                        <li><a href="portfolio-details.html">Works Details</a></li>
+                                        <li><Link to="/Portfolio">Works One</Link></li>
+                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="blog-standard.html">Blog</a>
+                                    <Link to="/Blog_standard">Blog</Link>
                                     <ul className="submenu">
-                                        <li><a href="blog-standard.html">Blog Standard</a></li>
-                                        <li><a href="blog-details.html">Blog Details</a></li>
+                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                        <li><Link to="/Blog_details">Blog Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="#">Pages</a>
+                                    <Link to="#">Pages</Link>
                                     <ul className="submenu">
-                                        <li><a href="about.html">About Us</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
-                                        <li><a href="pricing.html">Pricing</a></li>
-                                        <li><a href="faq.html">Faq</a></li>
-                                        <li><a href="team.html">Our Team</a></li>
-                                        <li><a href="team-details.html">Team Details</a></li>
-                                        <li><a href="shop.html">Shop</a></li>
-                                        <li><a href="shop-details.html">Shop Details</a></li>
+                                        <li><Link to="/About">About Us</Link></li>
+                                        <li><Link to="/Contact">Contact</Link></li>
+                                        <li><Link to="/Pricing">Pricing</Link></li>
+                                        <li><Link to="/Faq">Faq</Link></li>
+                                        <li><Link to="/Team">Our Team</Link></li>
+                                        <li><Link to="/Team_details">Team Details</Link></li>
+                                        <li><Link to="/Shop">Shop</Link></li>
+                                        <li><Link to="/Shop_details">Shop Details</Link></li>
                                     </ul>
                                 </li>
                             </ul>
                         </nav>
-                        <a href="#" className="panel-close">
+                        <Link to="#" className="panel-close">
                             <i className="fal fa-times"></i>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </header>
@@ -175,9 +176,9 @@ function Index() {
                                 <h1 className="hero-title wow fadeInDown" data-wow-delay="0.3s">
                                     Best SEO  Optimization Agency
                                 </h1>
-                                <a href="#" className="template-btn wow fadeInUp" data-wow-delay="0.4s">
+                                <Link to="#" className="template-btn wow fadeInUp" data-wow-delay="0.4s">
                                     Let’s Talk About SEO <i className="far fa-long-arrow-right"></i>
-                                </a>
+                                </Link>
                                 <p className="wow fadeInUp" data-wow-delay="0.5s">
                                     Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur
                                 </p>
@@ -199,7 +200,7 @@ function Index() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">
                             <div className="about-img content-mb-md-50 wow fadeInUp">
-                                <img src="assets/img/illustrations/about-illustration.png" alt="Image" className="animate-float-bob-y" />
+                                <img src="assets/img/illustrations/about-illustration.png" alt="about-illustration" className="animate-float-bob-y" />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-8">
@@ -216,7 +217,7 @@ function Index() {
                                     </div>
                                 </div>
 
-                                <a href="#" className="template-btn btn-hover-white-bg">Learn More Us <i className="far fa-long-arrow-right"></i></a>
+                                <Link to="#" className="template-btn btn-hover-white-bg">Learn More Us <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -250,7 +251,7 @@ function Index() {
                                         <div className="icon">
                                             <i className="flaticon-analysis"></i>
                                         </div>
-                                        <h4 className="title"><a href="service-details.html">Data Analysis</a></h4>
+                                        <h4 className="title"><Link to="/Service_details">Data Analysis</Link></h4>
                                         <p>Quis autem reprehenderit quiinea volup tate</p>
                                     </div>
                                 </div>
@@ -259,7 +260,7 @@ function Index() {
                                         <div className="icon">
                                             <i className="flaticon-seo"></i>
                                         </div>
-                                        <h4 className="title"><a href="service-details.html">Optimization</a></h4>
+                                        <h4 className="title"><Link to="/Service_details">Optimization</Link></h4>
                                         <p>Quis autem reprehenderit quiinea volup tate</p>
                                     </div>
                                 </div>
@@ -268,7 +269,7 @@ function Index() {
                                         <div className="icon">
                                             <i className="flaticon-startup"></i>
                                         </div>
-                                        <h4 className="title"><a href="service-details.html">Marketing</a></h4>
+                                        <h4 className="title"><Link to="/Service_details">Marketing</Link></h4>
                                         <p>Quis autem reprehenderit quiinea volup tate</p>
                                     </div>
                                 </div>
@@ -277,7 +278,7 @@ function Index() {
                                         <div className="icon">
                                             <i className="flaticon-analytics"></i>
                                         </div>
-                                        <h4 className="title"><a href="service-details.html">Development</a></h4>
+                                        <h4 className="title"><Link to="/Service_details">Development</Link></h4>
                                         <p>Quis autem reprehenderit quiinea volup tate</p>
                                     </div>
                                 </div>
@@ -285,7 +286,7 @@ function Index() {
                         </div>
                         <div className="col-lg-6 col-md-8 wow fadeInRight">
                             <div className="service-img text-center text-lg-right pl-xl-3 content-mt-md-50">
-                                <img src="assets/img/illustrations/service-illustration.png" alt="Image" className="animate-float-bob-y" />
+                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-y" />
                             </div>
                         </div>
                     </div>
@@ -358,52 +359,52 @@ function Index() {
                         <div className="col-lg-3 col-sm-6">
                             <div className="portfolio-items-one mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/01.jpg" alt="Image" />
+                                    <img src="assets/img/portfolio/01.jpg" alt="portfolio-1" />
                                 </div>
                                 <div className="portfolio-content">
                                     <div className="categories">
-                                        <a href="#">Marketing Strategy</a>
+                                        <Link to="#">Marketing Strategy</Link>
                                     </div>
-                                    <h4 className="title"><a href="#">SEO Marketing Ideas</a></h4>
+                                    <h4 className="title"><Link to="#">SEO Marketing Ideas</Link></h4>
                                 </div>
                             </div>
                         </div>
                         <div className="col-lg-3 col-sm-6">
                             <div className="portfolio-items-one mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/02.jpg" alt="Image" />
+                                    <img src="assets/img/portfolio/02.jpg" alt="portfolio-2" />
                                 </div>
                                 <div className="portfolio-content">
                                     <div className="categories">
-                                        <a href="#">Business Planning</a>
+                                        <Link to="#">Business Planning</Link>
                                     </div>
-                                    <h4 className="title"><a href="#">Strategy For Business</a></h4>
+                                    <h4 className="title"><Link to="#">Strategy For Business</Link></h4>
                                 </div>
                             </div>
                         </div>
                         <div className="col-lg-3 col-sm-6">
                             <div className="portfolio-items-one mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/03.jpg" alt="Image" />
+                                    <img src="assets/img/portfolio/03.jpg" alt="portfolio-3" />
                                 </div>
                                 <div className="portfolio-content">
                                     <div className="categories">
-                                        <a href="#">Marketing Strategy</a>
+                                        <Link to="#">Marketing Strategy</Link>
                                     </div>
-                                    <h4 className="title"><a href="#">Social Media Marketing</a></h4>
+                                    <h4 className="title"><Link to="#">Social Media Marketing</Link></h4>
                                 </div>
                             </div>
                         </div>
                         <div className="col-lg-3 col-sm-6">
                             <div className="portfolio-items-one mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/04.jpg" alt="Image" />
+                                    <img src="assets/img/portfolio/04.jpg" alt="portfolio-4" />
                                 </div>
                                 <div className="portfolio-content">
                                     <div className="categories">
-                                        <a href="#">SEO Optimizations</a>
+                                        <Link to="#">SEO Optimizations</Link>
                                     </div>
-                                    <h4 className="title"><a href="#">Products Engineering</a></h4>
+                                    <h4 className="title"><Link to="#">Products Engineering</Link></h4>
                                 </div>
                             </div>
                         </div>
@@ -593,10 +594,10 @@ function Index() {
                         <div className="post-bordered-item">
                             <div className="latest-post-box mt-40">
                                 <h4 className="post-title">
-                                    <a href="#">Guide To Newly Suppored Modern CSS Pseudo</a>
+                                    <Link to="#">Guide To Newly Suppored Modern CSS Pseudo</Link>
                                 </h4>
                                 <div className="post-meta">
-                                    <a href="#"><i className="far fa-calculator"></i>25 September 2021</a>
+                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
                                 </div>
                                 <div className="post-thumb">
                                     <img src="assets/img/latest-post/01.jpg" alt="" />
@@ -605,17 +606,17 @@ function Index() {
                                     <p>
                                         Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
                                     </p>
-                                    <a href="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></a>
+                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
                                 </div>
                             </div>
                         </div>
                         <div className="post-bordered-item">
                             <div className="latest-post-box mt-40">
                                 <h4 className="post-title">
-                                    <a href="#">Deep Dive Into Eleventy Static Site Generator</a>
+                                    <Link to="#">Deep Dive Into Eleventy Static Site Generator</Link>
                                 </h4>
                                 <div className="post-meta">
-                                    <a href="#"><i className="far fa-calculator"></i>25 September 2021</a>
+                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
                                 </div>
                                 <div className="post-thumb">
                                     <img src="assets/img/latest-post/02.jpg" alt="" />
@@ -624,17 +625,17 @@ function Index() {
                                     <p>
                                         Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
                                     </p>
-                                    <a href="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></a>
+                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
                                 </div>
                             </div>
                         </div>
                         <div className="post-bordered-item">
                             <div className="latest-post-box mt-40">
                                 <h4 className="post-title">
-                                    <a href="#">Context And Variables In Hugo Site Generator</a>
+                                    <Link to="#">Context And Variables In Hugo Site Generator</Link>
                                 </h4>
                                 <div className="post-meta">
-                                    <a href="#"><i className="far fa-calculator"></i>25 September 2021</a>
+                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
                                 </div>
                                 <div className="post-thumb">
                                     <img src="assets/img/latest-post/03.jpg" alt="" />
@@ -643,7 +644,7 @@ function Index() {
                                     <p>
                                         Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
                                     </p>
-                                    <a href="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></a>
+                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
                                 </div>
                             </div>
                         </div>
@@ -660,7 +661,7 @@ function Index() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
                             <div className="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="Image" />
+                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" />
                             </div>
                         </div>
                         <div className="col-lg-7 col-md-10">
@@ -669,7 +670,7 @@ function Index() {
                                 <p className="subtitle">25 Years Of Experience We Provide SEO Services</p>
 
                                 <p className="cta-note">Get Every Single Updates</p>
-                                <a href="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></a>
+                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -699,14 +700,14 @@ function Index() {
                                     <div className="contact-content">
                                         <div className="phone-number">
                                             <span>Phone Number</span>
-                                            <a href="tel:+01234567899">
+                                            <Link to="tel:+01234567899">
                                                 <i className="far fa-phone"></i>
                                                 +012 (345) 678 99
-                                            </a>
+                                            </Link>
                                         </div>
                                         <p>
                                             55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <a href="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</a>
+                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
                                         </p>
                                         <img src="assets/img/logo.png" alt="Tilke" />
                                     </div>
@@ -716,12 +717,12 @@ function Index() {
                                 <div className="widget nav-widget pl-lg-4">
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
-                                        <li><a href="#">SEO Optimization</a></li>
-                                        <li><a href="#">Digital Marketing</a></li>
-                                        <li><a href="#">IT Consulting</a></li>
-                                        <li><a href="#">Product Design</a></li>
-                                        <li><a href="#">Web Development</a></li>
-                                        <li><a href="#">Email Marketing</a></li>
+                                        <li><Link to="#">SEO Optimization</Link></li>
+                                        <li><Link to="#">Digital Marketing</Link></li>
+                                        <li><Link tof="#">IT Consulting</Link></li>
+                                        <li><Link to="#">Product Design</Link></li>
+                                        <li><Link to="#">Web Development</Link></li>
+                                        <li><Link to="#">Email Marketing</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -729,12 +730,12 @@ function Index() {
                                 <div className="widget nav-widget">
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
-                                        <li><a href="#">About Us</a></li>
-                                        <li><a href="#">Privacy & Policy</a></li>
-                                        <li><a href="#">Need a Career?</a></li>
-                                        <li><a href="#">Online Support</a></li>
-                                        <li><a href="#">Faqs</a></li>
-                                        <li><a href="#">Team Member</a></li>
+                                        <li><Link to="#">About Us</Link></li>
+                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="#">Need a Career?</Link></li>
+                                        <li><Link to="#">Online Support</Link></li>
+                                        <li><Link to="#">Faqs</Link></li>
+                                        <li><Link to="#">Team Member</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -752,17 +753,17 @@ function Index() {
                                     </div>
                                     <ul className="social-links">
                                         <li><span>Follow</span></li>
-                                        <li><a href="#"><i className="fab fa-facebook-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-twitter-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-behance-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-linkedin"></i></a></li>
+                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2021 All Right Reserve, Share By <a href="https://nullphpscript.com">Nulled PHP Scripts</a>
+                        Copyright @ 2021 All Right Reserve, Share By <Link to="https://nullphpscript.com">Nulled PHP Scripts</Link>
                     </div>
                 </div>
             </footer>

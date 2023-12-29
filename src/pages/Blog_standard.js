@@ -1,4 +1,5 @@
-
+import React from "react";
+import { Link } from "react-router-dom";
 
 
 
@@ -24,55 +25,55 @@ function Blog_standard() {
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <a href="index.html">
+                                <Link to="/Index">
                                     <img src="assets/img/logo.png" alt="Tilke" />
-                                </a>
+                                </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <a href="index.html">Home</a>
+                                        <Link to="/Index">Home</Link>
                                         <ul className="submenu">
-                                            <li><a href="index.html">SEO Agency</a></li>
-                                            <li><a href="index-2.html">Digital Agency</a></li>
-                                            <li><a href="index-3.html">Marketing Agency</a></li>
-                                            <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                            <li><Link to="/Index">SEO Agency</Link></li>
+                                            <li><Link to="/Index_2">Digital Agency</Link></li>
+                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="marketing-services.html">Services</a>
+                                        <Link to="/Marketing_services">Services</Link>
                                         <ul className="submenu">
-                                            <li><a href="marketing-services.html">Marketing Services</a></li>
-                                            <li><a href="agency-services.html">Agency Services</a></li>
-                                            <li><a href="service-details.html">Services Details</a></li>
+                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                            <li><Link to="/Agency_services">Agency Services</Link></li>
+                                            <li><Link to="/Service_details">Services Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="portfolio.html">Works</a>
+                                        <Link to="/Portfolio">Works</Link>
                                         <ul className="submenu">
-                                            <li><a href="portfolio.html">Works One</a></li>
-                                            <li><a href="portfolio-2.html">Works Two</a></li>
-                                            <li><a href="portfolio-details.html">Works Details</a></li>
+                                            <li><Link to="/Portfolio">Works One</Link></li>
+                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="blog-standard.html" className="active">Blog</a>
+                                        <Link to="/Blog_standard" className="active">Blog</Link>
                                         <ul className="submenu">
-                                            <li><a href="blog-standard.html">Blog Standard</a></li>
-                                            <li><a href="blog-details.html">Blog Details</a></li>
+                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                            <li><Link to="/Blog_details">Blog Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="#">Pages</a>
+                                        <Link to="#">Pages</Link>
                                         <ul className="submenu">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="contact.html">Contact</a></li>
-                                            <li><a href="pricing.html">Pricing</a></li>
-                                            <li><a href="faq.html">Faq</a></li>
-                                            <li><a href="team.html">Our Team</a></li>
-                                            <li><a href="team-details.html">Team Details</a></li>
-                                            <li><a href="shop.html">Shop</a></li>
-                                            <li><a href="shop-details.html">Shop Details</a></li>
+                                            <li><Link to="/About">About Us</Link></li>
+                                            <li><Link to="/Contact">Contact</Link></li>
+                                            <li><Link to="/Pricing">Pricing</Link></li>
+                                            <li><Link to="/Faq">Faq</Link></li>
+                                            <li><Link to="/Team">Our Team</Link></li>
+                                            <li><Link to="/Team_details">Team Details</Link></li>
+                                            <li><Link to="/Shop">Shop</Link></li>
+                                            <li><Link to="/Shop_details">Shop Details</Link></li>
                                         </ul>
                                     </li>
                                 </ul>
@@ -81,10 +82,10 @@ function Blog_standard() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <a href="#" className="template-btn">
+                                    <Link to="#" className="template-btn">
                                         Let’s Talk
                                         <i className="far fa-long-arrow-right"></i>
-                                    </a>
+                                    </Link>
                                 </li>
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
@@ -107,55 +108,55 @@ function Blog_standard() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <a href="index.html">Home</a>
+                                    <Link to="/Index" className="active">Home</Link>
                                     <ul className="submenu">
-                                        <li><a href="index.html">SEO Agency</a></li>
-                                        <li><a href="index-2.html">Digital Agency</a></li>
-                                        <li><a href="index-3.html">Marketing Agency</a></li>
-                                        <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                        <li><Link to="/Index">SEO Agency</Link></li>
+                                        <li><Link to="/Index_2">Digital Agency</Link></li>
+                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="marketing-services.html">Services</a>
+                                    <Link to="/Marketing_services">Services</Link>
                                     <ul className="submenu">
-                                        <li><a href="marketing-services.html">Marketing Services</a></li>
-                                        <li><a href="agency-services.html">Agency Services</a></li>
-                                        <li><a href="service-details.html">Services Details</a></li>
+                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                        <li><Link to="/Agency_services">Agency Services</Link></li>
+                                        <li><Link to="/Service_details">Services Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="portfolio.html">Works</a>
+                                    <Link to="/Portfolio">Works</Link>
                                     <ul className="submenu">
-                                        <li><a href="portfolio.html">Works One</a></li>
-                                        <li><a href="portfolio-2.html">Works Two</a></li>
-                                        <li><a href="portfolio-details.html">Works Details</a></li>
+                                        <li><Link to="/Portfolio">Works One</Link></li>
+                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="blog-standard.html" className="active">Blog</a>
+                                    <Link to="/Blog_standard" className="active">Blog</Link>
                                     <ul className="submenu">
-                                        <li><a href="blog-standard.html">Blog Standard</a></li>
-                                        <li><a href="blog-details.html">Blog Details</a></li>
+                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                        <li><Link to="/Blog_details">Blog Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="#">Pages</a>
+                                    <Link to="#">Pages</Link>
                                     <ul className="submenu">
-                                        <li><a href="about.html">About Us</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
-                                        <li><a href="pricing.html">Pricing</a></li>
-                                        <li><a href="faq.html">Faq</a></li>
-                                        <li><a href="team.html">Our Team</a></li>
-                                        <li><a href="team-details.html">Team Details</a></li>
-                                        <li><a href="shop.html">Shop</a></li>
-                                        <li><a href="shop-details.html">Shop Details</a></li>
+                                        <li><Link to="/About">About Us</Link></li>
+                                        <li><Link to="/Contact">Contact</Link></li>
+                                        <li><Link to="/Pricing">Pricing</Link></li>
+                                        <li><Link to="/Faq">Faq</Link></li>
+                                        <li><Link to="/Team">Our Team</Link></li>
+                                        <li><Link to="/Team_details">Team Details</Link></li>
+                                        <li><Link to="/Shop">Shop</Link></li>
+                                        <li><Link to="/Shop_details">Shop Details</Link></li>
                                     </ul>
                                 </li>
                             </ul>
                         </nav>
-                        <a href="#" className="panel-close">
+                        <Link to="#" className="panel-close">
                             <i className="fal fa-times"></i>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </header>
@@ -170,7 +171,7 @@ function Blog_standard() {
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
-                                <li><a href="index.html">Home</a></li>
+                                <li><Link to="/Index">Home</Link></li>
                                 <li>Blog</li>
                             </ul>
                         </div>
@@ -187,126 +188,126 @@ function Blog_standard() {
                             <div className="blog-post-loop pr-xl-5">
                                 <div className="single-blog-post">
                                     <div className="post-thumbnail">
-                                        <img src="assets/img/blog/01.jpg" alt="Image" />
+                                        <img src="assets/img/blog/01.jpg" alt="blog-01" />
                                     </div>
                                     <div className="post-content">
                                         <div className="post-categories">
-                                            <a href="#">Marketing</a>
+                                            <Link to="#">Marketing</Link>
                                         </div>
                                         <ul className="post-meta">
                                             <li>
-                                                <a href="#"><i className="far fa-user-circle"></i> David D. Ansley</a>
+                                                <Link to="#"><i className="far fa-user-circle"></i> David D. Ansley</Link>
                                             </li>
                                             <li>
-                                                <a href="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</a>
+                                                <Link to="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</Link>
                                             </li>
                                         </ul>
                                         <h3 className="post-title">
-                                            <a href="blog-details.html">Front-End Performance Checklist 2021 PDF,  Apple Pages, MS Word</a>
+                                            <Link to="/Blog_details">Front-End Performance Checklist 2021 PDF,  Apple Pages, MS Word</Link>
                                         </h3>
                                         <p>
                                             Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua psum suspendisse ultrices gravida.
                                         </p>
 
-                                        <a href="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></a>
+                                        <Link to="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></Link>
                                     </div>
                                 </div>
                                 <div className="single-blog-post no-thumbnail">
                                     <div className="post-content">
                                         <div className="post-categories">
-                                            <a href="#">Business</a>
+                                            <Link to="#">Business</Link>
                                         </div>
                                         <ul className="post-meta">
                                             <li>
-                                                <a href="#"><i className="far fa-user-circle"></i> David D. Ansley</a>
+                                                <Link to="#"><i className="far fa-user-circle"></i> David D. Ansley</Link>
                                             </li>
                                             <li>
-                                                <a href="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</a>
+                                                <Link to="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</Link>
                                             </li>
                                         </ul>
                                         <h3 className="post-title">
-                                            <a href="blog-details.html">Smashing Guide To The World Of Search  Engine Optimization</a>
+                                            <Link to="/Blog_details">Smashing Guide To The World Of Search  Engine Optimization</Link>
                                         </h3>
                                         <p>
                                             Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua psum suspendisse ultrices gravida.
                                         </p>
 
-                                        <a href="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></a>
+                                        <Link to="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></Link>
                                     </div>
                                 </div>
                                 <div className="single-blog-post video-post">
                                     <div className="post-thumbnail">
-                                        <img src="assets/img/blog/02.jpg" alt="Image" />
-                                        <a href="https://www.youtube.com/watch?v=XSGBVzeBUbk" className="video-popup" data-lity><i className="fas fa-play"></i></a>
+                                        <img src="assets/img/blog/02.jpg" alt="blog-02" />
+                                        <Link to="https://www.youtube.com/watch?v=XSGBVzeBUbk" className="video-popup" data-lity><i className="fas fa-play"></i></Link>
                                     </div>
                                     <div className="post-content">
                                         <div className="post-categories">
-                                            <a href="#">Marketing</a>
+                                            <Link to="#">Marketing</Link>
                                         </div>
                                         <ul className="post-meta">
                                             <li>
-                                                <a href="#"><i className="far fa-user-circle"></i> David D. Ansley</a>
+                                                <Link to="#"><i className="far fa-user-circle"></i> David D. Ansley</Link>
                                             </li>
                                             <li>
-                                                <a href="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</a>
+                                                <Link to="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</Link>
                                             </li>
                                         </ul>
                                         <h3 className="post-title">
-                                            <a href="blog-details.html">How To Create A Headless WordPress Site  On The JAMstack</a>
+                                            <Link to="/Blog_details">How To Create A Headless WordPress Site  On The JAMstack</Link>
                                         </h3>
                                         <p>
                                             Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua psum suspendisse ultrices gravida.
                                         </p>
-                                        <a href="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></a>
+                                        <Link to="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></Link>
                                     </div>
                                 </div>
                                 <div className="single-blog-post quote-post">
                                     <div className="post-content">
                                         <ul className="post-meta">
                                             <li>
-                                                <a href="#"><i className="far fa-user-circle"></i> David D. Ansley</a>
+                                                <Link to="#"><i className="far fa-user-circle"></i> David D. Ansley</Link>
                                             </li>
                                             <li>
-                                                <a href="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</a>
+                                                <Link to="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</Link>
                                             </li>
                                         </ul>
                                         <h3 className="post-title">
-                                            <a href="blog-details.html">Understanding CSS Grid Creating Container Smashing Guide World Of Search</a>
+                                            <Link to="/Blog_details">Understanding CSS Grid Creating Container Smashing Guide World Of Search</Link>
                                         </h3>
                                     </div>
                                 </div>
                                 <div className="single-blog-post">
                                     <div className="post-thumbnail">
-                                        <img src="assets/img/blog/03.jpg" alt="Image" />
+                                        <img src="assets/img/blog/03.jpg" alt="blog-03" />
                                     </div>
                                     <div className="post-content">
                                         <div className="post-categories">
-                                            <a href="#">Marketing</a>
+                                            <Link to="#">Marketing</Link>
                                         </div>
                                         <ul className="post-meta">
                                             <li>
-                                                <a href="#"><i className="far fa-user-circle"></i> David D. Ansley</a>
+                                                <Link to="#"><i className="far fa-user-circle"></i> David D. Ansley</Link>
                                             </li>
                                             <li>
-                                                <a href="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</a>
+                                                <Link to="#"><i className="far fa-calendar-alt"></i> 25 Sep 2021</Link>
                                             </li>
                                         </ul>
                                         <h3 className="post-title">
-                                            <a href="blog-details.html">Front-End Performance Checklist 2021 PDF,  Apple Pages, MS Word</a>
+                                            <Link to="/Blog_details">Front-End Performance Checklist 2021 PDF,  Apple Pages, MS Word</Link>
                                         </h3>
                                         <p>
                                             Sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua psum suspendisse ultrices gravida.
                                         </p>
-                                        <a href="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></a>
+                                        <Link to="#" className="post-btn">Read More <i className="far fa-long-arrow-right"></i></Link>
                                     </div>
                                 </div>
                             </div>
                             <ul className="page-pagination">
-                                <li><a href="#"><i className="far fa-long-arrow-left"></i></a></li>
-                                <li><a href="#" className="active">01</a></li>
-                                <li><a href="#">02</a></li>
-                                <li><a href="#">03</a></li>
-                                <li><a href="#"><i className="far fa-long-arrow-right"></i></a></li>
+                                <li><Link to="#"><i className="far fa-long-arrow-left"></i></Link></li>
+                                <li><Link to="#" className="active">01</Link></li>
+                                <li><Link to="#">02</Link></li>
+                                <li><Link to="#">03</Link></li>
+                                <li><Link to="#"><i className="far fa-long-arrow-right"></i></Link></li>
                             </ul>
                         </div>
                         <div className="col-lg-4">
@@ -322,13 +323,13 @@ function Blog_standard() {
                                     <h4 className="widget-title">Category</h4>
 
                                     <ul className="category-link">
-                                        <li><a href="#">Web Development</a></li>
-                                        <li><a href="#">Email Marketing</a></li>
-                                        <li><a href="#">IT Consultancy</a></li>
-                                        <li><a href="#">Business Consulting</a></li>
-                                        <li><a href="#">Apps Development</a></li>
-                                        <li><a href="#">Media Marketing</a></li>
-                                        <li><a href="#">SEO Optimizations</a></li>
+                                        <li><Link to="#">Web Development</Link></li>
+                                        <li><Link to="#">Email Marketing</Link></li>
+                                        <li><Link to="#">IT Consultancy</Link></li>
+                                        <li><Link to="#">Business Consulting</Link></li>
+                                        <li><Link to="#">Apps Development</Link></li>
+                                        <li><Link to="#">Media Marketing</Link></li>
+                                        <li><Link to="#">SEO Optimizations</Link></li>
                                     </ul>
                                 </div>
                                 <div className="widget latest-post-widget">
@@ -336,44 +337,44 @@ function Blog_standard() {
                                     <div className="popular-posts-wrapper">
                                         <div className="popular-posts-item">
                                             <div className="popular-posts-thumbnail">
-                                                <a href="blog-details.html">
+                                                <Link to="/Blog_details">
                                                     <img src="assets/img/blog/latest-post-thumbnail-1.jpg"
                                                         alt="latest post one" />
-                                                </a>
+                                                </Link>
                                             </div>
                                             <div className="popular-posts-item-content">
-                                                <h5 className="popular-posts-title"><a href="blog-details.html">Build Seamless
-                                                    Spreadshet Import Experience</a></h5>
-                                                <a href="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
-                                                    2021</a>
+                                                <h5 className="popular-posts-title"><Link to="/Blog_details">Build Seamless
+                                                    Spreadshet Import Experience</Link></h5>
+                                                <Link to="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
+                                                    2021</Link>
                                             </div>
                                         </div>
                                         <div className="popular-posts-item">
                                             <div className="popular-posts-thumbnail">
-                                                <a href="blog-details.html">
+                                                <Link to="/Blog_details">
                                                     <img src="assets/img/blog/latest-post-thumbnail-2.jpg"
                                                         alt="latest post two" />
-                                                </a>
+                                                </Link>
                                             </div>
                                             <div className="popular-posts-item-content">
-                                                <h5 className="popular-posts-title"><a href="blog-details.html">Creating Online
-                                                    Environment Work Well Older</a></h5>
-                                                <a href="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
-                                                    2021</a>
+                                                <h5 className="popular-posts-title"><Link to="/Blog_details">Creating Online
+                                                    Environment Work Well Older</Link></h5>
+                                                <Link to="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
+                                                    2021</Link>
                                             </div>
                                         </div>
                                         <div className="popular-posts-item">
                                             <div className="popular-posts-thumbnail">
-                                                <a href="blog-details.html">
+                                                <Link to="/Blog_details">
                                                     <img src="assets/img/blog/latest-post-thumbnail-3.jpg"
                                                         alt="latest post three" />
-                                                </a>
+                                                </Link>
                                             </div>
                                             <div className="popular-posts-item-content">
-                                                <h5 className="popular-posts-title"><a href="blog-details.html">Signs Website Feels
-                                                    More Haunted House</a></h5>
-                                                <a href="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
-                                                    2021</a>
+                                                <h5 className="popular-posts-title"><Link to="/Blog_details">Signs Website Feels
+                                                    More Haunted House</Link></h5>
+                                                <Link to="#" className="posts-date"><i className="far fa-calendar-alt"></i> 25 May
+                                                    2021</Link>
                                             </div>
                                         </div>
                                     </div>
@@ -383,19 +384,19 @@ function Blog_standard() {
                                     <span className="subtitle">Special advisors</span>
                                     <p>Quis autem vel eum iure repreh ende lorem</p>
 
-                                    <a href="#" className="cta-btn">Let’s Talk SEO <i className="far fa-long-arrow-right"></i></a>
+                                    <Link to="#" className="cta-btn">Let’s Talk SEO <i className="far fa-long-arrow-right"></i></Link>
                                 </div>
                                 <div className="widget widget-tag-cloud">
                                     <h4 className="widget-title">Popular Tags</h4>
                                     <div className="tags">
-                                        <a href="#">Marketing</a>
-                                        <a href="#">Strategy</a>
-                                        <a href="#">Development</a>
-                                        <a href="#">Consultancy</a>
-                                        <a href="#">Law farms</a>
-                                        <a href="#">Farms</a>
-                                        <a href="#">Management</a>
-                                        <a href="#">Planning</a>
+                                        <Link to="#">Marketing</Link>
+                                        <Link to="#">Strategy</Link>
+                                        <Link to="#">Development</Link>
+                                        <Link to="#">Consultancy</Link>
+                                        <Link to="#">Law farms</Link>
+                                        <Link to="#">Farms</Link>
+                                        <Link to="#">Management</Link>
+                                        <Link to="#">Planning</Link>
                                     </div>
                                 </div>
                             </div>
@@ -411,7 +412,7 @@ function Blog_standard() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
                             <div className="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="Image" className="animate-float-bob-y" />
+                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" className="animate-float-bob-y" />
                             </div>
                         </div>
                         <div className="col-lg-7 col-md-10">
@@ -420,7 +421,7 @@ function Blog_standard() {
                                 <p className="subtitle">25 Years Of Experience We Provide SEO Services</p>
 
                                 <p className="cta-note">Get Every Single Updates</p>
-                                <a href="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></a>
+                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -447,14 +448,14 @@ function Blog_standard() {
                                     <div className="contact-content">
                                         <div className="phone-number">
                                             <span>Phone Number</span>
-                                            <a href="tel:+01234567899">
+                                            <Link to="tel:+01234567899">
                                                 <i className="far fa-phone"></i>
                                                 +012 (345) 678 99
-                                            </a>
+                                            </Link>
                                         </div>
                                         <p>
                                             55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <a href="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</a>
+                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
                                         </p>
                                         <img src="assets/img/logo.png" alt="Tilke" />
                                     </div>
@@ -464,12 +465,12 @@ function Blog_standard() {
                                 <div className="widget nav-widget pl-lg-4">
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
-                                        <li><a href="#">SEO Optimization</a></li>
-                                        <li><a href="#">Digital Marketing</a></li>
-                                        <li><a href="#">IT Consulting</a></li>
-                                        <li><a href="#">Product Design</a></li>
-                                        <li><a href="#">Web Development</a></li>
-                                        <li><a href="#">Email Marketing</a></li>
+                                        <li><Link to="#">SEO Optimization</Link></li>
+                                        <li><Link to="#">Digital Marketing</Link></li>
+                                        <li><Link tof="#">IT Consulting</Link></li>
+                                        <li><Link to="#">Product Design</Link></li>
+                                        <li><Link to="#">Web Development</Link></li>
+                                        <li><Link to="#">Email Marketing</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -477,12 +478,12 @@ function Blog_standard() {
                                 <div className="widget nav-widget">
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
-                                        <li><a href="#">About Us</a></li>
-                                        <li><a href="#">Privacy & Policy</a></li>
-                                        <li><a href="#">Need a Career?</a></li>
-                                        <li><a href="#">Online Support</a></li>
-                                        <li><a href="#">Faqs</a></li>
-                                        <li><a href="#">Team Member</a></li>
+                                        <li><Link to="#">About Us</Link></li>
+                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="#">Need a Career?</Link></li>
+                                        <li><Link to="#">Online Support</Link></li>
+                                        <li><Link to="#">Faqs</Link></li>
+                                        <li><Link to="#">Team Member</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -500,17 +501,17 @@ function Blog_standard() {
                                     </div>
                                     <ul className="social-links">
                                         <li><span>Follow</span></li>
-                                        <li><a href="#"><i className="fab fa-facebook-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-twitter-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-behance-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-linkedin"></i></a></li>
+                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @2021 <a href="#">Tilke</a> All Right Reserve
+                        Copyright @2021 <Link to="#">Tilke</Link> All Right Reserve
                     </div>
                 </div>
             </footer>
