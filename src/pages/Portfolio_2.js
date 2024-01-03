@@ -1,4 +1,5 @@
-
+import React from "react";
+import { Link } from "react-router-dom";
 
 
 
@@ -24,55 +25,55 @@ function Portfolio_2() {
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <a href="index.html">
+                                <Link to="/Index">
                                     <img src="assets/img/logo.png" alt="Tilke" />
-                                </a>
+                                </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <a href="index.html">Home</a>
+                                        <Link to="/Index">Home</Link>
                                         <ul className="submenu">
-                                            <li><a href="index.html">SEO Agency</a></li>
-                                            <li><a href="index-2.html">Digital Agency</a></li>
-                                            <li><a href="index-3.html">Marketing Agency</a></li>
-                                            <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                            <li><Link to="/Index">SEO Agency</Link></li>
+                                            <li><Link to="/Index_2">Digital Agency</Link></li>
+                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="marketing-services.html">Services</a>
+                                        <Link to="/Marketing_services">Services</Link>
                                         <ul className="submenu">
-                                            <li><a href="marketing-services.html">Marketing Services</a></li>
-                                            <li><a href="agency-services.html">Agency Services</a></li>
-                                            <li><a href="service-details.html">Services Details</a></li>
+                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                            <li><Link to="/Agency_services">Agency Services</Link></li>
+                                            <li><Link to="/Service_details">Services Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="portfolio.html" className="active">Works</a>
+                                        <Link to="/Portfolio" className="active">Works</Link>
                                         <ul className="submenu">
-                                            <li><a href="portfolio.html">Works One</a></li>
-                                            <li><a href="portfolio-2.html">Works Two</a></li>
-                                            <li><a href="portfolio-details.html">Works Details</a></li>
+                                            <li><Link to="/Portfolio">Works One</Link></li>
+                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="blog-standard.html">Blog</a>
+                                        <Link to="/Blog_standard">Blog</Link>
                                         <ul className="submenu">
-                                            <li><a href="blog-standard.html">Blog Standard</a></li>
-                                            <li><a href="blog-details.html">Blog Details</a></li>
+                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                            <li><Link to="/Blog_details">Blog Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="#">Pages</a>
+                                        <Link to="#">Pages</Link>
                                         <ul className="submenu">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="contact.html">Contact</a></li>
-                                            <li><a href="pricing.html">Pricing</a></li>
-                                            <li><a href="faq.html">Faq</a></li>
-                                            <li><a href="team.html">Our Team</a></li>
-                                            <li><a href="team-details.html">Team Details</a></li>
-                                            <li><a href="shop.html">Shop</a></li>
-                                            <li><a href="shop-details.html">Shop Details</a></li>
+                                            <li><Link to="/About">About Us</Link></li>
+                                            <li><Link to="/Contact">Contact</Link></li>
+                                            <li><Link to="/Pricing">Pricing</Link></li>
+                                            <li><Link to="/Faq">Faq</Link></li>
+                                            <li><Link to="/Team">Our Team</Link></li>
+                                            <li><Link to="/Team_details">Team Details</Link></li>
+                                            <li><Link to="/Shop">Shop</Link></li>
+                                            <li><Link to="/Shop_details">Shop Details</Link></li>
                                         </ul>
                                     </li>
                                 </ul>
@@ -81,10 +82,10 @@ function Portfolio_2() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <a href="#" className="template-btn">
+                                    <Link to="#" className="template-btn">
                                         Let’s Talk
                                         <i className="far fa-long-arrow-right"></i>
-                                    </a>
+                                    </Link>
                                 </li>
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
@@ -107,55 +108,55 @@ function Portfolio_2() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <a href="index.html">Home</a>
+                                    <Link to="/Index">Home</Link>
                                     <ul className="submenu">
-                                        <li><a href="index.html">SEO Agency</a></li>
-                                        <li><a href="index-2.html">Digital Agency</a></li>
-                                        <li><a href="index-3.html">Marketing Agency</a></li>
-                                        <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                        <li><Link to="/Index">SEO Agency</Link></li>
+                                        <li><Link to="/Index_2">Digital Agency</Link></li>
+                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="marketing-services.html">Services</a>
+                                    <Link to="/Marketing_services">Services</Link>
                                     <ul className="submenu">
-                                        <li><a href="marketing-services.html">Marketing Services</a></li>
-                                        <li><a href="agency-services.html">Agency Services</a></li>
-                                        <li><a href="service-details.html">Services Details</a></li>
+                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                        <li><Link to="/Agency_services">Agency Services</Link></li>
+                                        <li><Link to="/service_details">Services Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="portfolio.html" className="active">Works</a>
+                                    <Link to="/Portfolio" className="active">Works</Link>
                                     <ul className="submenu">
-                                        <li><a href="portfolio.html">Works One</a></li>
-                                        <li><a href="portfolio-2.html">Works Two</a></li>
-                                        <li><a href="portfolio-details.html">Works Details</a></li>
+                                        <li><Link to="/Portfolio">Works One</Link></li>
+                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="blog-standard.html">Blog</a>
+                                    <Link to="/Blog_standard">Blog</Link>
                                     <ul className="submenu">
-                                        <li><a href="blog-standard.html">Blog Standard</a></li>
-                                        <li><a href="blog-details.html">Blog Details</a></li>
+                                        <li><Link to="/log_standard">Blog Standard</Link></li>
+                                        <li><Link to="/Blog_details">Blog Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="#">Pages</a>
+                                    <Link to="#">Pages</Link>
                                     <ul className="submenu">
-                                        <li><a href="about.html">About Us</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
-                                        <li><a href="pricing.html">Pricing</a></li>
-                                        <li><a href="faq.html">Faq</a></li>
-                                        <li><a href="team.html">Our Team</a></li>
-                                        <li><a href="team-details.html">Team Details</a></li>
-                                        <li><a href="shop.html">Shop</a></li>
-                                        <li><a href="shop-details.html">Shop Details</a></li>
+                                        <li><Link to="/About">About Us</Link></li>
+                                        <li><Link to="/Contact">Contact</Link></li>
+                                        <li><Link to="/Pricing">Pricing</Link></li>
+                                        <li><Link to="/Faq">Faq</Link></li>
+                                        <li><Link to="/Team">Our Team</Link></li>
+                                        <li><Link to="/Team_details">Team Details</Link></li>
+                                        <li><Link to="/Shop">Shop</Link></li>
+                                        <li><Link to="/Shop_details">Shop Details</Link></li>
                                     </ul>
                                 </li>
                             </ul>
                         </nav>
-                        <a href="#" className="panel-close">
+                        <Link to="#" className="panel-close">
                             <i className="fal fa-times"></i>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </header>
@@ -170,7 +171,7 @@ function Portfolio_2() {
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
-                                <li><a href="index.html">Home</a></li>
+                                <li><Link to="/Index">Home</Link></li>
                                 <li>Portfolio</li>
                             </ul>
                         </div>
@@ -186,8 +187,8 @@ function Portfolio_2() {
                         <div className="col-lg-6">
                             <div className="portfolio-items-two no-content mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/14.jpg" alt="Image" />
-                                    <a href="portfolio-details.html" className="portfolio-link"></a>
+                                    <img src="assets/img/portfolio/14.jpg" alt="portfolio-14" />
+                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                 </div>
                             </div>
                         </div>
@@ -196,32 +197,32 @@ function Portfolio_2() {
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/15.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/15.jpg" alt="portfolio-15" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/16.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/16.jpg" alt="portfolio-16" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/17.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/17.jpg" alt="portfolio-17" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/18.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/18.jpg" alt="portfolio-18" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
@@ -230,8 +231,8 @@ function Portfolio_2() {
                         <div className="col-lg-6 order-lg-last">
                             <div className="portfolio-items-two no-content mt-30">
                                 <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/23.jpg" alt="Image" />
-                                    <a href="portfolio-details.html" className="portfolio-link"></a>
+                                    <img src="assets/img/portfolio/23.jpg" alt="portfolio-23" />
+                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                 </div>
                             </div>
                         </div>
@@ -240,32 +241,32 @@ function Portfolio_2() {
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/19.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/19.jpg" alt="portfolio-19" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/20.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/20.jpg" alt="portfolio-20" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/21.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/21.jpg" alt="portfolio-21" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
                                 <div className="col-sm-6">
                                     <div className="portfolio-items-two no-content mt-30">
                                         <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/22.jpg" alt="Image" />
-                                            <a href="portfolio-details.html" className="portfolio-link"></a>
+                                            <img src="assets/img/portfolio/22.jpg" alt="portfolio-22" />
+                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
                                         </div>
                                     </div>
                                 </div>
@@ -282,7 +283,7 @@ function Portfolio_2() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
                             <div className="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="Image" className="animate-float-bob-y" />
+                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" className="animate-float-bob-y" />
                             </div>
                         </div>
                         <div className="col-lg-7 col-md-10">
@@ -291,7 +292,7 @@ function Portfolio_2() {
                                 <p className="subtitle">25 Years Of Experience We Provide SEO Services</p>
 
                                 <p className="cta-note">Get Every Single Updates</p>
-                                <a href="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></a>
+                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -318,14 +319,14 @@ function Portfolio_2() {
                                     <div className="contact-content">
                                         <div className="phone-number">
                                             <span>Phone Number</span>
-                                            <a href="tel:+01234567899">
+                                            <Link to="tel:+01234567899">
                                                 <i className="far fa-phone"></i>
                                                 +012 (345) 678 99
-                                            </a>
+                                            </Link>
                                         </div>
                                         <p>
                                             55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <a href="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</a>
+                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
                                         </p>
                                         <img src="assets/img/logo.png" alt="Tilke" />
                                     </div>
@@ -335,12 +336,12 @@ function Portfolio_2() {
                                 <div className="widget nav-widget pl-lg-4">
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
-                                        <li><a href="#">SEO Optimization</a></li>
-                                        <li><a href="#">Digital Marketing</a></li>
-                                        <li><a href="#">IT Consulting</a></li>
-                                        <li><a href="#">Product Design</a></li>
-                                        <li><a href="#">Web Development</a></li>
-                                        <li><a href="#">Email Marketing</a></li>
+                                        <li><Link to="#">SEO Optimization</Link></li>
+                                        <li><Link to="#">Digital Marketing</Link></li>
+                                        <li><Link tof="#">IT Consulting</Link></li>
+                                        <li><Link to="#">Product Design</Link></li>
+                                        <li><Link to="#">Web Development</Link></li>
+                                        <li><Link to="#">Email Marketing</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -348,12 +349,12 @@ function Portfolio_2() {
                                 <div className="widget nav-widget">
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
-                                        <li><a href="#">About Us</a></li>
-                                        <li><a href="#">Privacy & Policy</a></li>
-                                        <li><a href="#">Need a Career?</a></li>
-                                        <li><a href="#">Online Support</a></li>
-                                        <li><a href="#">Faqs</a></li>
-                                        <li><a href="#">Team Member</a></li>
+                                        <li><Link to="#">About Us</Link></li>
+                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="#">Need a Career?</Link></li>
+                                        <li><Link to="#">Online Support</Link></li>
+                                        <li><Link to="#">Faqs</Link></li>
+                                        <li><Link to="#">Team Member</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -371,17 +372,17 @@ function Portfolio_2() {
                                     </div>
                                     <ul className="social-links">
                                         <li><span>Follow</span></li>
-                                        <li><a href="#"><i className="fab fa-facebook-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-twitter-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-behance-square"></i></a></li>
-                                        <li><a href="#"><i className="fab fa-linkedin"></i></a></li>
+                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @2021 <a href="#">Tilke</a> All Right Reserve
+                        Copyright @2021 <Link to="#">Tilke</Link> All Right Reserve
                     </div>
                 </div>
             </footer>
