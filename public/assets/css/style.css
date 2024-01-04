@@ -1245,7 +1245,7 @@ textarea {
 	height: 80px;
 	background-color: var(--color-white);
 	-webkit-animation: preloader 1.2s infinite ease-in-out;
-	animation: preloader 1.0s infinite ease-in-out;
+	animation: preloader 1.2s infinite ease-in-out;
 	margin-right: auto;
 	margin-left: auto;
 	margin-top: 60px;

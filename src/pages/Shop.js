@@ -1,4 +1,5 @@
-
+import React from "react";
+import { Link } from "react-router-dom";
 
 
 
@@ -24,55 +25,55 @@ function Shop() {
                     <div class="header-inner">
                         <div class="header-left">
                             <div class="site-logo">
-                                <a href="index.html">
+                                <Link to="/Index">
                                     <img src="assets/img/logo.png" alt="Tilke" />
-                                </a>
+                                </Link>
                             </div>
                             <nav class="nav-menu d-none d-xl-block">
                                 <ul class="primary-menu">
                                     <li>
-                                        <a href="index.html">Home</a>
+                                        <Link to="/Index">Home</Link>
                                         <ul class="submenu">
-                                            <li><a href="index.html">SEO Agency</a></li>
-                                            <li><a href="index-2.html">Digital Agency</a></li>
-                                            <li><a href="index-3.html">Marketing Agency</a></li>
-                                            <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                            <li><Link to="/Index">SEO Agency</Link></li>
+                                            <li><Link to="/Index_2">Digital Agency</Link></li>
+                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="marketing-services.html">Services</a>
+                                        <Link to="/Marketing_services">Services</Link>
                                         <ul class="submenu">
-                                            <li><a href="marketing-services.html">Marketing Services</a></li>
-                                            <li><a href="agency-services.html">Agency Services</a></li>
-                                            <li><a href="service-details.html">Services Details</a></li>
+                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                            <li><Link to="/Agency_services">Agency Services</Link></li>
+                                            <li><Link to="/Service_details">Services Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="portfolio.html">Works</a>
+                                        <Link to="/Portfolio">Works</Link>
                                         <ul class="submenu">
-                                            <li><a href="portfolio.html">Works One</a></li>
-                                            <li><a href="portfolio-2.html">Works Two</a></li>
-                                            <li><a href="portfolio-details.html">Works Details</a></li>
+                                            <li><Link to="/portfolio">Works One</Link></li>
+                                            <li><Link to="/portfolio_2">Works Two</Link></li>
+                                            <li><Link to="/portfolio_details">Works Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="blog-standard.html">Blog</a>
+                                        <Link to="/Blog_standard">Blog</Link>
                                         <ul class="submenu">
-                                            <li><a href="blog-standard.html">Blog Standard</a></li>
-                                            <li><a href="blog-details.html">Blog Details</a></li>
+                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                            <li><Link to="/Blog_details">Blog Details</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <a href="#" class="active">Pages</a>
+                                        <Link to="#" class="active">Pages</Link>
                                         <ul class="submenu">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="contact.html">Contact</a></li>
-                                            <li><a href="pricing.html">Pricing</a></li>
-                                            <li><a href="faq.html">Faq</a></li>
-                                            <li><a href="team.html">Our Team</a></li>
-                                            <li><a href="team-details.html">Team Details</a></li>
-                                            <li><a href="shop.html">Shop</a></li>
-                                            <li><a href="shop-details.html">Shop Details</a></li>
+                                            <li><Link to="/About">About Us</Link></li>
+                                            <li><Link to="/Contact">Contact</Link></li>
+                                            <li><Link to="/Pricing">Pricing</Link></li>
+                                            <li><Link to="/Faq">Faq</Link></li>
+                                            <li><Link to="/Team">Our Team</Link></li>
+                                            <li><Link to="/Team_details">Team Details</Link></li>
+                                            <li><Link to="/Shop">Shop</Link></li>
+                                            <li><Link to="/Shop_details">Shop Details</Link></li>
                                         </ul>
                                     </li>
                                 </ul>
@@ -81,10 +82,10 @@ function Shop() {
                         <div class="header-right">
                             <ul class="header-extra">
                                 <li class="header-btns d-none d-sm-block">
-                                    <a href="#" class="template-btn">
+                                    <Link to="#" class="template-btn">
                                         Let’s Talk
                                         <i class="far fa-long-arrow-right"></i>
-                                    </a>
+                                    </Link>
                                 </li>
                                 <li class="d-xl-none">
                                     <div class="navbar-toggler">
@@ -107,55 +108,55 @@ function Shop() {
                         <nav class="mobile-menu">
                             <ul class="primary-menu">
                                 <li>
-                                    <a href="index.html">Home</a>
+                                    <Link to="/Index">Home</Link>
                                     <ul class="submenu">
-                                        <li><a href="index.html">SEO Agency</a></li>
-                                        <li><a href="index-2.html">Digital Agency</a></li>
-                                        <li><a href="index-3.html">Marketing Agency</a></li>
-                                        <li><a href="index-4.html">Digital Agency Dark</a></li>
+                                        <li><Link to="/Index">SEO Agency</Link></li>
+                                        <li><Link to="/Index_2">Digital Agency</Link></li>
+                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
+                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="marketing-services.html">Services</a>
+                                    <Link to="/Marketing_services">Services</Link>
                                     <ul class="submenu">
-                                        <li><a href="marketing-services.html">Marketing Services</a></li>
-                                        <li><a href="agency-services.html">Agency Services</a></li>
-                                        <li><a href="service-details.html">Services Details</a></li>
+                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
+                                        <li><Link to="/Agency_services">Agency Services</Link></li>
+                                        <li><Link to="/Service_details">Services Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="portfolio.html">Works</a>
+                                    <Link to="/Portfolio">Works</Link>
                                     <ul class="submenu">
-                                        <li><a href="portfolio.html">Works One</a></li>
-                                        <li><a href="portfolio-2.html">Works Two</a></li>
-                                        <li><a href="portfolio-details.html">Works Details</a></li>
+                                        <li><Link to="/Portfolio">Works One</Link></li>
+                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
+                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="blog-standard.html">Blog</a>
+                                    <Link to="/Blog_standard">Blog</Link>
                                     <ul class="submenu">
-                                        <li><a href="blog-standard.html">Blog Standard</a></li>
-                                        <li><a href="blog-details.html">Blog Details</a></li>
+                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
+                                        <li><Link to="/Blog_details">Blog Details</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <a href="#" class="active">Pages</a>
+                                    <Link to="#" class="active">Pages</Link>
                                     <ul class="submenu">
-                                        <li><a href="about.html">About Us</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
-                                        <li><a href="pricing.html">Pricing</a></li>
-                                        <li><a href="faq.html">Faq</a></li>
-                                        <li><a href="team.html">Our Team</a></li>
-                                        <li><a href="team-details.html">Team Details</a></li>
-                                        <li><a href="shop.html">Shop</a></li>
-                                        <li><a href="shop-details.html">Shop Details</a></li>
+                                        <li><Link to="/About">About Us</Link></li>
+                                        <li><Link to="/Contact">Contact</Link></li>
+                                        <li><Link to="/Pricing">Pricing</Link></li>
+                                        <li><Link to="/Faq">Faq</Link></li>
+                                        <li><Link to="/Team">Our Team</Link></li>
+                                        <li><Link to="/Team_details">Team Details</Link></li>
+                                        <li><Link to="/Shop">Shop</Link></li>
+                                        <li><Link to="/Shop_details">Shop Details</Link></li>
                                     </ul>
                                 </li>
                             </ul>
                         </nav>
-                        <a href="#" class="panel-close">
+                        <Link to="#" class="panel-close">
                             <i class="fal fa-times"></i>
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </header>
@@ -170,7 +171,7 @@ function Shop() {
                         </div>
                         <div class="col-md-6">
                             <ul class="breadcrumb-nav">
-                                <li><a href="index.html">Home</a></li>
+                                <li><Link to="/Index">Home</Link></li>
                                 <li>Shop</li>
                             </ul>
                         </div>
@@ -205,17 +206,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/01.jpg" alt="Image" />
+                                            <img src="assets/img/shop/01.jpg" alt="shop-01" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -227,7 +228,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -235,17 +236,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/02.jpg" alt="Image" />
+                                            <img src="assets/img/shop/02.jpg" alt="shop-02" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -257,7 +258,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -265,17 +266,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/03.jpg" alt="Image" />
+                                            <img src="assets/img/shop/03.jpg" alt="shop-03" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -287,7 +288,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -295,17 +296,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/04.jpg" alt="Image" />
+                                            <img src="assets/img/shop/04.jpg" alt="shop-04" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -317,7 +318,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -325,17 +326,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/05.jpg" alt="Image" />
+                                            <img src="assets/img/shop/05.jpg" alt="shop-05" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -347,7 +348,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -355,17 +356,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/06.jpg" alt="Image" />
+                                            <img src="assets/img/shop/06.jpg" alt="shop-06" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -377,7 +378,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -385,17 +386,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/07.jpg" alt="Image" />
+                                            <img src="assets/img/shop/07.jpg" alt="shop-07" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -407,7 +408,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -415,17 +416,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/08.jpg" alt="Image" />
+                                            <img src="assets/img/shop/08.jpg" alt="shop-08" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link tof="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -437,7 +438,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -445,17 +446,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/09.jpg" alt="Image" />
+                                            <img src="assets/img/shop/09.jpg" alt="shop-09" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -467,7 +468,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -475,17 +476,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/10.jpg" alt="Image" />
+                                            <img src="assets/img/shop/10.jpg" alt="shop-10" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -497,7 +498,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -505,17 +506,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/11.jpg" alt="Image" />
+                                            <img src="assets/img/shop/11.jpg" alt="shop-11" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -527,7 +528,7 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
@@ -535,17 +536,17 @@ function Shop() {
                                 <div class="col-lg-4 col-md-6 col-sm-6">
                                     <div class="single-product">
                                         <div class="product-thumb">
-                                            <img src="assets/img/shop/12.jpg" alt="Image" />
+                                            <img src="assets/img/shop/12.jpg" alt="shop-12" />
 
                                             <ul class="product-action">
                                                 <li>
-                                                    <a href="#"><i class="far fa-shopping-cart"></i></a>
+                                                    <Link to="#"><i class="far fa-shopping-cart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-heart"></i></a>
+                                                    <Link to="#"><i class="far fa-heart"></i></Link>
                                                 </li>
                                                 <li>
-                                                    <a href="#"><i class="far fa-expand"></i></a>
+                                                    <Link to="#"><i class="far fa-expand"></i></Link>
                                                 </li>
                                             </ul>
                                         </div>
@@ -557,18 +558,18 @@ function Shop() {
                                                 <li><i class="fas fa-star"></i></li>
                                                 <li><i class="fas fa-star"></i></li>
                                             </ul>
-                                            <h6 class="title"><a href="shop-details.html">Wood Home Decor</a></h6>
+                                            <h6 class="title"><Link to="/Shop_details">Wood Home Decor</Link></h6>
                                             <span class="price">$23.97</span>
                                         </div>
                                     </div>
                                 </div>
                             </div>
                             <ul class="product-pagination">
-                                <li><a href=""><i class="far fa-angle-left"></i></a></li>
-                                <li><a href="#" class="active">01</a></li>
-                                <li><a href="#">02</a></li>
-                                <li><a href="#">03</a></li>
-                                <li><a href=""><i class="far fa-angle-right"></i></a></li>
+                                <li><Link to=""><i class="far fa-angle-left"></i></Link></li>
+                                <li><Link to="#" class="active">01</Link></li>
+                                <li><Link to="#">02</Link></li>
+                                <li><Link to="#">03</Link></li>
+                                <li><Link to=""><i class="far fa-angle-right"></i></Link></li>
                             </ul>
                         </div>
                         <div class="col-lg-3 order-lg-first">
@@ -582,12 +583,12 @@ function Shop() {
                                 <div class="widget product-category-widget">
                                     <h4 class="widget-title">Category</h4>
                                     <ul>
-                                        <li><a href="#">Canvas Basket</a></li>
-                                        <li><a href="#">Home Decoration</a></li>
-                                        <li><a href="#">Wood Essentials</a></li>
-                                        <li><a href="#">Home/Furniture</a></li>
-                                        <li><a href="#">Interior Office</a></li>
-                                        <li><a href="#">House Lights</a></li>
+                                        <li><Link to="#">Canvas Basket</Link></li>
+                                        <li><Link to="#">Home Decoration</Link></li>
+                                        <li><Link to="#">Wood Essentials</Link></li>
+                                        <li><Link to="#">Home/Furniture</Link></li>
+                                        <li><Link to="#">Interior Office</Link></li>
+                                        <li><Link to="#">House Lights</Link></li>
                                     </ul>
                                 </div>
                                 <div class="widget product-list-widget">
@@ -595,28 +596,28 @@ function Shop() {
                                     <ul>
                                         <li>
                                             <div class="product-thumb">
-                                                <img src="assets/img/shop/product-list-01.jpg" alt="Image" />
+                                                <img src="assets/img/shop/product-list-01.jpg" alt="product-list-01" />
                                             </div>
                                             <div class="product-desc">
-                                                <h6 class="title"><a href="#">Home Decor</a></h6>
+                                                <h6 class="title"><Link to="#">Home Decor</Link></h6>
                                                 <span class="category">Smart Watch</span>
                                             </div>
                                         </li>
                                         <li>
                                             <div class="product-thumb">
-                                                <img src="assets/img/shop/product-list-02.jpg" alt="Image" />
+                                                <img src="assets/img/shop/product-list-02.jpg" alt="product-list-02" />
                                             </div>
                                             <div class="product-desc">
-                                                <h6 class="title"><a href="#">Home Decore</a></h6>
+                                                <h6 class="title"><Link to="#">Home Decore</Link></h6>
                                                 <span class="category">Table Lamp</span>
                                             </div>
                                         </li>
                                         <li>
                                             <div class="product-thumb">
-                                                <img src="assets/img/shop/product-list-03.jpg" alt="Image" />
+                                                <img src="assets/img/shop/product-list-03.jpg" alt="product-list-03" />
                                             </div>
                                             <div class="product-desc">
-                                                <h6 class="title"><a href="#">Shoe Collection</a></h6>
+                                                <h6 class="title"><Link to="#">Shoe Collection</Link></h6>
                                                 <span class="category">Men Shoe</span>
                                             </div>
                                         </li>
@@ -630,12 +631,12 @@ function Shop() {
                                 <div class="widget product-tags-widget">
                                     <h4 class="widget-title">Popular Tags</h4>
                                     <ul>
-                                        <li><a href="#">Pasta</a></li>
-                                        <li><a href="#">Burger</a></li>
-                                        <li><a href="#">Coffee</a></li>
-                                        <li><a href="#">Pizza Pasta</a></li>
-                                        <li><a href="#">Organic</a></li>
-                                        <li><a href="#">Sea Fish</a></li>
+                                        <li><Link to="#">Pasta</Link></li>
+                                        <li><Link to="#">Burger</Link></li>
+                                        <li><Link to="#">Coffee</Link></li>
+                                        <li><Link t0="#">Pizza Pasta</Link></li>
+                                        <li><Link to="#">Organic</Link></li>
+                                        <li><Link to="#">Sea Fish</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -650,7 +651,7 @@ function Shop() {
                     <div class="row align-items-center justify-content-center">
                         <div class="col-lg-5 order-lg-last">
                             <div class="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="Image" class="animate-float-bob-y" />
+                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" class="animate-float-bob-y" />
                             </div>
                         </div>
                         <div class="col-lg-7 col-md-10">
@@ -659,7 +660,7 @@ function Shop() {
                                 <p class="subtitle">25 Years Of Experience We Provide SEO Services</p>
 
                                 <p class="cta-note">Get Every Single Updates</p>
-                                <a href="#" class="template-btn">Let’s Talk SEO Expertise <i class="far fa-long-arrow-right"></i></a>
+                                <Link to="#" class="template-btn">Let’s Talk SEO Expertise <i class="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -686,14 +687,14 @@ function Shop() {
                                     <div class="contact-content">
                                         <div class="phone-number">
                                             <span>Phone Number</span>
-                                            <a href="tel:+01234567899">
+                                            <Link to="tel:+01234567899">
                                                 <i class="far fa-phone"></i>
                                                 +012 (345) 678 99
-                                            </a>
+                                            </Link>
                                         </div>
                                         <p>
                                             55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <a href="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</a>
+                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
                                         </p>
                                         <img src="assets/img/logo.png" alt="Tilke" />
                                     </div>
@@ -703,12 +704,12 @@ function Shop() {
                                 <div class="widget nav-widget pl-lg-4">
                                     <h4 class="widget-title">Quick Link</h4>
                                     <ul>
-                                        <li><a href="#">SEO Optimization</a></li>
-                                        <li><a href="#">Digital Marketing</a></li>
-                                        <li><a href="#">IT Consulting</a></li>
-                                        <li><a href="#">Product Design</a></li>
-                                        <li><a href="#">Web Development</a></li>
-                                        <li><a href="#">Email Marketing</a></li>
+                                        <li><Link to="#">SEO Optimization</Link></li>
+                                        <li><Link to="#">Digital Marketing</Link></li>
+                                        <li><Link to="#">IT Consulting</Link></li>
+                                        <li><Link to="#">Product Design</Link></li>
+                                        <li><Link to="#">Web Development</Link></li>
+                                        <li><Link to="#">Email Marketing</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -716,12 +717,12 @@ function Shop() {
                                 <div class="widget nav-widget">
                                     <h4 class="widget-title">Support</h4>
                                     <ul>
-                                        <li><a href="#">About Us</a></li>
-                                        <li><a href="#">Privacy & Policy</a></li>
-                                        <li><a href="#">Need a Career?</a></li>
-                                        <li><a href="#">Online Support</a></li>
-                                        <li><a href="#">Faqs</a></li>
-                                        <li><a href="#">Team Member</a></li>
+                                        <li><Link to="#">About Us</Link></li>
+                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="#">Need a Career?</Link></li>
+                                        <li><Link to="#">Online Support</Link></li>
+                                        <li><Link to="#">Faqs</Link></li>
+                                        <li><Link to="#">Team Member</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -739,17 +740,17 @@ function Shop() {
                                     </div>
                                     <ul class="social-links">
                                         <li><span>Follow</span></li>
-                                        <li><a href="#"><i class="fab fa-facebook-square"></i></a></li>
-                                        <li><a href="#"><i class="fab fa-twitter-square"></i></a></li>
-                                        <li><a href="#"><i class="fab fa-behance-square"></i></a></li>
-                                        <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="copyright-box">
-                        Copyright @ 2021 All Right Reserve, Share By <a href="https://nullphpscript.com">Nulled PHP Scripts</a>
+                        Copyright @ 2021 All Right Reserve, Share By <Link to="https://nullphpscript.com">Nulled PHP Scripts</Link>
                     </div>
                 </div>
             </footer>

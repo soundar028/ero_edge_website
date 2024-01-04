@@ -6,11 +6,11 @@ function Index() {
     return (
         <div>    {/* <!--====== Start Preloader ======--> */}
 
-            {/* <div id="preloader">
+            <div id="preloader">
           <div id="loading-center">
             <div id="object"></div>
           </div>
-        </div> */}
+        </div>
             {/* 
               <!--====== End Preloader ======--> */}
 
@@ -560,7 +560,7 @@ function Index() {
                                                 </div>
                                                 <div className="input-field">
                                                     <select>
-                                                        <option value="1" disabled selected>Subject</option>
+                                                        <option defaultValue="1" disabled selected>Subject</option>
                                                         <option value="2">Subject One</option>
                                                         <option value="3">Subject Two</option>
                                                         <option value="4">Subject Three</option>
