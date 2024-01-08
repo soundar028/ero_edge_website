@@ -6,11 +6,11 @@ function Index() {
     return (
         <div>    {/* <!--====== Start Preloader ======--> */}
 
-            <div id="preloader">
+            {/* <div id="preloader">
           <div id="loading-center">
             <div id="object"></div>
           </div>
-        </div>
+        </div> */}
             {/* 
               <!--====== End Preloader ======--> */}
 
