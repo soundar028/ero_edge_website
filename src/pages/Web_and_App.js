@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 
 
-function Service_details() {
+function Web_and_App() {
     return (
 
         <div>
@@ -17,64 +17,35 @@ function Service_details() {
         
             <!--====== Start Header ======--> */}
             <header className="template-header absolute-header navbar-left sticky-header">
-                <div className="topbar">
-                    <p>Let's make something great together.</p>
-                </div>
                 <div className="container">
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <Link to="/Index">
+                                <Link to="/Home">
                                     <img src="assets/img/logo.png" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Index">Home</Link>
+                                        <Link to="/Home">Home</Link>
+                                    </li>
+                                    <li>
+                                        <Link to="/#" className="active">Services</Link>
                                         <ul className="submenu">
-                                            <li><Link to="/Index">SEO Agency</Link></li>
-                                            <li><Link to="/Index_2">Digital Agency</Link></li>
-                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                            <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                            <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                            <li><Link to="/UX_service">UX as Service</Link></li>
+                                            <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Marketing_services" className="active">Services</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                            <li><Link to="/Agency_services">Agency Services</Link></li>
-                                            <li><Link to="/Service_details">Services Details</Link></li>
-                                        </ul>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
-                                        <Link to="/Portfolio">Works</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Portfolio">Works One</Link></li>
-                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                        </ul>
+                                        <Link to="/About">About Us</Link>
                                     </li>
-                                    <li>
-                                        <Link to="/Blog_standard">Blog</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                            <li><Link to="/Blog_details">Blog Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="#">Pages</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/About">About Us</Link></li>
-                                            <li><Link to="/Contact">Contact</Link></li>
-                                            <li><Link to="/Pricing">Pricing</Link></li>
-                                            <li><Link to="/Faq">Faq</Link></li>
-                                            <li><Link to="/Team">Our Team</Link></li>
-                                            <li><Link to="/Team_details">Team Details</Link></li>
-                                            <li><Link to="/Shop">Shop</Link></li>
-                                            <li><Link to="/Shop_details">Shop Details</Link></li>
-                                        </ul>
-                                    </li>
+
                                 </ul>
                             </nav>
                         </div>
@@ -82,7 +53,7 @@ function Service_details() {
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
                                     <Link to="#" className="template-btn">
-                                        Let’s Talk
+                                        Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
@@ -107,49 +78,22 @@ function Service_details() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Index">Home</Link>
+                                    <Link to="/Home">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="/#" className="active">Services</Link>
                                     <ul className="submenu">
-                                        <li><Link to="/Index">SEO Agency</Link></li>
-                                        <li><Link to="/Index_2">Digital Agency</Link></li>
-                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                        <li><Link to="/UX_service">UX as Service</Link></li>
+                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Marketing_services" className="active">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                        <li><Link to="/Agency_services">Agency Services</Link></li>
-                                        <li><Link to="/Service_details">Services Details</Link></li>
-                                    </ul>
+                                    <Link to="/Careers">Careers</Link>
                                 </li>
                                 <li>
-                                    <Link to="/Portfolio">Works</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Portfolio">Works One</Link></li>
-                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Blog_standard">Blog</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                        <li><Link to="/Blog_details">Blog Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="#">Pages</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="/Contact">Contact</Link></li>
-                                        <li><Link to="/Pricing">Pricing</Link></li>
-                                        <li><Link to="/Faq">Faq</Link></li>
-                                        <li><Link to="/Team">Our Team</Link></li>
-                                        <li><Link to="/Team_details">Team Details</Link></li>
-                                        <li><Link to="/Shop">Shop</Link></li>
-                                        <li><Link to="/Shop_details">Shop Details</Link></li>
-                                    </ul>
+                                    <Link to="/About">About Us</Link>
                                 </li>
                             </ul>
                         </nav>
@@ -170,7 +114,7 @@ function Service_details() {
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
-                                <li><Link to="/Index">Home</Link></li>
+                                <li><Link to="/Home">Home</Link></li>
                                 <li>Service Details</li>
                             </ul>
                         </div>
@@ -323,179 +267,6 @@ function Service_details() {
             </section>
             {/* <!--====== Process Section End ======-->
         
-            <!--====== Portfolio Section Start ======--> */}
-            <section className="portfolio-section section-gap">
-                <div className="container">
-                    <div className="section-heading text-center mb-50">
-                        <h2 className="title">Some Of Our Latest Projects</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
-                    </div>
-
-                    <div className="portfolio-filter">
-                        <ul>
-                            <li data-filter="*" className="active">Show All</li>
-                            <li data-filter=".design">Design</li>
-                            <li data-filter=".motions">Motions</li>
-                            <li data-filter=".graphics">Graphics</li>
-                            <li data-filter=".branding">Branding</li>
-                        </ul>
-                    </div>
-                    <div className="row filter-items">
-                        <div className="col-lg-4 col-sm-6 filter-item design graphics">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/05.jpg" alt="portfolio-05" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">Digital Agency Template</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 filter-item motions branding">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/06.jpg" alt="portfolio-06" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">Chatbot Web Template</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 filter-item design graphics">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/07.jpg" alt="portfolio-07" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">Digital Products Design</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 filter-item motions branding">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/08.jpg" alt="portfolio-08" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">Digital Agency Template</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 filter-item design graphics">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/09.jpg" alt="portfolio-09" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">Fitness Program Template</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 filter-item motions branding">
-                            <div className="portfolio-items-two mt-50">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/10.jpg" alt="portfolio-10" />
-
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                </div>
-                                <div className="portfolio-content">
-                                    <h4 className="title"><Link to="/Portfolio_details">E-Wallet Template</Link></h4>
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            {/* <!--====== Portfolio Section End ======-->
-        
-            <!--====== Consultation Section Start ======--> */}
-            <section className="consultation-section section-gap bg-cover-center triangle-pattern-left have-blob-image overflow-hidden" styles="background-image: url(assets/img/consultation-bg.jpg);">
-                <div className="container">
-                    <div className="row justify-content-lg-between align-items-center justify-content-center">
-                        <div className="col-lg-5 col-md-10">
-                            <div className="consultation-form-area">
-                                <div className="consultation-form">
-                                    <h3 className="title">Free Consultation</h3>
-                                    <p className="subtitle">Get More SEO Updates</p>
-                                    <form action="#">
-                                        <div className="input-field">
-                                            <input type="text" placeholder="Full Name" />
-                                        </div>
-                                        <div className="input-field">
-                                            <input type="text" placeholder="Email Address" />
-                                        </div>
-                                        <div className="input-field">
-                                            <input type="text" placeholder="Phone Number" />
-                                        </div>
-                                        <div className="input-field">
-                                            <select>
-                                                <option value="1" disabled selected>Subject</option>
-                                                <option value="2">Subject One</option>
-                                                <option value="3">Subject Two</option>
-                                                <option value="4">Subject Three</option>
-                                            </select>
-                                        </div>
-                                        <div className="input-field">
-                                            <button type="submit" className="template-btn">Get Consultations <i className="far fa-long-arrow-right"></i></button>
-                                        </div>
-                                    </form>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-7 col-md-10">
-                            <div className="fancy-image-gallery content-l-spacing content-mt-md-50">
-                                <div className="images-wrap">
-                                    <div className="image-one wow fadeInUp" data-wow-delay="0.1s">
-                                        <img src="assets/img/fancy-gallery/01.jpg" alt="fancy-gallery-01" />
-                                    </div>
-                                    <div className="image-two wow fadeInUp" data-wow-delay="0.2s">
-                                        <img src="assets/img/fancy-gallery/02.jpg" alt="fancy-gallery-02" />
-                                    </div>
-                                    <div className="image-three wow fadeInUp" data-wow-delay="0.3s">
-                                        <img src="assets/img/fancy-gallery/03.jpg" alt="fancy-gallery-03" />
-                                    </div>
-                                    <div className="image-four wow fadeInUp" data-wow-delay="0.4s">
-                                        <img src="assets/img/fancy-gallery/04.jpg" alt="fancy-gallery-04" />
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div className="blob-image">
-                    <img src="assets/img/shape/blob-white.png" alt="" />
-                </div>
-            </section>
-            {/* <!--====== Consultation Section End ======-->
-        
             <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
@@ -601,7 +372,7 @@ function Service_details() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @2021 <Link to="#">Tilke</Link> All Right Reserve
+                        Copyright @ 2023 All Right Reserve, Share By  <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
                     </div>
                 </div>
             </footer>
@@ -612,4 +383,4 @@ function Service_details() {
     );
 }
 
-export default Service_details;
+export default Web_and_App;

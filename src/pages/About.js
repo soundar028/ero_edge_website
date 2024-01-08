@@ -17,72 +17,43 @@ function About() {
 
     <!--====== Start Header ======--> */}
             <header className="template-header absolute-header navbar-left sticky-header">
-                <div className="topbar">
-                    <p>Let's make something great together.</p>
-                </div>
                 <div className="container">
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <Link to="/Index">
+                                <Link to="/Home">
                                     <img src="assets/img/logo.png" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Index">Home</Link>
+                                        <Link to="/Home">Home</Link>
+                                    </li>
+                                    <li>
+                                        <Link to="#">Services</Link>
                                         <ul className="submenu">
-                                            <li><Link to="/Index">SEO Agency</Link></li>
-                                            <li><Link to="/Index_2">Digital Agency</Link></li>
-                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                            <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                            <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                            <li><Link to="/UX_service">UX as Service</Link></li>
+                                            <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Marketing_services">Services</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                            <li><Link to="/Agency_services">Agency Services</Link></li>
-                                            <li><Link to="/Service_details">Services Details</Link></li>
-                                        </ul>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
-                                        <Link to="/Portfolio">Works</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Portfolio">Works One</Link></li>
-                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                        </ul>
+                                        <Link to="/About" className="active">About Us</Link>
                                     </li>
-                                    <li>
-                                        <Link to="/Blog_standard">Blog</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                            <li><Link to="/Blog_details">Blog Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="#" className="active">Pages</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/About">About Us</Link></li>
-                                            <li><Link to="/Contact">Contact</Link></li>
-                                            <li><Link to="/Pricing">Pricing</Link></li>
-                                            <li><Link to="/Faq">Faq</Link></li>
-                                            <li><Link to="/Team">Our Team</Link></li>
-                                            <li><Link to="/Team_details">Team Details</Link></li>
-                                            <li><Link to="/Shop">Shop</Link></li>
-                                            <li><Link to="/Shop_details">Shop Details</Link></li>
-                                        </ul>
-                                    </li>
+
                                 </ul>
                             </nav>
                         </div>
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <Link to="#" className="template-btn">
-                                        Let’s Talk
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
@@ -107,49 +78,23 @@ function About() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Index">Home</Link>
+                                    <Link to="/Home">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="#">Services</Link>
                                     <ul className="submenu">
-                                        <li><Link to="/Index">SEO Agency</Link></li>
-                                        <li><Link to="/Index_2">Digital Agency</Link></li>
-                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                        <li><Link to="/UX_service">UX as Service</Link></li>
+                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Marketing_services">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                        <li><Link to="/Agency_services">Agency Services</Link></li>
-                                        <li><Link to="/Service_details">Services Details</Link></li>
-                                    </ul>
+                                    <Link to="/Careers">Careers</Link>
+
                                 </li>
                                 <li>
-                                    <Link to="/Portfolio">Works</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Portfolio">Works One</Link></li>
-                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Blog_standard">Blog</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                        <li><Link to="/Blog_details">Blog Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="#" className="active">Pages</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="/Contact">Contact</Link></li>
-                                        <li><Link to="/Pricing">Pricing</Link></li>
-                                        <li><Link to="/Faq">Faq</Link></li>
-                                        <li><Link to="/Team">Our Team</Link></li>
-                                        <li><Link to="/Team_details">Team Details</Link></li>
-                                        <li><Link to="/Shop">Shop</Link></li>
-                                        <li><Link to="/Shop_details">Shop Details</Link></li>
-                                    </ul>
+                                    <Link to="/About">About us</Link>
                                 </li>
                             </ul>
                         </nav>
@@ -171,7 +116,7 @@ function About() {
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
                                 <li>
-                                    <Link to="Index">Home</Link>
+                                    <Link to="/Home">Home</Link>
                                 </li>
                                 <li>
                                     About Us
@@ -303,141 +248,9 @@ function About() {
                         </div>
                     </div>
                 </section>
-                {/* <!--====== Service Section End ======-->
-
-        <!--====== Team Section Start ======--> */}
-                <section className="team-section section-gap-bottom">
-                    <div className="container-fluid container-1600">
-                        <div className="row team-member-items">
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/01.jpg" alt="team-member-01" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Geraldo M. Lundy</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/02.jpg" alt="team-member-02" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Sevin P. Gonzalez</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/03.jpg" alt="team-member-03" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Michael K. Walker</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/04.jpg" alt="team-member-04" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Geraldo M. Lundy</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/05.jpg" alt="team-member-05" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Steven H. Brown</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/06.jpg" alt="team-member-06" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Dana J. Bingham</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/07.jpg" alt="team-member-07" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Russell K. McCormick</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                            <div className="col-xl-3 col-lg-4 col-sm-6">
-                                <div className="member-item mt-30">
-                                    <div className="member-photo">
-                                        <img src="assets/img/team-member/08.jpg" alt="team-member-08" />
-                                        <ul className="social-icons">
-                                            <li><Link to="#"><i className="fab fa-facebook-f"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-twitter"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-linkedin-in"></i></Link></li>
-                                            <li><Link to="#"><i className="fab fa-youtube"></i></Link></li>
-                                        </ul>
-                                    </div>
-                                    <h4 className="name"><Link to="#">Michael H. Thompson</Link></h4>
-                                    <span className="title">Senior Manager</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-                {/* <!--====== Team Section End ======--> */}
-
-                <div className="animate-icon d-none d-lg-block">
-                    <img src="assets/img/shape/gradient-pipe.png" alt="icon" className="animate-rotate-me" />
-                </div>
             </div>
+
+            {/* <!--====== Service Section End ======--> */}
 
             {/* <!--====== Counter Section Start ======--> */}
             <section className="counter-section counter-boxed">
@@ -652,7 +465,7 @@ function About() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2021 All Right Reserve, Share By <Link to="https://nullphpscript.com">Nulled PHP Scripts</Link>
+                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
                     </div>
                 </div>
             </footer>

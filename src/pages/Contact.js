@@ -16,64 +16,34 @@ function Contact() {
             {/* <!--====== End Preloader ======-->
         
             <!--====== Start Header ======--> */}
-            <header className="template-header absolute-header navbar-left sticky-header">
-                <div className="topbar">
-                    <p>Let's make something great together.</p>
-                </div>
+            <header className="template-header absolute-header navbar-left header-gradient-bg sticky-header">
                 <div className="container">
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <Link to="/Index">
+                                <Link to="/Home">
                                     <img src="assets/img/logo.png" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Index">Home</Link>
+                                        <Link to="/Home">Home</Link>
+                                    </li>
+                                    <li>
+                                        <Link to="#">Services</Link>
                                         <ul className="submenu">
-                                            <li><Link to="/Index">SEO Agency</Link></li>
-                                            <li><Link to="/Index_2">Digital Agency</Link></li>
-                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                            <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                            <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                            <li><Link to="/UX_service">UX as Service</Link></li>
+                                            <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Marketing_services">Services</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                            <li><Link to="/Agency_services">Agency Services</Link></li>
-                                            <li><Link to="/Service_details">Services Details</Link></li>
-                                        </ul>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
-                                        <Link to="/Portfolio">Works</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Portfolio">Works One</Link></li>
-                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="/Blog_standard">Blog</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                            <li><Link to="/Blog_details">Blog Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="#" className="active">Pages</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/About">About Us</Link></li>
-                                            <li><Link to="/Contact">Contact</Link></li>
-                                            <li><Link to="/Pricing">Pricing</Link></li>
-                                            <li><Link to="/Faq">Faq</Link></li>
-                                            <li><Link to="/Team">Our Team</Link></li>
-                                            <li><Link to="/Team_details">Team Details</Link></li>
-                                            <li><Link to="/Shop">Shop</Link></li>
-                                            <li><Link to="/Shop_details">Shop Details</Link></li>
-                                        </ul>
+                                        <Link to="/About">About Us</Link>
                                     </li>
                                 </ul>
                             </nav>
@@ -81,8 +51,8 @@ function Contact() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <Link to="#" className="template-btn">
-                                        Let’s Talk
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
@@ -107,49 +77,22 @@ function Contact() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Index" className="active">Home</Link>
+                                    <Link to="/Homex">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="#">Services</Link>
                                     <ul className="submenu">
-                                        <li><Link to="/Index">SEO Agency</Link></li>
-                                        <li><Link to="/Index_2">Digital Agency</Link></li>
-                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                        <li><Link to="/UX_service">UX as Service</Link></li>
+                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Marketing_services">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                        <li><Link to="/Agency_services">Agency Services</Link></li>
-                                        <li><Link to="/Service_details">Services Details</Link></li>
-                                    </ul>
+                                    <Link to="/Careers">Careers</Link>
                                 </li>
                                 <li>
-                                    <Link to="/Portfolio">Works</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Portfolio">Works One</Link></li>
-                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Blog_standard">Blog</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                        <li><Link to="/Blog_details">Blog Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="#" className="active">Pages</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="/Contact">Contact</Link></li>
-                                        <li><Link to="/Pricing">Pricing</Link></li>
-                                        <li><Link to="/Faq">Faq</Link></li>
-                                        <li><Link to="/Team">Our Team</Link></li>
-                                        <li><Link to="/Team_details">Team Details</Link></li>
-                                        <li><Link to="/Shop">Shop</Link></li>
-                                        <li><Link to="/Shop_details">Shop Details</Link></li>
-                                    </ul>
+                                    <Link to="/About">About Us</Link>
                                 </li>
                             </ul>
                         </nav>
@@ -170,7 +113,7 @@ function Contact() {
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
-                                <li><Link to="/Index">Home</Link></li>
+                                <li><Link to="/Home">Home</Link></li>
                                 <li>Contact Us</li>
                             </ul>
                         </div>
@@ -391,7 +334,7 @@ function Contact() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @2021 <Link to="#">Tilke</Link> All Right Reserve
+                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
                     </div>
                 </div>
             </footer>

@@ -2,7 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 
-function Index() {
+function Home() {
     return (
         <div>    {/* <!--====== Start Preloader ======--> */}
 
@@ -17,61 +17,34 @@ function Index() {
 
             {/* <!--====== Start Header ======--> */}
 
-            <header className="template-header absolute-header navbar-left header-gradient-bg sticky-header">
-                <div className="container-fluid container-1450">
+            <header className="template-header absolute-header navbar-left sticky-header">
+                <div className="container">
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <Link to="/Index">
+                                <Link to="/Home">
                                     <img src="assets/img/logo.png" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Index" className="active">Home</Link>
+                                        <Link to="/Home" className="active">Home</Link>
+                                    </li>
+                                    <li>
+                                        <Link to="#">Services</Link>
                                         <ul className="submenu">
-                                            <li><Link to="/Index">SEO Agency</Link></li>
-                                            <li><Link to="/Index_2">Digital Agency</Link></li>
-                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                            <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                            <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                            <li><Link to="/UX_service">UX as Service</Link></li>
+                                            <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Marketing_services">Services</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                            <li><Link to="/Agency_services">Agency Services</Link></li>
-                                            <li><Link to="/Service_details">Services Details</Link></li>
-                                        </ul>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
-                                        <Link to="/Portfolio">Works</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Portfolio">Works One</Link></li>
-                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="/Blog_standard">Blog</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                            <li><Link to="/Blog_details">Blog Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="#">Pages</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/About">About Us</Link></li>
-                                            <li><Link to="/Contact">Contact</Link></li>
-                                            <li><Link to="/Pricing">Pricing</Link></li>
-                                            <li><Link to="/Faq">Faq</Link></li>
-                                            <li><Link to="/Team">Our Team</Link></li>
-                                            <li><Link to="/Team_details">Team Details</Link></li>
-                                            <li><Link to="/Shop">Shop</Link></li>
-                                            <li><Link to="/Shop_details">Shop Details</Link></li>
-                                        </ul>
+                                        <Link to="/About">About Us</Link>
                                     </li>
                                 </ul>
                             </nav>
@@ -79,12 +52,8 @@ function Index() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-md-block">
-                                    <Link to="#" className="template-btn bordered-btn">
-                                        Sign In
-                                        <i className="far fa-long-arrow-right"></i>
-                                    </Link>
-                                    <Link to="#" className="template-btn">
-                                        Let’s Talk
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
@@ -111,49 +80,22 @@ function Index() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Index" className="active">Home</Link>
+                                    <Link to="/Home" className="active">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="#">Services</Link>
                                     <ul className="submenu">
-                                        <li><Link to="/Index">SEO Agency</Link></li>
-                                        <li><Link to="/Index_2">Digital Agency</Link></li>
-                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                        <li><Link to="/UX_service">UX as Service</Link></li>
+                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Marketing_services">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                        <li><Link to="/Agency_services">Agency Services</Link></li>
-                                        <li><Link to="/Service_details">Services Details</Link></li>
-                                    </ul>
+                                    <Link to="/Careers">Careers</Link>
                                 </li>
                                 <li>
-                                    <Link to="/Portfolio">Works</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Portfolio">Works One</Link></li>
-                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Blog_standard">Blog</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                        <li><Link to="/Blog_details">Blog Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="#">Pages</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="/Contact">Contact</Link></li>
-                                        <li><Link to="/Pricing">Pricing</Link></li>
-                                        <li><Link to="/Faq">Faq</Link></li>
-                                        <li><Link to="/Team">Our Team</Link></li>
-                                        <li><Link to="/Team_details">Team Details</Link></li>
-                                        <li><Link to="/Shop">Shop</Link></li>
-                                        <li><Link to="/Shop_details">Shop Details</Link></li>
-                                    </ul>
+                                    <Link to="/About">About US</Link>
                                 </li>
                             </ul>
                         </nav>
@@ -240,7 +182,7 @@ function Index() {
             <section className="service-section section-gap">
                 <div className="container">
                     <div className="section-heading text-center mb-30">
-                        <h2 className="title">Services We Provide</h2>
+                        <h2 className="title">Services We Offer</h2>
                         <span className="tagline">Best SEO Optimization Agency</span>
                     </div>
                     <div className="row align-items-center justify-content-center">
@@ -350,69 +292,9 @@ function Index() {
                         </div>
                     </div>
                 </div>
-                <div className="container-fluid container-1600 section-gap-top">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Popular Case Studies</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
-                    </div>
-                    <div className="row">
-                        <div className="col-lg-3 col-sm-6">
-                            <div className="portfolio-items-one mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/01.jpg" alt="portfolio-1" />
-                                </div>
-                                <div className="portfolio-content">
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                    <h4 className="title"><Link to="#">SEO Marketing Ideas</Link></h4>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-sm-6">
-                            <div className="portfolio-items-one mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/02.jpg" alt="portfolio-2" />
-                                </div>
-                                <div className="portfolio-content">
-                                    <div className="categories">
-                                        <Link to="#">Business Planning</Link>
-                                    </div>
-                                    <h4 className="title"><Link to="#">Strategy For Business</Link></h4>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-sm-6">
-                            <div className="portfolio-items-one mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/03.jpg" alt="portfolio-3" />
-                                </div>
-                                <div className="portfolio-content">
-                                    <div className="categories">
-                                        <Link to="#">Marketing Strategy</Link>
-                                    </div>
-                                    <h4 className="title"><Link to="#">Social Media Marketing</Link></h4>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-sm-6">
-                            <div className="portfolio-items-one mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/04.jpg" alt="portfolio-4" />
-                                </div>
-                                <div className="portfolio-content">
-                                    <div className="categories">
-                                        <Link to="#">SEO Optimizations</Link>
-                                    </div>
-                                    <h4 className="title"><Link to="#">Products Engineering</Link></h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </section>
 
-            {/* <!--====== Case & Work Process Section End ======-->
+            {/* <!--======= Work Process Section End ======-->
 
     <!--====== Testimonial Section Start ======--> */}
 
@@ -504,155 +386,6 @@ function Index() {
             </section>
 
             {/* <!--====== Testimonial Section End ======-->
-
-    <!--====== Consultation Section Start ======--> */}
-
-            <section className="consultation-section section-polygon-bg section-gap bg-color-primary">
-                <div className="container">
-                    <div className="row justify-content-center">
-                        <div className="col-xl-10">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-md-9">
-                                    <div className="consultation-text text-white pr-xl-5">
-                                        <div className="section-heading heading-white mb-30">
-                                            <h2 className="title">Better Way To Get  More Updates</h2>
-                                            <span className="tagline">Best SEO Optimization Agency</span>
-                                        </div>
-                                        <p>
-                                            Sed ut perspiciatis unde omnis natus error luptatem accusantium doloremque laudantium, totam rem apea eaque quae abillo inventore veritatis quasi architecto beatae vitae dicta sunt explica boemo enim
-                                        </p>
-                                        <div className="counter-items row">
-                                            <div className="col-lg-6">
-                                                <div className="counter-item counter-white mt-40">
-                                                    <div className="counter-wrap">
-                                                        <span className="counter">950</span>
-                                                        <span className="suffix">+</span>
-                                                    </div>
-                                                    <h6 className="title">Project Complate</h6>
-                                                </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="counter-item counter-white mt-40">
-                                                    <div className="counter-wrap">
-                                                        <span className="counter">950</span>
-                                                        <span className="suffix">+</span>
-                                                    </div>
-                                                    <h6 className="title">Project Complate</h6>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-lg-6 col-md-8 wow fadeInUp">
-                                    <div className="consultation-form-area pl-xl-3 content-mt-md-50">
-                                        <div className="consultation-form">
-                                            <h3 className="title">Free Consultation</h3>
-                                            <p className="subtitle">Get More SEO Updates</p>
-                                            <form action="#">
-                                                <div className="input-field">
-                                                    <input type="text" placeholder="Full Name" />
-                                                </div>
-                                                <div className="input-field">
-                                                    <input type="text" placeholder="Email Address" />
-                                                </div>
-                                                <div className="input-field">
-                                                    <input type="text" placeholder="Phone Number" />
-                                                </div>
-                                                <div className="input-field">
-                                                    <select>
-                                                        <option defaultValue="1" disabled selected>Subject</option>
-                                                        <option value="2">Subject One</option>
-                                                        <option value="3">Subject Two</option>
-                                                        <option value="4">Subject Three</option>
-                                                    </select>
-                                                </div>
-                                                <div className="input-field">
-                                                    <button type="submit" className="template-btn">Get Consultations <i className="far fa-long-arrow-right"></i></button>
-                                                </div>
-                                            </form>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* <!--====== Consultation Section End ======-->
-
-    <!--====== Latest New Section Start ======--> */}
-
-            <section className="latest-post-section section-gap">
-                <div className="container">
-                    <div className="section-heading text-center mb-20">
-                        <h2 className="title">Latest Blog & News</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
-                    </div>
-
-                    <div className="latest-post-bordered">
-                        <div className="post-bordered-item">
-                            <div className="latest-post-box mt-40">
-                                <h4 className="post-title">
-                                    <Link to="#">Guide To Newly Suppored Modern CSS Pseudo</Link>
-                                </h4>
-                                <div className="post-meta">
-                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
-                                </div>
-                                <div className="post-thumb">
-                                    <img src="assets/img/latest-post/01.jpg" alt="" />
-                                </div>
-                                <div className="post-content">
-                                    <p>
-                                        Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
-                                    </p>
-                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="post-bordered-item">
-                            <div className="latest-post-box mt-40">
-                                <h4 className="post-title">
-                                    <Link to="#">Deep Dive Into Eleventy Static Site Generator</Link>
-                                </h4>
-                                <div className="post-meta">
-                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
-                                </div>
-                                <div className="post-thumb">
-                                    <img src="assets/img/latest-post/02.jpg" alt="" />
-                                </div>
-                                <div className="post-content">
-                                    <p>
-                                        Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
-                                    </p>
-                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="post-bordered-item">
-                            <div className="latest-post-box mt-40">
-                                <h4 className="post-title">
-                                    <Link to="#">Context And Variables In Hugo Site Generator</Link>
-                                </h4>
-                                <div className="post-meta">
-                                    <Link to="#"><i className="far fa-calculator"></i>25 September 2021</Link>
-                                </div>
-                                <div className="post-thumb">
-                                    <img src="assets/img/latest-post/03.jpg" alt="" />
-                                </div>
-                                <div className="post-content">
-                                    <p>
-                                        Sit amet consecte adipiscing eiusmod see tempor incididunt labore dolore
-                                    </p>
-                                    <Link to="#" className="template-btn bg-primary-10">Read More <i className="far fa-long-arrow-right"></i></Link>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* <!--====== Latest New Section End ======-->
 
     <!--====== Call To Action Start ======--> */}
 
@@ -763,7 +496,7 @@ function Index() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2021 All Right Reserve, Share By <Link to="https://nullphpscript.com">Nulled PHP Scripts</Link>
+                        Copyright @ 2023 All Right Reserve, Share By   <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
                     </div>
                 </div>
             </footer>
@@ -774,5 +507,5 @@ function Index() {
     )
 }
 
-export default Index;
+export default Home;
 

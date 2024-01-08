@@ -3,79 +3,49 @@ import { Link } from "react-router-dom";
 
 
 
-
-function Portfolio_2() {
+function Custom_soft() {
     return (
 
         <div>
             {/* <!--====== Start Preloader ======--> */}
             {/* <div id="preloader">
-        <div id="loading-center">
-            <div id="object"></div>
-        </div>
-    </div> */}
-            {/* <!--====== End Preloader ======-->
-
-    <!--====== Start Header ======--> */}
-            <header className="template-header absolute-header navbar-left sticky-header">
-                <div className="topbar">
-                    <p>Let's make something great together.</p>
+                <div id="loading-center">
+                    <div id="object"></div>
                 </div>
+            </div> */}
+            {/* <!--====== End Preloader ======-->
+        
+            <!--====== Start Header ======--> */}
+            <header className="template-header absolute-header navbar-left sticky-header">
                 <div className="container">
                     <div className="header-inner">
                         <div className="header-left">
                             <div className="site-logo">
-                                <Link to="/Index">
+                                <Link to="/Home">
                                     <img src="assets/img/logo.png" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Index">Home</Link>
+                                        <Link to="/Home">Home</Link>
+                                    </li>
+                                    <li>
+                                        <Link to="/#" className="active">Services</Link>
                                         <ul className="submenu">
-                                            <li><Link to="/Index">SEO Agency</Link></li>
-                                            <li><Link to="/Index_2">Digital Agency</Link></li>
-                                            <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                            <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                            <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                            <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                            <li><Link to="/UX_service">UX as Service</Link></li>
+                                            <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Marketing_services">Services</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                            <li><Link to="/Agency_services">Agency Services</Link></li>
-                                            <li><Link to="/Service_details">Services Details</Link></li>
-                                        </ul>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
-                                        <Link to="/Portfolio" className="active">Works</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Portfolio">Works One</Link></li>
-                                            <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                            <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                        </ul>
+                                        <Link to="/About">About Us</Link>
                                     </li>
-                                    <li>
-                                        <Link to="/Blog_standard">Blog</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/Blog_standard">Blog Standard</Link></li>
-                                            <li><Link to="/Blog_details">Blog Details</Link></li>
-                                        </ul>
-                                    </li>
-                                    <li>
-                                        <Link to="#">Pages</Link>
-                                        <ul className="submenu">
-                                            <li><Link to="/About">About Us</Link></li>
-                                            <li><Link to="/Contact">Contact</Link></li>
-                                            <li><Link to="/Pricing">Pricing</Link></li>
-                                            <li><Link to="/Faq">Faq</Link></li>
-                                            <li><Link to="/Team">Our Team</Link></li>
-                                            <li><Link to="/Team_details">Team Details</Link></li>
-                                            <li><Link to="/Shop">Shop</Link></li>
-                                            <li><Link to="/Shop_details">Shop Details</Link></li>
-                                        </ul>
-                                    </li>
+
                                 </ul>
                             </nav>
                         </div>
@@ -83,7 +53,7 @@ function Portfolio_2() {
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
                                     <Link to="#" className="template-btn">
-                                        Let’s Talk
+                                        Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
@@ -108,49 +78,22 @@ function Portfolio_2() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Index">Home</Link>
+                                    <Link to="/Home">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="/#" className="active">Services</Link>
                                     <ul className="submenu">
-                                        <li><Link to="/Index">SEO Agency</Link></li>
-                                        <li><Link to="/Index_2">Digital Agency</Link></li>
-                                        <li><Link to="/Index_3">Marketing Agency</Link></li>
-                                        <li><Link to="/Index_4">Digital Agency Dark</Link></li>
+                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
+                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
+                                        <li><Link to="/UX_service">UX as Service</Link></li>
+                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Marketing_services">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Marketing_services">Marketing Services</Link></li>
-                                        <li><Link to="/Agency_services">Agency Services</Link></li>
-                                        <li><Link to="/service_details">Services Details</Link></li>
-                                    </ul>
+                                    <Link to="/Careers">Careers</Link>
                                 </li>
                                 <li>
-                                    <Link to="/Portfolio" className="active">Works</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Portfolio">Works One</Link></li>
-                                        <li><Link to="/Portfolio_2">Works Two</Link></li>
-                                        <li><Link to="/Portfolio_details">Works Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Blog_standard">Blog</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/log_standard">Blog Standard</Link></li>
-                                        <li><Link to="/Blog_details">Blog Details</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="#">Pages</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="/Contact">Contact</Link></li>
-                                        <li><Link to="/Pricing">Pricing</Link></li>
-                                        <li><Link to="/Faq">Faq</Link></li>
-                                        <li><Link to="/Team">Our Team</Link></li>
-                                        <li><Link to="/Team_details">Team Details</Link></li>
-                                        <li><Link to="/Shop">Shop</Link></li>
-                                        <li><Link to="/Shop_details">Shop Details</Link></li>
-                                    </ul>
+                                    <Link to="/About">About Us</Link>
                                 </li>
                             </ul>
                         </nav>
@@ -161,113 +104,160 @@ function Portfolio_2() {
                 </div>
             </header>
             {/* <!--====== End Header ======-->
-
-    <!--====== Page Title Area Start ======--> */}
+        
+            <!--====== Page Title Area Start ======--> */}
             <section className="page-title-area">
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-md-6">
-                            <h2 className="page-title">Portfolio</h2>
+                            <h2 className="page-title">Service Details</h2>
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
-                                <li><Link to="/Index">Home</Link></li>
-                                <li>Portfolio</li>
+                                <li><Link to="/Home">Home</Link></li>
+                                <li>Service Details</li>
                             </ul>
                         </div>
                     </div>
                 </div>
             </section>
             {/* <!--====== Page Title Area End ======-->
-
-    <!--====== Portfolio Section Start ======--> */}
-            <section className="portfolio-section section-gap-top-less">
-                <div className="container-fluid fluid-p-70">
-                    <div className="row">
-                        <div className="col-lg-6">
-                            <div className="portfolio-items-two no-content mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/14.jpg" alt="portfolio-14" />
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
+        
+            <!--====== Service Area Started ======--> */}
+            <section className="service-top-area section-gap">
+                <div className="container">
+                    <div className="row align-items-center justify-content-center">
+                        <div className="col-lg-6 col-md-9 col-sm-10">
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/illustrations/service-illustration-2.png" alt="service-illustration-2" className="animate-float-bob-y" />
+                            </div>
+                        </div>
+                        <div className="col-lg-6 col-md-10">
+                            <div className="service-top-content pl-xl-4">
+                                <div className="section-heading mb-50">
+                                    <h2 className="title">We’re Very Experience In Digital marketing</h2>
+                                    <span className="tagline">Best SEO Optimization Agency</span>
+                                </div>
+                                <ul className="icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                        <div className="icon">
+                                            <i className="fal fa-desktop-alt"></i>
+                                        </div>
+                                        <div className="content">
+                                            <h5 className="title">Web Development</h5>
+                                            <p>Consectetur adipi scing elit sed eiusmod tempor</p>
+                                        </div>
+                                    </li>
+                                    <li className="wow fadeInUp" data-wow-delay="0.4s">
+                                        <div className="icon">
+                                            <i className="fal fa-desktop-alt"></i>
+                                        </div>
+                                        <div className="content">
+                                            <h5 className="title">Web Development</h5>
+                                            <p>Consectetur adipi scing elit sed eiusmod tempor</p>
+                                        </div>
+                                    </li>
+                                    <li className="wow fadeInUp" data-wow-delay="0.5s">
+                                        <div className="icon">
+                                            <i className="fal fa-desktop-alt"></i>
+                                        </div>
+                                        <div className="content">
+                                            <h5 className="title">Web Development</h5>
+                                            <p>Consectetur adipi scing elit sed eiusmod tempor</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {/* <!--====== Service Area End ======-->
+        
+            <!--====== Process Section Start ======--> */}
+            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" styles="background-image: url(assets/img/service-bg-2.jpg);">
+                <div className="container">
+                    <div className="section-heading mb-50 text-center">
+                        <h2 className="title">How To Manage Digital Solutions</h2>
+                        <span className="tagline">Best SEO Optimization Agency</span>
+                    </div>
+                    <div className="process-boxes">
+                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                            <div className="row align-items-center justify-content-center">
+                                <div className="col-lg-6 col-sm-10">
+                                    <div className="process-img">
+                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                    </div>
+                                </div>
+                                <div className="col-lg-6">
+                                    <div className="process-content">
+                                        <span className="process-count">step 01</span>
+                                        <h2 className="title">
+                                            Analysis Project
+                                        </h2>
+                                        <p>
+                                            Sed ut perspiciatis unde omnis iste natus error luptatem accusantium doloremque laudantium, totam rem apeam, eaque ipsa quae illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enipsluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-6">
-                            <div className="row">
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/15.jpg" alt="portfolio-15" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
+                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                            <div className="row align-items-center justify-content-center">
+                                <div className="col-lg-6 col-sm-10 order-lg-last">
+                                    <div className="process-img">
+                                        <img src="assets/img/illustrations/process-2.png" alt="" />
                                     </div>
                                 </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/16.jpg" alt="portfolio-16" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/17.jpg" alt="portfolio-17" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/18.jpg" alt="portfolio-18" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
+                                <div className="col-lg-6">
+                                    <div className="process-content">
+                                        <span className="process-count">step 02</span>
+                                        <h2 className="title">
+                                            Drow Your Projects
+                                        </h2>
+                                        <p>
+                                            Sed ut perspiciatis unde omnis iste natus error luptatem accusantium doloremque laudantium, totam rem apeam, eaque ipsa quae illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enipsluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                                        </p>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-6 order-lg-last">
-                            <div className="portfolio-items-two no-content mt-30">
-                                <div className="portfolio-thumb">
-                                    <img src="assets/img/portfolio/23.jpg" alt="portfolio-23" />
-                                    <Link to="/Portfolio_details" className="portfolio-link"></Link>
+                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                            <div className="row align-items-center justify-content-center">
+                                <div className="col-lg-6 col-sm-10">
+                                    <div className="process-img">
+                                        <img src="assets/img/illustrations/process-3.png" alt="" />
+                                    </div>
+                                </div>
+                                <div className="col-lg-6">
+                                    <div className="process-content">
+                                        <span className="process-count">step 03</span>
+                                        <h2 className="title">
+                                            Project Monitoring
+                                        </h2>
+                                        <p>
+                                            Sed ut perspiciatis unde omnis iste natus error luptatem accusantium doloremque laudantium, totam rem apeam, eaque ipsa quae illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enipsluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-6">
-                            <div className="row">
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/19.jpg" alt="portfolio-19" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
+                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                            <div className="row align-items-center justify-content-center">
+                                <div className="col-lg-6 col-sm-10 order-lg-last">
+                                    <div className="process-img">
+                                        <img src="assets/img/illustrations/process-4.png" alt="" />
                                     </div>
                                 </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/20.jpg" alt="portfolio-20" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/21.jpg" alt="portfolio-21" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="portfolio-items-two no-content mt-30">
-                                        <div className="portfolio-thumb">
-                                            <img src="assets/img/portfolio/22.jpg" alt="portfolio-22" />
-                                            <Link to="/Portfolio_details" className="portfolio-link"></Link>
-                                        </div>
+                                <div className="col-lg-6">
+                                    <div className="process-content">
+                                        <span className="process-count">step 04</span>
+                                        <h2 className="title">
+                                            Get Your Final Result
+                                        </h2>
+                                        <p>
+                                            Sed ut perspiciatis unde omnis iste natus error luptatem accusantium doloremque laudantium, totam rem apeam, eaque ipsa quae illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enipsluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                                        </p>
                                     </div>
                                 </div>
                             </div>
@@ -275,9 +265,9 @@ function Portfolio_2() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Portfolio Section End ======-->
-
-    <!--====== Call To Action Start ======--> */}
+            {/* <!--====== Process Section End ======-->
+        
+            <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
@@ -307,8 +297,8 @@ function Portfolio_2() {
                 </div>
             </section>
             {/* <!--====== Call To Action End ======-->
-
-    <!--====== Template Footer Start ======--> */}
+        
+            <!--====== Template Footer Start ======--> */}
             <footer className="template-footer">
                 <div className="container">
                     <div className="footer-widgets-area">
@@ -338,7 +328,7 @@ function Portfolio_2() {
                                     <ul>
                                         <li><Link to="#">SEO Optimization</Link></li>
                                         <li><Link to="#">Digital Marketing</Link></li>
-                                        <li><Link tof="#">IT Consulting</Link></li>
+                                        <li><Link to="#">IT Consulting</Link></li>
                                         <li><Link to="#">Product Design</Link></li>
                                         <li><Link to="#">Web Development</Link></li>
                                         <li><Link to="#">Email Marketing</Link></li>
@@ -382,11 +372,10 @@ function Portfolio_2() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @2021 <Link to="#">Tilke</Link> All Right Reserve
+                        Copyright @ 2023 All Right Reserve, Share By  <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
                     </div>
                 </div>
             </footer>
-
             {/* <!--====== Template Footer End ======--> */}
 
         </div>
@@ -394,4 +383,4 @@ function Portfolio_2() {
     );
 }
 
-export default Portfolio_2;
+export default Custom_soft;

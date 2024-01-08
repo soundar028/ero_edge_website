@@ -1,25 +1,12 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Index from './pages/Index';
-import Index_2 from './pages/Index_2';
-import Index_3 from './pages/Index_3';
-import Index_4 from './pages/Index_4';
 import About from './pages/About';
-import Agency_services from './pages/Agency_services';
-import Blog_details from './pages/Blog_details';
-import Blog_standard from './pages/Blog_standard';
+import Careers from './pages/Careers';
 import Contact from './pages/Contact';
-import Faq from './pages/Faq';
-import Marketing_services from './pages/Marketing_services';
-import Portfolio_2 from './pages/Portfolio_2';
-import Portfolio_details from './pages/Portfolio_details';
-import Portfolio from './pages/Portfolio';
-import Pricing from './pages/Pricing';
-import Service_details from './pages/Service_details';
-import Shop_details from './pages/Shop_details';
-import Shop from './pages/Shop';
-import Team_details from './pages/Team_details';
-import Team from './pages/Team';
-
+import Custom_soft from './pages/Custom_soft';
+import Home from './pages/Home';
+import Set_us from './pages/Set_us';
+import UX_service from './pages/UX_service';
+import Web_and_App from './pages/Web_and_App';
 
 
 function App() {
@@ -27,27 +14,15 @@ function App() {
     <div>
       <BrowserRouter>
         <Routes>
-          <Route index element={<Index />} />
-          <Route path="/Index" element={<Index />} />
-          <Route path="/Index_2" element={<Index_2 />} />
-          <Route path="/Index_3" element={<Index_3 />} />
-          <Route path="/Index_4" element={<Index_4 />} />
+          <Route index element={<Home />} />
           <Route path="/About" element={<About />} />
-          <Route path="/Agency_services" element={<Agency_services />} />
-          <Route path="/Blog_details" element={<Blog_details />} />
-          <Route path="/Blog_standard" element={<Blog_standard />} />
+          <Route path="/Careers" element={<Careers />} />
           <Route path="/Contact" element={<Contact />} />
-          <Route path="/Faq" element={<Faq />} />
-          <Route path="/Marketing_services" element={<Marketing_services />} />
-          <Route path="/Portfolio_2" element={<Portfolio_2 />} />
-          <Route path="/Portfolio_details" element={<Portfolio_details />} />
-          <Route path="/Portfolio" element={<Portfolio />} />
-          <Route path="/Pricing" element={<Pricing />} />
-          <Route path="/Service_details" element={<Service_details />} />
-          <Route path="/Shop_details" element={<Shop_details />} />
-          <Route path="/Shop" element={<Shop />} />
-          <Route path="/Team_details" element={<Team_details />} />
-          <Route path="/Team" element={<Team />} />
+          <Route path="/Custom_soft" element={<Custom_soft />} />
+          <Route path="/Home" element={<Home />} />
+          <Route path="/Set_us" element={<Set_us />} />
+          <Route path="/UX_service" element={<UX_service />} /> 
+          <Route path="/Web_and_App" element={<Web_and_App />} />
         </Routes>
       </BrowserRouter>
     </div>
