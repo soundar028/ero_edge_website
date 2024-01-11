@@ -148,7 +148,7 @@ function Web_app() {
                                 <div className="row align-items-center justify-content-center">
                                     <div className="col-lg-6 col-md-9 col-sm-10">
                                         <div className="service-illustration pr-lg-4 content-mb-md-50">
-                                            <img src="assets/img/illustrations/service-illustration-2.png" alt="service-illustration-2" className="animate-float-bob-y" />
+                                            <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-2" className="animate-float-bob-y" />
                                         </div>
                                     </div>
                                     <div className="col-lg-6 col-md-10">
@@ -261,7 +261,7 @@ function Web_app() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Why Choose Ero Edge for Software Development:
+                                                    Why Choose Ero Edge for Web Application Development:
                                                     </h2>
                                                     <p>
                                                         <b>Innovative Solutions:</b> We bring creativity and innovation to every web application project.
@@ -311,7 +311,7 @@ function Web_app() {
                                     </div>
                                     <div className="col-lg-7 col-md-10">
                                         <div className="cta-content">
-                                            <h2 className="title">Ready to Elevate Your Online Presence?  </h2>
+                                            <h2 className="title">Ready to Elevate Your Online Presence ?</h2>
                                             <p className="subtitle">Contact us today to discuss your web application development needs and discover the potential for digital growth and success.</p>
 
                                             <p className="cta-note">Get Every Single Updates</p>

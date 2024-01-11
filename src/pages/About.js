@@ -49,10 +49,12 @@ function About() {
                                                 <li>
                                                     <Link to="#">Services</Link>
                                                     <ul className="submenu">
-                                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
-                                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
-                                                        <li><Link to="/UX_service">UX as Service</Link></li>
-                                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -99,10 +101,12 @@ function About() {
                                             <li>
                                                 <Link to="#">Services</Link>
                                                 <ul className="submenu">
-                                                    <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
-                                                    <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
-                                                    <li><Link to="/UX_service">UX as Service</Link></li>
-                                                    <li><Link to="/Set_us">What Set Us Apart</Link></li>
+                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
                                                 </ul>
                                             </li>
                                             <li>
@@ -195,7 +199,7 @@ function About() {
                                         <h2 className="title">What Sets Us Apart</h2>
                                     </div>
                                     <div className="row justify-content-center">
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp">
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>
@@ -208,7 +212,7 @@ function About() {
                                                 </div>
                                             </div>
                                         </div>
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp">
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>
@@ -221,7 +225,7 @@ function About() {
                                                 </div>
                                             </div>
                                         </div>
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp">
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>

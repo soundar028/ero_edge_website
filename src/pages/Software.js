@@ -69,7 +69,7 @@ function Software() {
                                     <div className="header-right">
                                         <ul className="header-extra">
                                             <li className="header-btns d-none d-sm-block">
-                                                <Link to="#" className="template-btn">
+                                                <Link to="/Contact" className="template-btn">
                                                     Contact Us
                                                     <i className="far fa-long-arrow-right"></i>
                                                 </Link>
@@ -311,7 +311,7 @@ function Software() {
                                     </div>
                                     <div className="col-lg-7 col-md-10">
                                         <div className="cta-content">
-                                            <h2 className="title"> Ready to Transform Your Ideas into Reality?  </h2>
+                                            <h2 className="title"> Ready to Transform Your Ideas into Reality ?</h2>
                                             <p className="subtitle">Contact us today to discuss your software development needs and embark on a journey to digital excellence.</p>
 
                                             <p className="cta-note">Get Every Single Updates</p>

@@ -48,10 +48,12 @@ function Contact() {
                                                 <li>
                                                     <Link to="#">Services</Link>
                                                     <ul className="submenu">
-                                                        <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
-                                                        <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
-                                                        <li><Link to="/UX_service">UX as Service</Link></li>
-                                                        <li><Link to="/Set_us">What Set Us Apart</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -92,15 +94,17 @@ function Contact() {
                                     <nav className="mobile-menu">
                                         <ul className="primary-menu">
                                             <li>
-                                                <Link to="/Homex">Home</Link>
+                                                <Link to="/Home">Home</Link>
                                             </li>
                                             <li>
                                                 <Link to="#">Services</Link>
                                                 <ul className="submenu">
-                                                    <li><Link to="/Custom_soft">Custom S/W Development</Link></li>
-                                                    <li><Link to="/Web_and_app">Web & Mobile App Development</Link></li>
-                                                    <li><Link to="/UX_service">UX as Service</Link></li>
-                                                    <li><Link to="/Set_us">What Set Us Apart</Link></li>
+                                                <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                 </ul>
                                             </li>
                                             <li>
@@ -303,12 +307,12 @@ function Contact() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                    <li><Link to="#">SEO Optimization</Link></li>
-                                                    <li><Link to="#">Digital Marketing</Link></li>
-                                                    <li><Link tof="#">IT Consulting</Link></li>
-                                                    <li><Link to="#">Product Design</Link></li>
-                                                    <li><Link to="#">Web Development</Link></li>
-                                                    <li><Link to="#">Email Marketing</Link></li>
+                                                <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
@@ -316,11 +320,11 @@ function Contact() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                    <li><Link to="#">About Us</Link></li>
+                                                <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
                                                     <li><Link to="#">Need a Career?</Link></li>
                                                     <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="#">Faqs</Link></li>
+                                                    <li><Link to="/Faq">Faqs</Link></li>
                                                     <li><Link to="#">Team Member</Link></li>
                                                 </ul>
                                             </div>

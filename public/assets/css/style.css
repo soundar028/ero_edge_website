@@ -5681,6 +5681,8 @@ textarea {
 	background-color: transparent !important;
 }
 
+/* added by Giriprasath R */
+
 .custom_row{
 	display:-ms-flexbox;
 	display:flex;
@@ -5688,4 +5690,14 @@ textarea {
 	flex-wrap:wrap;
 	margin-right:-15px;
 	margin-left:-15px}
+
+.custom_hero_img{
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index: 1;
+	text-align: right;
+	max-width: 50%;
+	z-index: -1;
+}	
 /*# sourceMappingURL=style.css.map */

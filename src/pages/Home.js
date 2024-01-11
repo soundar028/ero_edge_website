@@ -147,7 +147,7 @@ function Home() {
                                     </div>
                                 </div>
                             </div>
-                            <div className="hero-img d-lg-block wow fadeInRight" data-wow-delay="0.3s">
+                            <div className="custom_hero_img d-lg-block wow fadeInRight" data-wow-delay="0.3s">
                                 <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
                             </div>
                         </section>
@@ -207,7 +207,7 @@ function Home() {
                                     <span className="tagline">Leading Digital Consulting</span>
                                 </div>
                                     <div class="service-boxes justify-content-center custom_row">
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
                                                 <div class="icon">
                                                     <i class="flaticon-seo-2"></i>
@@ -216,7 +216,7 @@ function Home() {
                                                 <p>"Crafting code that transforms concepts into seamless software solutions."</p>
                                             </div>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
                                                 <div class="icon">
                                                     <i class="flaticon-email"></i>
@@ -225,7 +225,7 @@ function Home() {
                                                 <p>"Empowering businesses with dynamic and intuitive web applications."</p>
                                             </div>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
                                                 <div class="icon">
                                                     <i class="flaticon-analysis"></i>
@@ -234,7 +234,7 @@ function Home() {
                                                 <p>"Innovative mobile app development for a connected and mobile-first world."</p>
                                             </div>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.4s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.4s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
                                                 <div class="icon">
                                                     <i class="flaticon-seo"></i>
@@ -243,7 +243,7 @@ function Home() {
                                                 <p>"Harnessing the power of Artificial Intelligence for intelligent solutions."</p>
                                             </div>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.5s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.5s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
                                                 <div class="icon">
                                                     <i class="flaticon-click"></i>
@@ -252,7 +252,7 @@ function Home() {
                                                 <p>"Pioneering solutions with cutting-edge Machine Learning algorithms."</p>
                                             </div>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.6s">
+                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.6s" style={{display:"flex"}}>
                                             <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
                                                 <div class="icon">
                                                     <i class="flaticon-subscription"></i>
