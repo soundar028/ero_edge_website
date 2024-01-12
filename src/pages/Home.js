@@ -126,6 +126,7 @@ function Home() {
                             </div>
                         </header>
                         {/* <!--====== End Header ======--> */}
+
                         {/* <!--====== Start Hero Area ======--> */}
 
                         <section className="hero-area-one">
@@ -145,10 +146,14 @@ function Home() {
                                             </p>
                                         </div>
                                     </div>
-                                </div>
-                            </div>
-                            <div className="custom_hero_img d-lg-block wow fadeInRight" data-wow-delay="0.3s">
+
+                                    <div className="col-lg-6 order-lg-last">
+                            <div className="custom-row d-lg-block wow fadeInRight" data-wow-delay="0.3s">
                                 <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
+                            </div>
+                            </div>
+
+                                </div>
                             </div>
                         </section>
 
@@ -206,68 +211,69 @@ function Home() {
                                     <h2 className="title">Services We Offer</h2>
                                     <span className="tagline">Leading Digital Consulting</span>
                                 </div>
-                                    <div class="service-boxes justify-content-center custom_row">
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
-                                                <div class="icon">
-                                                    <i class="flaticon-seo-2"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/Software">Software Development</Link></h4>
-                                                <p>"Crafting code that transforms concepts into seamless software solutions."</p>
+                                <div class="service-boxes justify-content-center custom_row">
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
+                                            <div class="icon">
+                                                <i class="flaticon-seo-2"></i>
                                             </div>
+                                            <h4 className="title"><Link to="/Software">Software Development</Link></h4>
+                                            <p>"Crafting code that transforms concepts into seamless software solutions."</p>
                                         </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
-                                                <div class="icon">
-                                                    <i class="flaticon-email"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/Web_app"> Web Application Development</Link></h4>
-                                                <p>"Empowering businesses with dynamic and intuitive web applications."</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
-                                                <div class="icon">
-                                                    <i class="flaticon-analysis"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/Mobile_app">Mobile Application Development</Link></h4>
-                                                <p>"Innovative mobile app development for a connected and mobile-first world."</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.4s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
-                                                <div class="icon">
-                                                    <i class="flaticon-seo"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/AI">Artificial Intelligence (AI)</Link></h4>
-                                                <p>"Harnessing the power of Artificial Intelligence for intelligent solutions."</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.5s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
-                                                <div class="icon">
-                                                    <i class="flaticon-click"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/ML">Machine Learning (ML)</Link></h4>
-                                                <p>"Pioneering solutions with cutting-edge Machine Learning algorithms."</p>
-                                            </div>
-                                        </div>
-                                        <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.6s" style={{display:"flex"}}>
-                                            <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
-                                                <div class="icon">
-                                                    <i class="flaticon-subscription"></i>
-                                                </div>
-                                                <h4 className="title"><Link to="/Digital">Digital marketing </Link></h4>
-                                                <p>"Driving digital success through strategic and impactful marketing."</p>
-                                            </div>
-                                        </div>
-                                        
                                     </div>
-                                <div className="col-lg-6 col-md-8 wow fadeInRight">
-                                            <div className="service-img text-center text-lg-right pl-xl-3 content-mt-md-50">
-                                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-y" />
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
+                                            <div class="icon">
+                                                <i class="flaticon-email"></i>
                                             </div>
+                                            <h4 className="title"><Link to="/Web_app"> Web Application Development</Link></h4>
+                                            <p>"Empowering businesses with dynamic and intuitive web applications."</p>
                                         </div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
+                                            <div class="icon">
+                                                <i class="flaticon-analysis"></i>
+                                            </div>
+                                            <h4 className="title"><Link to="/Mobile_app">Mobile Application Development</Link></h4>
+                                            <p>"Innovative mobile app development for a connected and mobile-first world."</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="service-boxes justify-content-center custom_row">
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.4s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-2">
+                                            <div class="icon">
+                                                <i class="flaticon-seo"></i>
+                                            </div>
+                                            <h4 className="title"><Link to="/AI">Artificial Intelligence (AI)</Link></h4>
+                                            <p>"Harnessing the power of Artificial Intelligence for intelligent solutions."</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.5s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-1">
+                                            <div class="icon">
+                                                <i class="flaticon-click"></i>
+                                            </div>
+                                            <h4 className="title"><Link to="/ML">Machine Learning (ML)</Link></h4>
+                                            <p>"Pioneering solutions with cutting-edge Machine Learning algorithms."</p>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.6s" style={{display:'flex'}}>
+                                        <div class="fancy-iconic-box no-hover-effect mt-30 color-3">
+                                            <div class="icon">
+                                                <i class="flaticon-subscription"></i>
+                                            </div>
+                                            <h4 className="title"><Link to="/Digital">Digital marketing </Link></h4>
+                                            <p>"Driving digital success through strategic and impactful marketing."</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="col-lg-6 col-md-8 wow fadeInRight">
+                                    <div className="service-img text-center text-lg-right pl-xl-3 content-mt-md-50">
+                                        <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-y" />
+                                    </div>
+                                </div>
                             </div>
                         </section>
 
@@ -288,7 +294,7 @@ function Home() {
                                                 <div className="icon">
                                                     <i className="flaticon-support"></i>
                                                 </div>
-                                                <h5 className="title">Welcome To Tilke</h5>
+                                                <h5 className="title">Welcome To EroEdge</h5>
                                             </div>
                                             <span className="step-count">01</span>
                                         </div>
