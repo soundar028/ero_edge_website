@@ -4,7 +4,6 @@ import AI from './pages/AI';
 import Careers from './pages/Careers';
 import Contact from './pages/Contact';
 import Digital from './pages/Digital';
-import Faq from './pages/Faq';
 import Home from './pages/Home';
 import ML from './pages/ML';
 import Mobile_app from './pages/Mobile_app';
@@ -28,7 +27,6 @@ function App() {
           <Route path="/Careers" element={<Careers />} />
           <Route path="/Contact" element={<Contact />} />
           <Route path="/Digital" element={<Digital />} />
-          <Route path="/Faq" element={<Faq />} />
           <Route path="/Home" element={<Home />} />
           <Route path="/ML" element={<ML />} />
           <Route path="/Mobile_app" element={<Mobile_app />} />

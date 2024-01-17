@@ -10,7 +10,8 @@ function Web_app() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
+
 
 
     }, [])
@@ -48,12 +49,12 @@ function Web_app() {
                                                 <li>
                                                     <Link to="/#" className="active">Services</Link>
                                                     <ul className="submenu">
-                                                    <li><Link to="/Software">Software Development</Link></li>
-                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                        <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -100,7 +101,7 @@ function Web_app() {
                                             <li>
                                                 <Link to="/#" className="active">Services</Link>
                                                 <ul className="submenu">
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -163,7 +164,7 @@ function Web_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Our Approach:</h5>
+                                                        <h5 className="title">Our Approach</h5>
                                                         <p>Our web application development process is driven by a commitment to delivering innovative solutions that align with your business objectives. We believe in creating not just applications but immersive experiences for users.</p>
                                                     </div>
                                                 </li>
@@ -172,7 +173,7 @@ function Web_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Technological Expertise:</h5>
+                                                        <h5 className="title">Technological Expertise</h5>
                                                         <p>We leverage the latest technologies and frameworks to build scalable and robust web applications. Our expertise encompasses a wide range of programming languages, ensuring versatility in our solutions.</p>
                                                     </div>
                                                 </li>
@@ -181,7 +182,7 @@ function Web_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Industries We Serve:</h5>
+                                                        <h5 className="title">Industries We Serve</h5>
                                                         <p>Our web applications have made an impact across various industries, including healthcare, finance, e-commerce, and more. We understand the unique challenges each sector faces and tailor our solutions accordingly.</p>
                                                     </div>
                                                 </li>
@@ -211,16 +212,16 @@ function Web_app() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Services Offered:
+                                                        Services Offered
                                                     </h2>
                                                     <p>
-                                                       <b>Custom Web Applications</b> Tailored solutions to meet the unique requirements of your business.
+                                                        <b>Custom Web Applications </b>Tailored solutions to meet the unique requirements of your business.
                                                     </p>
                                                     <p>
-                                                        <b>Responsive Design:</b> Ensuring seamless user experiences across various devices and screen sizes.
+                                                        <b>Responsive Design </b>Ensuring seamless user experiences across various devices and screen sizes.
                                                     </p>
                                                     <p>
-                                                        <b>E-commerce Solutions:</b> Powerful and secure platforms for online business success.
+                                                        <b>E-commerce Solutions </b>Powerful and secure platforms for online business success.
                                                     </p>
                                                 </div>
                                             </div>
@@ -236,16 +237,16 @@ function Web_app() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Key Features:
+                                                        Key Features
                                                     </h2>
                                                     <p>
-                                                       <b>User-Centric Design:</b> Intuitive interfaces that enhance user engagement and satisfaction.
+                                                        <b>User-Centric Design </b>Intuitive interfaces that enhance user engagement and satisfaction.
                                                     </p>
                                                     <p>
-                                                       <b>Scalability:</b> Web applications designed to grow with your business and handle increased demand.
+                                                        <b>Scalability </b>Web applications designed to grow with your business and handle increased demand.
                                                     </p>
                                                     <p>
-                                                       <b>Security:</b> Robust security measures to protect sensitive data and user information.
+                                                        <b>Security </b>Robust security measures to protect sensitive data and user information.
                                                     </p>
                                                 </div>
                                             </div>
@@ -261,40 +262,21 @@ function Web_app() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Why Choose Ero Edge for Web Application Development:
+                                                        Why Choose Ero Edge for Web Application Development
                                                     </h2>
                                                     <p>
-                                                        <b>Innovative Solutions:</b> We bring creativity and innovation to every web application project.
+                                                        <b>Innovative Solutions </b>We bring creativity and innovation to every web application project.
                                                     </p>
                                                     <p>
-                                                        <b>Timely Delivery:</b> Our commitment to deadlines ensures your project is delivered on schedule.
+                                                        <b>Timely Delivery </b>Our commitment to deadlines ensures your project is delivered on schedule.
                                                     </p>
                                                     <p>
-                                                        <b>Customer Satisfaction:</b> Satisfied clients speak to the success of our web application development services.
+                                                        <b>Customer Satisfaction </b>Satisfied clients speak to the success of our web application development services.
                                                     </p>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                    {/* <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                                        <div className="row align-items-center justify-content-center">
-                                            <div className="col-lg-6 col-sm-10 order-lg-last">
-                                                <div className="process-img">
-                                                    <img src="assets/img/illustrations/process-3.png" alt="" />
-                                                </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="process-content">
-                                                    <h2 className="title">
-                                                    Ready to Transform Your Ideas into Reality? 
-                                                    </h2>
-                                                    <p>
-                                                    Contact us today to discuss your software development needs and embark on a journey to digital excellence.
-                                                    </p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div> */}
                                 </div>
                             </div>
                         </section>
@@ -359,7 +341,7 @@ function Web_app() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -372,32 +354,17 @@ function Web_app() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                    <li><Link to="#">About Us</Link></li>
+                                                    <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>

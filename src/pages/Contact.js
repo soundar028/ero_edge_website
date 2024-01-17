@@ -10,7 +10,8 @@ function Contact() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
+
 
 
     }, [])
@@ -48,7 +49,7 @@ function Contact() {
                                                 <li>
                                                     <Link to="#">Services</Link>
                                                     <ul className="submenu">
-                                                    <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Software">Software Development</Link></li>
                                                         <li><Link to="/Web_app">Web Application Development</Link></li>
                                                         <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                         <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
@@ -99,12 +100,12 @@ function Contact() {
                                             <li>
                                                 <Link to="#">Services</Link>
                                                 <ul className="submenu">
-                                                <li><Link to="/Software">Software Development</Link></li>
-                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
-                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                    <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
+                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
                                                 </ul>
                                             </li>
                                             <li>
@@ -246,9 +247,78 @@ function Contact() {
                                 </div>
                             </div>
                         </section>
-                        {/* <!--====== Contact Form End ======-->
-        
-            <!--====== Call To Action Start ======--> */}
+                        {/* <!--====== Contact Form End ======--> */}
+
+                        {/* <!--====== Faq Section Start ======--> */}
+                        <section className="faq-section">
+                            <div className="container">
+                                <div className="row justify-content-center">
+                                    <div className="col-lg-10">
+                                        <div className="section-heading text-center mb-50">
+                                            <h2 className="title">Our Asked Questions</h2>
+                                            <span className="tagline">Best SEO Optimization Agency</span>
+                                        </div>
+                                        <div className="accordion" id="accordionFaqOne">
+                                            <div className="accordion-item accordion-active">
+                                                <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="true" data-target="#accordion-1">
+                                                    How do I get started with Ero Edge Technologies ?
+                                                </h5>
+                                                <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
+                                                    <div className="accordion-content">
+                                                        Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="accordion-item">
+                                                <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="false" data-target="#accordion-2">
+                                                    What industries does Ero Edge Technologies serve ?
+                                                </h5>
+                                                <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
+                                                    <div className="accordion-content">
+                                                        Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="accordion-item">
+                                                <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="false" data-target="#accordion-3">
+                                                    What sets Ero Edge apart from other software development companies ?
+                                                </h5>
+                                                <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
+                                                    <div className="accordion-content">
+                                                        At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="accordion-item">
+                                                <h5 className="accordion-title" data-toggle="collapse" aria-expanded="false" data-target="#accordion-4">
+                                                    How do you ensure the security of our data and information ?
+                                                </h5>
+                                                <div id="accordion-4" className="collapse" data-parent="#accordionFaqOne">
+                                                    <div className="accordion-content">
+                                                        We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="accordion-item">
+                                                <h5 className="accordion-title" data-toggle="collapse" aria-expanded="false" data-target="#accordion-5">
+                                                    What is the typical timeline for completing a software development project?
+                                                </h5>
+                                                <div id="accordion-5" className="collapse" data-parent="#accordionFaqOne">
+                                                    <div className="accordion-content">
+                                                        Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <br></br>
+                        {/* <!--====== Faq Section End ======--> */}
+
+
+                        {/* <!--====== Call To Action Start ======--> */}
                         <section className="call-to-action bg-color-secondary section-animate-icons">
                             <div className="container">
                                 <div className="row align-items-center justify-content-center">
@@ -307,12 +377,12 @@ function Contact() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                <li><Link to="/Software">Software Development</Link></li>
-                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
-                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                    <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
+                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
@@ -320,32 +390,17 @@ function Contact() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                <li><Link to="/About">About Us</Link></li>
+                                                    <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>

@@ -10,7 +10,8 @@ function Mobile_app() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
+
 
 
     }, [])
@@ -48,12 +49,12 @@ function Mobile_app() {
                                                 <li>
                                                     <Link to="/#" className="active">Services</Link>
                                                     <ul className="submenu">
-                                                    <li><Link to="/Software">Software Development</Link></li>
-                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                        <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -100,7 +101,7 @@ function Mobile_app() {
                                             <li>
                                                 <Link to="/#" className="active">Services</Link>
                                                 <ul className="submenu">
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -163,7 +164,7 @@ function Mobile_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Our Approach:</h5>
+                                                        <h5 className="title">Our Approach </h5>
                                                         <p>At Ero Edge, we follow a comprehensive mobile app development approach, blending creativity, functionality, and cutting-edge technology. We collaborate closely with clients to understand their vision and deliver applications that stand out in the competitive mobile landscape.</p>
                                                     </div>
                                                 </li>
@@ -172,7 +173,7 @@ function Mobile_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Technological Expertise:</h5>
+                                                        <h5 className="title">Technological Expertise </h5>
                                                         <p>Our team of developers is well-versed in the latest mobile technologies and frameworks, ensuring that your mobile app is not just current but positioned for future success.</p>
                                                     </div>
                                                 </li>
@@ -181,7 +182,7 @@ function Mobile_app() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Industries We Serve:</h5>
+                                                        <h5 className="title">Industries We Serve </h5>
                                                         <p>From healthcare and finance to entertainment and e-commerce, our mobile applications have made an impact across diverse industries. We understand the unique demands of each sector and tailor our solutions accordingly.</p>
                                                     </div>
                                                 </li>
@@ -210,17 +211,17 @@ function Mobile_app() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="process-content">
-                                                <h2 className="title">
-                                                    Services Offered:
+                                                    <h2 className="title">
+                                                        Services Offered
                                                     </h2>
                                                     <p>
-                                                       <b>IOS and Android Development</b>Expertise in crafting seamless applications for both major platforms.
+                                                        <b>IOS and Android Development </b>Expertise in crafting seamless applications for both major platforms.
                                                     </p>
                                                     <p>
-                                                        <b>Cross-Platform Solutions: </b>Develop once, deploy everywhere with efficient cross-platform applications.
+                                                        <b>Cross-Platform Solutions </b>Develop once, deploy everywhere with efficient cross-platform applications.
                                                     </p>
                                                     <p>
-                                                        <b>Native App Development:</b>Tailored solutions that harness the full potential of each platform.
+                                                        <b>Native App Development </b>Tailored solutions that harness the full potential of each platform.
                                                     </p>
                                                 </div>
                                             </div>
@@ -235,17 +236,17 @@ function Mobile_app() {
                                             </div>
                                             <div className="col-lg-6">
                                                 <div className="process-content">
-                                                <h2 className="title">
-                                                    Key Features:
+                                                    <h2 className="title">
+                                                        Key Features
                                                     </h2>
                                                     <p>
-                                                       <b>Intuitive User Interfaces:</b>User-friendly designs that enhance the overall user experience.
+                                                        <b>Intuitive User Interfaces </b>User-friendly designs that enhance the overall user experience.
                                                     </p>
                                                     <p>
-                                                       <b>Performance Optimization:</b>Mobile applications that run smoothly and efficiently on various devices.
+                                                        <b>Performance Optimization </b>Mobile applications that run smoothly and efficiently on various devices.
                                                     </p>
                                                     <p>
-                                                       <b>Scalability:</b>Grow your user base without compromising performance or user satisfaction.
+                                                        <b>Scalability </b>Grow your user base without compromising performance or user satisfaction.
                                                     </p>
                                                 </div>
                                             </div>
@@ -261,40 +262,21 @@ function Mobile_app() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Why Choose Ero Edge for Mobile Application Development:
+                                                        Why Choose Ero Edge for Mobile Application Development
                                                     </h2>
                                                     <p>
-                                                        <b>Innovative Design:</b>Creative and eye-catching app designs that set your application apart.
+                                                        <b>Innovative Design </b>Creative and eye-catching app designs that set your application apart.
                                                     </p>
                                                     <p>
-                                                        <b>Timely Delivery:</b>We value your time and ensure that your mobile app is delivered within the agreed-upon timeframe.
+                                                        <b>Timely Delivery </b>We value your time and ensure that your mobile app is delivered within the agreed-upon timeframe.
                                                     </p>
                                                     <p>
-                                                        <b>Client-Centric Approach:</b>Your goals and vision guide our development process, ensuring your complete satisfaction.
+                                                        <b>Client-Centric Approach </b>Your goals and vision guide our development process, ensuring your complete satisfaction.
                                                     </p>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                    {/* <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                                        <div className="row align-items-center justify-content-center">
-                                            <div className="col-lg-6 col-sm-10 order-lg-last">
-                                                <div className="process-img">
-                                                    <img src="assets/img/illustrations/process-3.png" alt="" />
-                                                </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="process-content">
-                                                    <h2 className="title">
-                                                    Ready to Transform Your Ideas into Reality? 
-                                                    </h2>
-                                                    <p>
-                                                    Contact us today to discuss your software development needs and embark on a journey to digital excellence.
-                                                    </p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div> */}
                                 </div>
                             </div>
                         </section>
@@ -359,7 +341,7 @@ function Mobile_app() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -372,32 +354,17 @@ function Mobile_app() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                    <li><Link to="#">About Us</Link></li>
+                                                    <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>

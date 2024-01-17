@@ -10,7 +10,7 @@ function About() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
 
 
     }, [])
@@ -49,12 +49,12 @@ function About() {
                                                 <li>
                                                     <Link to="#">Services</Link>
                                                     <ul className="submenu">
-                                                    <li><Link to="/Software">Software Development</Link></li>
-                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                        <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -101,7 +101,7 @@ function About() {
                                             <li>
                                                 <Link to="#">Services</Link>
                                                 <ul className="submenu">
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -164,7 +164,7 @@ function About() {
                                                         <i className="flaticon-crop"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h4 className="title">Our Story:</h4>
+                                                        <h4 className="title">Our Story</h4>
                                                         <p>Founded on the belief that technology should be a catalyst for positive change, Ero Edge Technologies began its journey with a vision to revolutionize the way businesses leverage digital solutions. Over the years, we have evolved, grown, and adapted, but our commitment to innovation and client success remains unwavering.</p>
                                                     </div>
                                                 </div>
@@ -173,7 +173,7 @@ function About() {
                                                         <i className="flaticon-crop"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h4 className="title">Our Mission:</h4>
+                                                        <h4 className="title">Our Mission</h4>
                                                         <p>Our mission is to empower businesses with transformative digital solutions that drive growth, efficiency, and a competitive edge. We strive to be at the forefront of technological advancements, delivering solutions that not only meet current needs but anticipate future challenges.</p>
                                                     </div>
                                                 </div>
@@ -199,33 +199,33 @@ function About() {
                                         <h2 className="title">What Sets Us Apart</h2>
                                     </div>
                                     <div className="row justify-content-center">
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>
                                                 </div>
                                                 <div className="content">
                                                     <h5 className="title">
-                                                        Innovation at the Core 
+                                                        Innovation at the Core
                                                     </h5>
                                                     <p>We embrace creativity and innovation, weaving them into the fabric of our solutions to provide a unique and impactful digital experience.</p>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>
                                                 </div>
                                                 <div className="content">
                                                     <h5 className="title">
-                                                     Client-Centric Approach 
+                                                        Client-Centric Approach
                                                     </h5>
                                                     <p>Your success is our priority. We believe in building lasting partnerships, working collaboratively to understand your goals and deliver solutions that exceed expectations.</p>
                                                 </div>
                                             </div>
                                         </div>
-                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{display:"flex"}}>
+                                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                             <div className="iconic-box icon-left bg-white mt-30">
                                                 <div className="icon">
                                                     <i className="fal fa-desktop-alt"></i>
@@ -306,36 +306,36 @@ function About() {
                                                 <span className="tagline">Behind every successful project is a team of dedicated and passionate individuals. Our diverse team of developers, designers, and strategists bring a wealth of experience and expertise to the table, ensuring that every project is a success story.</span>
                                             </div>
                                             <div className="section-heading mb-30">
-                                            <h2 className="title">Our commitment</h2>
-                                            </div>                        
+                                                <h2 className="title">Our commitment</h2>
+                                            </div>
                                             <div className="accordion accordion-bordered" id="accordionFaqOne">
                                                 <div className="accordion-item accordion-active">
                                                     <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="true" data-target="#accordion-1">
-                                                     Quality Assurance
+                                                        Quality Assurance
                                                     </h5>
                                                     <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
                                                         <div className="accordion-content">
-                                                        Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
+                                                            Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="accordion-item">
                                                     <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="false" data-target="#accordion-2">
-                                                    	Timely Delivery
+                                                        Timely Delivery
                                                     </h5>
                                                     <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
                                                         <div className="accordion-content">
-                                                        We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
+                                                            We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
                                                         </div>
                                                     </div>
                                                 </div>
                                                 <div className="accordion-item">
                                                     <h5 className="accordion-title collapsed" data-toggle="collapse" aria-expanded="false" data-target="#accordion-3">
-                                                     Continuous Improvement
+                                                        Continuous Improvement
                                                     </h5>
                                                     <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
                                                         <div className="accordion-content">
-                                                        Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
+                                                            Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
                                                         </div>
                                                     </div>
                                                 </div>
@@ -405,7 +405,7 @@ function About() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -418,32 +418,17 @@ function About() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                    <li><Link to="#">About Us</Link></li>
+                                                    <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>

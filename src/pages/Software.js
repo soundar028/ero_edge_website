@@ -10,7 +10,8 @@ function Software() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
+
 
 
     }, [])
@@ -48,12 +49,12 @@ function Software() {
                                                 <li>
                                                     <Link to="/#" className="active">Services</Link>
                                                     <ul className="submenu">
-                                                    <li><Link to="/Software">Software Development</Link></li>
-                                                    <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                    <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                                    <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                                    <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                                    <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                        <li><Link to="/Software">Software Development</Link></li>
+                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                                     </ul>
                                                 </li>
                                                 <li>
@@ -100,7 +101,7 @@ function Software() {
                                             <li>
                                                 <Link to="/#" className="active">Services</Link>
                                                 <ul className="submenu">
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -163,7 +164,7 @@ function Software() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Our Approach:</h5>
+                                                        <h5 className="title">Our Approach </h5>
                                                         <p>Our development approach is centered on collaboration and innovation. We work closely with clients to understand their objectives, ensuring the final product not only meets but exceeds expectations.</p>
                                                     </div>
                                                 </li>
@@ -172,7 +173,7 @@ function Software() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Technological Expertise:</h5>
+                                                        <h5 className="title">Technological Expertise </h5>
                                                         <p>We are proficient in a wide array of technologies, ensuring that our software solutions are not only robust but also at the forefront of industry standards.</p>
                                                     </div>
                                                 </li>
@@ -181,7 +182,7 @@ function Software() {
                                                         <i className="fal fa-desktop-alt"></i>
                                                     </div>
                                                     <div className="content">
-                                                        <h5 className="title">Industries We Serve:</h5>
+                                                        <h5 className="title">Industries We Serve </h5>
                                                         <p>Our diverse portfolio spans across industries, from healthcare and finance to e-commerce and beyond. We bring our expertise to various sectors, solving unique challenges with creative software solutions.</p>
                                                     </div>
                                                 </li>
@@ -211,16 +212,16 @@ function Software() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Services Offered:
+                                                        Services Offered
                                                     </h2>
                                                     <p>
-                                                       <b>Full-Cycle Development:</b>From concept to deployment, we manage every phase of the software development life cycle.
+                                                        <b>Full-Cycle Development </b>From concept to deployment, we manage every phase of the software development life cycle.
                                                     </p>
                                                     <p>
-                                                        <b>Custom Solutions:</b>Tailored software that aligns perfectly with your business goals and processes.
+                                                        <b>Custom Solutions </b>Tailored software that aligns perfectly with your business goals and processes.
                                                     </p>
                                                     <p>
-                                                        <b>Legacy System Upgrades:</b>Modernizing and enhancing outdated systems for improved performance and functionality.
+                                                        <b>Legacy System Upgrades </b>Modernizing and enhancing outdated systems for improved performance and functionality.
                                                     </p>
                                                 </div>
                                             </div>
@@ -236,16 +237,16 @@ function Software() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Key Features:
+                                                        Key Features
                                                     </h2>
                                                     <p>
-                                                       <b>Scalability:</b>Our solutions are designed to grow with your business, ensuring long-term relevance.
+                                                        <b>Scalability </b>Our solutions are designed to grow with your business, ensuring long-term relevance.
                                                     </p>
                                                     <p>
-                                                       <b>Security:</b>Robust security measures to protect your data and ensure user privacy.
+                                                        <b>Security </b>Robust security measures to protect your data and ensure user privacy.
                                                     </p>
                                                     <p>
-                                                       <b>User-Centric Design:</b>Intuitive interfaces for an exceptional user experience.
+                                                        <b>User-Centric Design </b>Intuitive interfaces for an exceptional user experience.
                                                     </p>
                                                 </div>
                                             </div>
@@ -261,40 +262,21 @@ function Software() {
                                             <div className="col-lg-6">
                                                 <div className="process-content">
                                                     <h2 className="title">
-                                                    Why Choose Ero Edge for Software Development:
+                                                        Why Choose Ero Edge for Software Development
                                                     </h2>
                                                     <p>
-                                                        <b>Proven Track Record:</b>Check out our successful projects and satisfied client testimonials.
+                                                        <b>Proven Track Record </b>Check out our successful projects and satisfied client testimonials.
                                                     </p>
                                                     <p>
-                                                        <b>Innovation:</b>We stay abreast of the latest technologies to bring innovation to your projects.
+                                                        <b>Innovation </b>We stay abreast of the latest technologies to bring innovation to your projects.
                                                     </p>
                                                     <p>
-                                                        <b>Client-Centric Approach:</b>Your vision is our priority, and we're dedicated to delivering solutions that align with your goals.
+                                                        <b>Client-Centric Approach </b>Your vision is our priority, and we're dedicated to delivering solutions that align with your goals.
                                                     </p>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                    {/* <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                                        <div className="row align-items-center justify-content-center">
-                                            <div className="col-lg-6 col-sm-10 order-lg-last">
-                                                <div className="process-img">
-                                                    <img src="assets/img/illustrations/process-4.png" alt="" />
-                                                </div>
-                                            </div>
-                                            <div className="col-lg-6">
-                                                <div className="process-content">
-                                                    <h2 className="title">
-                                                    Ready to Transform Your Ideas into Reality? 
-                                                    </h2>
-                                                    <p>
-                                                    Contact us today to discuss your software development needs and embark on a journey to digital excellence.
-                                                    </p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div> */}
                                 </div>
                             </div>
                         </section>
@@ -359,7 +341,7 @@ function Software() {
                                             <div className="widget nav-widget pl-lg-4">
                                                 <h4 className="widget-title">Quick Link</h4>
                                                 <ul>
-                                                <li><Link to="/Software">Software Development</Link></li>
+                                                    <li><Link to="/Software">Software Development</Link></li>
                                                     <li><Link to="/Web_app">Web Application Development</Link></li>
                                                     <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                                     <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
@@ -372,32 +354,17 @@ function Software() {
                                             <div className="widget nav-widget">
                                                 <h4 className="widget-title">Support</h4>
                                                 <ul>
-                                                    <li><Link to="#">About Us</Link></li>
+                                                    <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>

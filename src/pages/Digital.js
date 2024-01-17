@@ -10,7 +10,8 @@ function Digital() {
         setLoading(true)
         setTimeout(() => {
             setLoading(false)
-        }, 3000)
+        }, 1500)
+
 
 
     }, [])
@@ -154,17 +155,17 @@ function Digital() {
                                                 <span className="tagline">Best Digital Agency Solutions</span>
                                             </div>
                                             <p>
-                                            Welcome to Ero Edge Technologies, your gateway to results-driven Digital Marketing solutions. Transform your online presence, connect with your audience, and drive measurable success with our comprehensive suite of digital marketing services.
+                                                Welcome to Ero Edge Technologies, your gateway to results-driven Digital Marketing solutions. Transform your online presence, connect with your audience, and drive measurable success with our comprehensive suite of digital marketing services.
                                             </p>
                                             <ul className="circle-list mb-40 mt-30 wow fadeInUp">
-                    
-                                                <li>Our Approach:</li>
+
+                                                <li>Our Approach </li>
                                                 <p>At Ero Edge, we take a holistic approach to digital marketing, integrating strategies that resonate with your brand and goals. From enhancing your online visibility to maximizing engagement, we tailor our solutions to ensure you stand out in the digital landscape</p>
                                                 <br></br>
-                                                <li>Technological Expertise:</li>
+                                                <li>Technological Expertise </li>
                                                 <p className="tagline">Our digital marketing experts are well-versed in the latest tools and trends, ensuring that your campaigns are not only effective but also ahead of the curve.</p>
                                                 <br></br>
-                                                <li>Industries We Serve:</li>
+                                                <li>Industries We Serve </li>
                                                 <p className="tagline">Our digital marketing strategies have proven success across various industries, including healthcare, e-commerce, technology, and more. We understand the unique challenges each sector faces and tailor our services accordingly.</p>
                                             </ul>
                                             <Link to="#" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
@@ -195,8 +196,8 @@ function Digital() {
                                     <h2 className="title">Services We Offered</h2>
                                 </div>
                                 <div className="row service-boxes justify-content-center">
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-3">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-4">
                                             <div className="icon">
                                                 <i className="flaticon-seo-2"></i>
                                             </div>
@@ -204,8 +205,8 @@ function Digital() {
                                             <p>Boost your website's visibility and climb the search engine ranks for increased organic traffic.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-2">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-3">
                                             <div className="icon">
                                                 <i className="flaticon-startup"></i>
                                             </div>
@@ -213,8 +214,8 @@ function Digital() {
                                             <p>Connect with your audience on platforms that matter most, building a vibrant online community.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-1">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-2">
                                             <div className="icon">
                                                 <i className="flaticon-click"></i>
                                             </div>
@@ -230,7 +231,7 @@ function Digital() {
                                     <h2 className="title">Key Features</h2>
                                 </div>
                                 <div className="row service-boxes justify-content-center">
-                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:"flex"}}>
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
                                         <div className="fancy-iconic-box mt-30 color-3">
                                             <div className="icon">
                                                 <i className="flaticon-seo-2"></i>
@@ -239,8 +240,8 @@ function Digital() {
                                             <p>Utilize analytics to refine your digital marketing approach for optimal results.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-1">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-4">
                                             <div className="icon">
                                                 <i className="flaticon-startup"></i>
                                             </div>
@@ -248,7 +249,7 @@ function Digital() {
                                             <p>Engage your audience with compelling content that establishes your brand as an industry authority.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:"flex"}}>
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
                                         <div className="fancy-iconic-box mt-30 color-2">
                                             <div className="icon">
                                                 <i className="flaticon-click"></i>
@@ -265,8 +266,8 @@ function Digital() {
                                     <h2 className="title">Why Choose Ero Edge for Digital Marketing</h2>
                                 </div>
                                 <div className="row service-boxes justify-content-center">
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-3">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-2">
                                             <div className="icon">
                                                 <i className="flaticon-seo-2"></i>
                                             </div>
@@ -274,8 +275,8 @@ function Digital() {
                                             <p>Tailored strategies that align with your brand, goals, and target audience.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-2">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-3">
                                             <div className="icon">
                                                 <i className="flaticon-startup"></i>
                                             </div>
@@ -283,8 +284,8 @@ function Digital() {
                                             <p>Track and measure the success of your campaigns with transparent and insightful reporting.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{display:"flex"}}>
-                                        <div className="fancy-iconic-box mt-30 color-1">
+                                    <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
+                                        <div className="fancy-iconic-box mt-30 color-4">
                                             <div className="icon">
                                                 <i className="flaticon-click"></i>
                                             </div>
@@ -371,30 +372,15 @@ function Digital() {
                                                 <ul>
                                                     <li><Link to="/About">About Us</Link></li>
                                                     <li><Link to="#">Privacy & Policy</Link></li>
-                                                    <li><Link to="#">Need a Career?</Link></li>
-                                                    <li><Link to="#">Online Support</Link></li>
-                                                    <li><Link to="/Faq">Faqs</Link></li>
-                                                    <li><Link to="#">Team Member</Link></li>
+                                                    <li><Link to="/Careers">Need a Career?</Link></li>
                                                 </ul>
                                             </div>
                                         </div>
                                         <div className="col-lg-4 col-md-6 col-sm-12">
-                                            <div className="widget newsletters-widget pl-xl-4">
-                                                <h4 className="widget-title">Newsletters</h4>
-                                                <p>
-                                                    Dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt
-                                                </p>
-                                                <div className="newsletter-form">
-                                                    <form action="#">
-                                                        <input type="email" placeholder="Email Address" />
-                                                        <button type="submit">Sign Up <i className="far fa-long-arrow-right"></i></button>
-                                                    </form>
-                                                </div>
+                                            <div className="widget">
                                                 <ul className="social-links">
                                                     <li><span>Follow</span></li>
                                                     <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-twitter-square"></i></Link></li>
-                                                    <li><Link to="#"><i className="fab fa-behance-square"></i></Link></li>
                                                     <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                                 </ul>
                                             </div>
