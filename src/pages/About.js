@@ -408,8 +408,8 @@ function About() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

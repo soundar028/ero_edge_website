@@ -129,7 +129,7 @@ function AI() {
             {/* <!--====== Page Title Area End ======-->
         
             <!--====== Work Process Section Start ======--> */}
-            <section className="work-process-section  section-gap overflow-hidden">
+            <section className="work-process-section section-gap overflow-hidden">
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Working Process</h2>
@@ -186,14 +186,9 @@ function AI() {
             {/* <!--====== Work Process Section End ======-->
         
             <!--====== Feature Section Start ======--> */}
-            <section className="feature-section section-gap-bottom">
+            <section className="feature-section section-gap-bottom bg-cover-center">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
-                        <div className="col-lg-6 col-md-10">
-                            <div className="feature-img text-lg-left text-center content-mb-md-50">
-                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-02" />
-                            </div>
-                        </div>
                         <div className="col-lg-6 col-md-10">
                             <div className="feature-text-block content-l-spacing">
                                 <div className="section-heading mb-30">
@@ -232,6 +227,11 @@ function AI() {
                                 <Link to="#" className="template-btn mt-10">Start a Project <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
+                        <div className="col-lg-6 col-md-10">
+                            <div className="feature-img text-lg-left text-center content-mb-md-50">
+                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-02" />
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -239,7 +239,7 @@ function AI() {
 
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap">
+            <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Services We Offer</h2>
@@ -444,8 +444,8 @@ function AI() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

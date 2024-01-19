@@ -241,7 +241,7 @@ function Contact() {
                             </div>
                             <div className="accordion" id="accordionFaqOne">
                                 <div className="accordion-item accordion-active">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse"  data-target="#accordion-1">
+                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-1">
                                         How do I get started with Ero Edge Technologies ?
                                     </h5>
                                     <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
@@ -251,7 +251,7 @@ function Contact() {
                                     </div>
                                 </div>
                                 <div className="accordion-item">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse"  data-target="#accordion-2">
+                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-2">
                                         What industries does Ero Edge Technologies serve ?
                                     </h5>
                                     <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
@@ -271,7 +271,7 @@ function Contact() {
                                     </div>
                                 </div>
                                 <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse"  data-target="#accordion-4">
+                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-4">
                                         How do you ensure the security of our data and information ?
                                     </h5>
                                     <div id="accordion-4" className="collapse" data-parent="#accordionFaqOne">
@@ -281,7 +281,7 @@ function Contact() {
                                     </div>
                                 </div>
                                 <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse"  data-target="#accordion-5">
+                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-5">
                                         What is the typical timeline for completing a software development project?
                                     </h5>
                                     <div id="accordion-5" className="collapse" data-parent="#accordionFaqOne">
@@ -379,8 +379,8 @@ function Contact() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

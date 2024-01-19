@@ -130,18 +130,13 @@ function Web_app() {
             <section className="service-top-area section-gap">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
-                        <div className="col-lg-6 col-md-9 col-sm-10">
-                            <div className="service-illustration pr-lg-4 content-mb-md-50">
-                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-2" className="animate-float-bob-y" />
-                            </div>
-                        </div>
                         <div className="col-lg-6 col-md-10">
                             <div className="service-top-content pl-xl-4">
                                 <div className="section-heading mb-50">
                                     <h2 className="title">We’re Very Experience In Web Application Development</h2>
                                     <span className="tagline">Explore the future of digital interactivity with our Web Application Development Services. At Ero Edge Technologies, we specialize in creating dynamic and feature-rich web applications that elevate your online presence and engage your audience effectively. </span>
                                 </div>
-                                <ul className="icon-bordered-list">
+                                <ul className="custom-icon-bordered-list ">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
                                             <i className="fal fa-desktop-alt"></i>
@@ -172,13 +167,18 @@ function Web_app() {
                                 </ul>
                             </div>
                         </div>
+                        <div className="col-lg-6 col-md-9 col-sm-10">
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-2" className="animate-float-bob-y" />
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
             {/* <!--====== Service Area End ======-->
         
             <!--====== Process Section Start ======--> */}
-            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" styles="background-image: url(assets/img/service-bg-2.jpg);">
+            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" style={{backgroundImage: "url(assets/img/service-bg-2.jpg)"}}>
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
                         <h2 className="title">Web Application Development</h2>
@@ -345,8 +345,8 @@ function Web_app() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

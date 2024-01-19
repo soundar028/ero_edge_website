@@ -178,7 +178,7 @@ function Mobile_app() {
             {/* <!--====== Service Area End ======-->
         
             <!--====== Process Section Start ======--> */}
-            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" styles="background-image: url(assets/img/service-bg-2.jpg);">
+            <section className="process-section section-gap bg-cover-center" style={{backgroundImage: "url(assets/img/service-bg-2.jpg)"}}>
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
                         <h2 className="title">Mobile Application Development</h2>
@@ -345,8 +345,8 @@ function Mobile_app() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

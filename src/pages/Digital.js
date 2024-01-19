@@ -169,13 +169,13 @@ function Digital() {
             {/* <!--====== About Area End ======-->
 
     <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-color-primary-7 bg-cover-center" styles="background-image: url(assets/img/service-bg.jpg);">
+            <section className="service-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading mb-30 text-center">
                         <h2 className="title">Services We Offered</h2>
                     </div>
                     <div className="row service-boxes justify-content-center">
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
+                        <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
                             <div className="fancy-iconic-box mt-30 color-4">
                                 <div className="icon">
                                     <i className="flaticon-seo-2"></i>
@@ -184,7 +184,7 @@ function Digital() {
                                 <p>Boost your website's visibility and climb the search engine ranks for increased organic traffic.</p>
                             </div>
                         </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
+                        <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
                             <div className="fancy-iconic-box mt-30 color-3">
                                 <div className="icon">
                                     <i className="flaticon-startup"></i>
@@ -193,7 +193,7 @@ function Digital() {
                                 <p>Connect with your audience on platforms that matter most, building a vibrant online community.</p>
                             </div>
                         </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
+                        <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
                             <div className="fancy-iconic-box mt-30 color-2">
                                 <div className="icon">
                                     <i className="flaticon-click"></i>
@@ -204,78 +204,74 @@ function Digital() {
                         </div>
                     </div>
                 </div>
-                <br></br>
+            </section>
+            {/* <!--====== Service Section End ======--> */}
+
+
+            {/* <!--====== About Section-2 Start ======--> */}
+
+            <section className="service-section section-gap">
                 <div className="container">
-                    <div className="section-heading mb-30 text-center">
-                        <h2 className="title">Key Features</h2>
+                    <div className="section-heading mb-20">
+                        <h2 className="title">key Features</h2>
                     </div>
-                    <div className="row service-boxes justify-content-center">
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-3">
-                                <div className="icon">
-                                    <i className="flaticon-seo-2"></i>
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="service-boxes justify-content-center custom_row">
+                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                    <div className="fancy-iconic-box mt-30 color-1">
+                                        <div className="icon">
+                                            <i className="flaticon-seo-1"></i>
+                                        </div>
+                                        <h4 className="title">Data-Driven Strategies</h4>
+                                        <p>Utilize analytics to refine your digital marketing approach for optimal results.</p>
+                                    </div>
                                 </div>
-                                <h4 className="title">Data-Driven Strategies</h4>
-                                <p>Utilize analytics to refine your digital marketing approach for optimal results.</p>
+                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                    <div className="fancy-iconic-box mt-30 color-4">
+                                        <div className="icon">
+                                            <i className="flaticon-startup"></i>
+                                        </div>
+                                        <h4 className="title">Content Marketing</h4>
+                                        <p>Engage your audience with compelling content that establishes your brand as an industry authority.</p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                    <div className="fancy-iconic-box mt-30 color-3">
+                                        <div className="icon">
+                                            <i className="flaticon-click"></i>
+                                        </div>
+                                        <h4 className="title">Conversion Optimization</h4>
+                                        <p>Maximize the value of your traffic by optimizing for conversions and lead generation.</p>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-4">
-                                <div className="icon">
-                                    <i className="flaticon-startup"></i>
+                        <br></br>
+                        <div className="col-lg-4 col-md-8">
+                            <div className="about-contant content-mb-lg-80">
+                                <div className="section-heading mb-20">
+                                    <h2 className="title">Why Choose Ero Edge for Digital Marketing</h2>
                                 </div>
-                                <h4 className="title">Content Marketing</h4>
-                                <p>Engage your audience with compelling content that establishes your brand as an industry authority.</p>
+                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                    <li>Customized Solutions</li>
+                                    <p>Tailored strategies that align with your brand, goals, and target audience.</p>
+                                    <br></br>
+                                    <li>Measurable Results</li>
+                                    <p>Track and measure the success of your campaigns with transparent and insightful reporting.</p>
+                                    <br></br>
+                                    <li>Adaptability</li>
+                                    <p>Stay ahead of the digital curve with a marketing team that adapts to evolving trends and technologies.</p>
+                                </ul>
+                                <Link to="/Contact" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-2">
-                                <div className="icon">
-                                    <i className="flaticon-click"></i>
-                                </div>
-                                <h4 className="title">Conversion Optimization</h4>
-                                <p>Maximize the value of your traffic by optimizing for conversions and lead generation.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <br></br>
-                <div className="container">
-                    <div className="section-heading mb-30 text-center">
-                        <h2 className="title">Why Choose Ero Edge for Digital Marketing</h2>
-                    </div>
-                    <div className="row service-boxes justify-content-center">
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-2">
-                                <div className="icon">
-                                    <i className="flaticon-seo-2"></i>
-                                </div>
-                                <h4 className="title">Customized Solutions</h4>
-                                <p>Tailored strategies that align with your brand, goals, and target audience.</p>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-3">
-                                <div className="icon">
-                                    <i className="flaticon-startup"></i>
-                                </div>
-                                <h4 className="title">Measurable Results</h4>
-                                <p>Track and measure the success of your campaigns with transparent and insightful reporting.</p>
-                            </div>
-                        </div>
-                        <div className="col-lg-3 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: "flex" }}>
-                            <div className="fancy-iconic-box mt-30 color-4">
-                                <div className="icon">
-                                    <i className="flaticon-click"></i>
-                                </div>
-                                <h4 className="title">Adaptability</h4>
-                                <p>Stay ahead of the digital curve with a marketing team that adapts to evolving trends and technologies.</p>
-                            </div>
-                        </div>
+
                     </div>
                 </div>
             </section>
-            {/* <!--====== Service Section End ======--> */}
+
+            {/* <!--====== Service Section-2 End ======--> */}
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
@@ -357,8 +353,8 @@ function Digital() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

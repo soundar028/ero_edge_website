@@ -238,7 +238,7 @@ function ML() {
 
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap">
+            <section className="service-section section-gap bg-cover-center"  style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Services We Offer</h2>
@@ -443,8 +443,8 @@ function ML() {
                             </div>
                             <div className="col-lg-4 col-md-6 col-sm-12">
                                 <div className="widget">
+                                    <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><span>Follow</span></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
                                     </ul>

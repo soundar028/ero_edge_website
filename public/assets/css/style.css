@@ -64,10 +64,6 @@
 /*======= Common =======*/
 @import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@300;400;600;700&family=Quicksand:wght@400;500;600;700&display=swap");
 
-/* Below 2 added by Giriprasath */
-@import 'slick-carousel/slick/slick.css';
-@import 'slick-carousel/slick/slick-theme.css';
-
 :root {
 	--color-primary: #2667ff;
 	--color-secondary: #0b1460;
@@ -5704,4 +5700,74 @@ textarea {
 	max-width: 50%;
 	z-index: -1;
 }	
+
+/*======= Icon Bordered Box =======*/
+.custom-icon-bordered-list li {
+	-webkit-box-shadow: 0px 10px 60px 0px rgba(38, 103, 255, 0.1);
+	box-shadow: 0px 10px 60px 0px rgba(38, 103, 255, 0.1);
+	border-radius: 5px;
+	background-color: var(--color-white);
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	line-height: 1.7;
+	padding: 25px 40px;
+	position: relative;
+	z-index: 1;
+}
+
+.custom-icon-bordered-list li:not(:last-child) {
+	margin-bottom: 15px;
+}
+
+.custom-icon-bordered-list li:nth-child(even) {
+	margin-right: 30px;
+}
+
+.custom-icon-bordered-list li:nth-child(odd) {
+	margin-left: 30px;
+}
+
+.custom-icon-bordered-list  li .icon {
+	color: var(--color-primary);
+	font-size: 50px;
+	line-height: 0.5;
+	-webkit-box-flex: 0;
+	-ms-flex: 0 0 55px;
+	flex: 0 0 55px;
+	margin-right: 20px;
+}
+
+.custom-icon-bordered-list  li .title {
+	font-size: 20px;
+	margin-bottom: 5px;
+	letter-spacing: -0.5px;
+}
+
+.custom-icon-bordered-list  li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	height: 0%;
+	width: 5px;
+	background-color: var(--color-primary);
+	border-radius: 2.5px;
+	-webkit-transition: 0.3s;
+	transition: 0.3s;
+	visibility: hidden;
+	opacity: 0;
+}
+
+.custom-icon-bordered-list  li:hover::before {
+	visibility: visible;
+	opacity: 1;
+	height: 100%;
+}
+
 /*# sourceMappingURL=style.css.map */
