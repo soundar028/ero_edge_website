@@ -176,96 +176,137 @@ function Mobile_app() {
                 </div>
             </section>
             {/* <!--====== Service Area End ======-->
-        
-            <!--====== Process Section Start ======--> */}
-            <section className="process-section section-gap bg-cover-center" style={{backgroundImage: "url(assets/img/service-bg-2.jpg)"}}>
+
+
+      {/* <!--====== Process Section Start ======--> */}
+            <section className="section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/service-bg-2.jpg)" }}>
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
                         <h2 className="title">Mobile Application Development</h2>
                         <span className="tagline">Best Mobile Application Development Providers</span>
                     </div>
-                    <div className="process-boxes">
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                    <div className="#">
+                        <div className="wow fadeInUp" data-wow-delay="0.3s">
                             <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                <section className="service-section section-gap">
+                                    <div className="container">
+                                        <div className="section-heading mb-20">
+                                            <h2 className="title">Services Offered</h2>
+                                        </div>
+                                        <div class="row justify-content-center">
+                                            <div className="col-lg-4 col-md-8">
+                                                <div className="about-contant content-mb-lg-80">
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <br></br>
+                                            <div class="col-lg-8">
+                                                <div class="service-boxes justify-content-center custom_row">
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">IOS and Android Development </h4>
+                                                            <p>Expertise in crafting seamless applications for both major platforms.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Cross-Platform Solutions</h4>
+                                                            <p>Develop once, deploy everywhere with efficient cross-platform applications.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">Native App Development </h4>
+                                                            <p>Tailored solutions that harness the full potential of each platform.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <br></br>
+                                        <br></br>
+                                        <div className="section-heading mb-20">
+                                            <h2 className="title "> Key Features</h2>
+                                        </div>
+                                        <div class="row justify-content-center">
+                                            <div class="col-lg-8">
+                                                <div class="service-boxes justify-content-center custom_row">
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">Intuitive User Interfaces  </h4>
+                                                            <p>User-friendly designs that enhance the overall user experience.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Performance Optimization </h4>
+                                                            <p>Mobile applications that run smoothly and efficiently on various devices.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">Scalability</h4>
+                                                            <p>Grow your user base without compromising performance or user satisfaction.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <br></br>
+                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11">
+                                                <div className="about-contant content-mb-lg-80">
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-2.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Services Offered
-                                        </h2>
-                                        <p>
-                                            <b>IOS and Android Development </b>Expertise in crafting seamless applications for both major platforms.
-                                        </p>
-                                        <p>
-                                            <b>Cross-Platform Solutions </b>Develop once, deploy everywhere with efficient cross-platform applications.
-                                        </p>
-                                        <p>
-                                            <b>Native App Development </b>Tailored solutions that harness the full potential of each platform.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10 order-lg-last">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-2.png" alt="" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Key Features
-                                        </h2>
-                                        <p>
-                                            <b>Intuitive User Interfaces </b>User-friendly designs that enhance the overall user experience.
-                                        </p>
-                                        <p>
-                                            <b>Performance Optimization </b>Mobile applications that run smoothly and efficiently on various devices.
-                                        </p>
-                                        <p>
-                                            <b>Scalability </b>Grow your user base without compromising performance or user satisfaction.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-3.png" alt="" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Why Choose Ero Edge for Mobile Application Development
-                                        </h2>
-                                        <p>
-                                            <b>Innovative Design </b>Creative and eye-catching app designs that set your application apart.
-                                        </p>
-                                        <p>
-                                            <b>Timely Delivery </b>We value your time and ensure that your mobile app is delivered within the agreed-upon timeframe.
-                                        </p>
-                                        <p>
-                                            <b>Client-Centric Approach </b>Your goals and vision guide our development process, ensuring your complete satisfaction.
-                                        </p>
-                                    </div>
-                                </div>
+                                </section>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            {/* <!--====== Process Section End ======-->
-        
-            <!--====== Call To Action Start ======--> */}
+            {/* <!--====== Process Section End ======--> */}
+
+
+            {/* <!--====== Service Section-2 Start ======--> */}
+
+            <section className="service-section section-gap">
+                <div className="container">
+                    <div class="row justify-content-center">
+                        <div className="col-lg-4 col-md-8">
+                            <div className="about-contant content-mb-lg-80">
+                                <div className="section-heading mb-20">
+                                    <h2 className="title">Why Choose Ero Edge for Mobile Application Development</h2>
+                                </div>
+                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                    <li>Innovative Design </li>
+                                    <p>Creative and eye-catching app designs that set your application apart.</p>
+                                    <br></br>
+                                    <li>Timely Delivery</li>
+                                    <p>We value your time and ensure that your mobile app is delivered within the agreed-upon timeframe.</p>
+                                    <br></br>
+                                    <li>Client-Centric Approach </li>
+                                    <p>Your goals and vision guide our development process, ensuring your complete satisfaction.</p>
+                                </ul>
+                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
+                            </div>
+                        </div>
+                        <div className="col-lg-6 col-md-9 col-sm-10">
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* <!--====== Service  Section-2 End ======--> */}
+
+            {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">

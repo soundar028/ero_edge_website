@@ -124,9 +124,9 @@ function Web_app() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Page Title Area End ======-->
-        
-            <!--====== Service Area Started ======--> */}
+            {/* <!--====== Page Title Area End ======--> */}
+
+            {/* <!--====== Service Area Started ======--> */}
             <section className="service-top-area section-gap">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
@@ -175,97 +175,139 @@ function Web_app() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Service Area End ======-->
-        
-            <!--====== Process Section Start ======--> */}
-            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" style={{backgroundImage: "url(assets/img/service-bg-2.jpg)"}}>
+            {/* <!--====== Service Area End ======--> */}
+
+
+            {/* <!--====== Process Section Start ======--> */}
+            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/service-bg-2.jpg)" }}>
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
                         <h2 className="title">Web Application Development</h2>
                         <span className="tagline">Web Application Development Providers</span>
                     </div>
-                    <div className="process-boxes">
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
+                    <div className="#">
+                        <div className="wow fadeInUp" data-wow-delay="0.3s">
                             <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                <section className="service-section section-gap">
+                                    <div className="container">
+                                        <div className="section-heading mb-20">
+                                            <h2 className="title">Services Offered</h2>
+                                        </div>
+                                        <div class="row justify-content-center">
+                                            <div className="col-lg-4 col-md-8">
+                                                <div className="about-contant content-mb-lg-80">
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <br></br>
+
+                                            <div class="col-lg-8">
+                                                <div class="service-boxes justify-content-center custom_row">
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">Custom Web Applications </h4>
+                                                            <p>Tailored solutions to meet the unique requirements of your business.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Responsive Design </h4>
+                                                            <p>Ensuring seamless user experiences across various devices and screen sizes.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">E-commerce Solutions</h4>
+                                                            <p>Powerful and secure platforms for online business success.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                        </div>
+                                        <br></br>
+                                        <br></br>
+                                        <div className="section-heading mb-20">
+                                            <h2 className="title "> Key Features</h2>
+                                        </div>
+                                        <div class="row justify-content-center">
+                                            <div class="col-lg-8">
+                                                <div class="service-boxes justify-content-center custom_row">
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">User-Centric Design </h4>
+                                                            <p>Intuitive interfaces that enhance user engagement and satisfaction.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Scalability </h4>
+                                                            <p>Web applications designed to grow with your business and handle increased demand.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">Security</h4>
+                                                            <p>Robust security measures to protect sensitive data and user information.</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <br></br>
+                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11">
+                                                <div className="about-contant content-mb-lg-80">
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-2.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Services Offered
-                                        </h2>
-                                        <p>
-                                            <b>Custom Web Applications </b>Tailored solutions to meet the unique requirements of your business.
-                                        </p>
-                                        <p>
-                                            <b>Responsive Design </b>Ensuring seamless user experiences across various devices and screen sizes.
-                                        </p>
-                                        <p>
-                                            <b>E-commerce Solutions </b>Powerful and secure platforms for online business success.
-                                        </p>
+                                </section>
+                            </div>
+                        </div>
+
+                        {/*<!--====== Process Sectoion-2 Start ======--> */}
+
+                        <section className="call-to-action bg-color-primary section-animate-icons">
+                            <div className="container">
+                                <div className="row align-items-center justify-content-center">
+                                    <div className="col-lg-10 col-md-10">
+                                        <div className="cta-content">
+                                            <h1 className="#">
+                                                Why Choose Ero Edge for Web Application Development
+                                            </h1>
+                                            <br></br>
+                                            <h3>Innovative Solutions </h3>
+                                            <p className="custom-cta-note">
+                                                We bring creativity and innovation to every web application project.
+                                            </p>
+                                            <br></br>
+                                            <h3 custom-title>Timely Delivery </h3>
+                                            <p className="custom-cta-note">
+                                                Our commitment to deadlines ensures your project is delivered on schedule.
+                                            </p>
+                                            <br></br>
+                                            <h3 custom-title>Customer Satisfaction </h3>
+                                            <p className="custom-cta-note">
+                                                Satisfied clients speak to the success of our web application development services.
+                                            </p>
+                                            <br></br>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10 order-lg-last">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-2.png" alt="" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Key Features
-                                        </h2>
-                                        <p>
-                                            <b>User-Centric Design </b>Intuitive interfaces that enhance user engagement and satisfaction.
-                                        </p>
-                                        <p>
-                                            <b>Scalability </b>Web applications designed to grow with your business and handle increased demand.
-                                        </p>
-                                        <p>
-                                            <b>Security </b>Robust security measures to protect sensitive data and user information.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-4.png" alt="" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Why Choose Ero Edge for Web Application Development
-                                        </h2>
-                                        <p>
-                                            <b>Innovative Solutions </b>We bring creativity and innovation to every web application project.
-                                        </p>
-                                        <p>
-                                            <b>Timely Delivery </b>Our commitment to deadlines ensures your project is delivered on schedule.
-                                        </p>
-                                        <p>
-                                            <b>Customer Satisfaction </b>Satisfied clients speak to the success of our web application development services.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        </section>
+                        {/* <!--====== Process section-2 End ======--> */}
                     </div>
                 </div>
             </section>
-            {/* <!--====== Process Section End ======-->
-        
-            <!--====== Call To Action Start ======--> */}
+            {/* <!--====== Process Section End ======--> */}
+
+
+            {/*<!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
@@ -294,9 +336,9 @@ function Web_app() {
                     <img src="assets/img/shape/cta-shape.png" alt="Shape" />
                 </div>
             </section>
-            {/* <!--====== Call To Action End ======-->
-        
-            <!--====== Template Footer Start ======--> */}
+            {/* <!--====== Call To Action End ======--> */}
+
+            {/* <!--====== Template Footer Start ======--> */}
             <footer className="template-footer">
                 <div className="container">
                     <div className="footer-widgets-area">

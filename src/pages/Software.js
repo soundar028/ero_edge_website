@@ -194,34 +194,34 @@ function Software() {
                                 </div>
                                 <div className="section-heading text-center mb-30">
                                     <h2 className="title">Services Offered</h2>
-                               </div>
+                                </div>
                                 <div className="service-boxes justify-content-center custom_row">
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
-                                    <div className="fancy-iconic-box no-hover-effect mt-30">
-                                        <h4 className="title">Full-Cycle Development </h4>
-                                        <p>From concept to deployment, we manage every phase of the software development life cycle.</p>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                        <div className="fancy-iconic-box no-hover-effect mt-30">
+                                            <h4 className="title">Full-Cycle Development </h4>
+                                            <p>From concept to deployment, we manage every phase of the software development life cycle.</p>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                        <div className="fancy-iconic-box no-hover-effect mt-30">
+                                            <h4 className="title">Custom Solutions </h4>
+                                            <p>Tailored software that aligns perfectly with your business goals and processes.</p>
+                                        </div>
+                                    </div>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                        <div className="fancy-iconic-box no-hover-effect mt-30">
+                                            <h4 className="title">Legacy System Upgrades</h4>
+                                            <p>Modernizing and enhancing outdated systems for improved performance and functionality.</p>
+                                        </div>
                                     </div>
                                 </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
-                                    <div className="fancy-iconic-box no-hover-effect mt-30">
-                                        <h4 className="title">Custom Solutions </h4>
-                                        <p>Tailored software that aligns perfectly with your business goals and processes.</p>
-                                    </div>
-                                </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
-                                    <div className="fancy-iconic-box no-hover-effect mt-30">
-                                        <h4 className="title">Legacy System Upgrades</h4>
-                                        <p>Modernizing and enhancing outdated systems for improved performance and functionality.</p>
-                                    </div>
-                                </div>
-                            </div>
                             </div>
                         </div>
                         <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
                             <div className="row align-items-center justify-content-center">
                                 <div className="col-lg-6 col-sm-10 order-lg-last">
                                     <div className="process-img">
-                                        <img src="assets/img/illustrations/process-2.png" alt="" />
+                                        <img src="assets/img/illustrations/process-3.png" alt="" />
                                     </div>
                                 </div>
                                 <div className="col-lg-6">
@@ -242,74 +242,49 @@ function Software() {
                                 </div>
                             </div>
                         </div>
-                        <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="row align-items-center justify-content-center">
-                                <div className="col-lg-6 col-sm-10">
-                                    <div className="process-img">
-                                        <img src="assets/img/illustrations/process-3.png" alt="" />
-                                    </div>
-                                </div>
-                                <div className="col-lg-6">
-                                    <div className="process-content">
-                                        <h2 className="title">
-                                            Why Choose Ero Edge for Software Development
-                                        </h2>
-                                        <p>
-                                            <b>Proven Track Record </b>Check out our successful projects and satisfied client testimonials.
-                                        </p>
-                                        <p>
-                                            <b>Innovation </b>We stay abreast of the latest technologies to bring innovation to your projects.
-                                        </p>
-                                        <p>
-                                            <b>Client-Centric Approach </b>Your vision is our priority, and we're dedicated to delivering solutions that align with your goals.
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
                     </div>
                 </div>
             </section>
             {/* <!--====== Process Section End ======--> */}
-   
-             {/* <!--====== service section-2 start ======--> 
-            <section className="call-to-action bg-color-secondary section-animate-icons">
+
+            {/* <!--====== service section-2 start ======--> */}
+            <section className="call-to-action bg-color-primary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
-                        <div className="col-lg-5 order-lg-last">
+                        <div className="col-lg-4 ">
                             <div className="text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/illustrations/process-3.png" alt="illustrations" className="animate-float-bob-x" />
+                                <img src="assets/img/illustrations/process-2.png" alt="illustrations" className="animate-float-bob-x" />
                             </div>
                         </div>
-                        <div className="col-lg-7 col-md-10">
+                        <div className="col-lg-8 col-md-10">
                             <div className="cta-content">
                                 <h2 className="title"> Why Choose Ero Edge for Software Development</h2>
+                                <br></br>
                                 <ul className=" wow fadeInUp">
-                                    <h3 className="title">Proven Track Record </h3>
-                                    <p className="cta-note"> Check out our successful projects and satisfied client testimonials.</p>
-                                    <h3 className="title">Innovation</h3>
-                                    <p className="cta-note">We stay abreast of the latest technologies to bring innovation to your projects.</p>
-                                    <h3  className="title">Client-Centric Approach</h3>
-                                    <p className="cta-note"> Your vision is our priority, and we're dedicated to delivering solutions that align with your goals.</p>
+                                    <h3 className="custom-title">Proven Track Record </h3>
+                                    <p className="custom-cta-note"> Check out our successful projects and satisfied client testimonials.</p>
+                                    <br></br>
+                                    <h3 className="custom-title">Innovation</h3>
+                                    <p className="custom-cta-note">We stay abreast of the latest technologies to bring innovation to your projects.</p>
+                                    <br></br>
+                                    <h3 className="custom-title">Client-Centric Approach</h3>
+                                    <p className="custom-cta-note"> Your vision is our priority, and we're dedicated to delivering solutions that align with your goals.</p>
                                 </ul>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                {/* <!-- Animate Icons --> 
-                <div className="animate-icons">
-                    <img src="assets/img/shape/dots-circle.png" alt="Icon" className="dots-circle" />
-                </div>
+                {/* <!-- Animate Icons --> */}
                 <div className="cta-shape">
-                    <img src="assets/img/shape/cta-shape.png" alt="Shape" />
+                    <img src="assets/img/shape/blob-white.png" alt="Shape" />
                 </div>
             </section>
-             <!--====== service section-2 End ======--> */}
+            {/* <!--====== service section-2 End ======--> */}
 
 
 
-           {/* <!--====== Call To Action Start ======--> */}
+            {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">

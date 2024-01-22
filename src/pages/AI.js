@@ -239,54 +239,70 @@ function AI() {
 
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
+            <section className="service-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Services We Offer</h2>
-                    </div>
-                    <div className="row justify-content-center">
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h5 className="title">Machine Learning Solutions</h5>
-                                    <p>Crafting intelligent systems that learn and adapt over time.</p>
+                    <div class="row justify-content-center">
+                        <div className="section-heading mb-30 text center">
+                            <h2 className="title">Services We Offer</h2>
+                        </div>
+                        <div class="row justify-content-center">
+                            <div className="col-lg-4 col-md-8 col-sm-8 col-11">
+                                <div className="about-contant content-mb-lg-80">
+                                    <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                        <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Natural Language Processing</h4>
-                                    <p>Enhancing communication between machines and humans.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Computer Vision</h4>
-                                    <p>Enabling machines to interpret and understand visual information.</p>
+                            <br></br>
+
+                            <div class="col-lg-8">
+                                <div class="service-boxes justify-content-center custom_row">
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                        <div className="iconic-box icon-left mt-30">
+                                            <div className="icon">
+                                                <img src="assets/img/icon/code.png" alt="Icon" />
+                                            </div>
+                                            <div className="content">
+                                                <h5 className="title">Machine Learning Solutions</h5>
+                                                <p>Crafting intelligent systems that learn and adapt over time.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                        <div className="iconic-box icon-left mt-30">
+                                            <div className="icon">
+                                                <img src="assets/img/icon/mike.png" alt="Icon" />
+                                            </div>
+                                            <div className="content">
+                                                <h4 className="title">Natural Language Processing</h4>
+                                                <p>Enhancing communication between machines and humans.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                        <div className="iconic-box icon-left mt-30">
+                                            <div className="icon">
+                                                <img src="assets/img/icon/laptop.png" alt="Icon" />
+                                            </div>
+                                            <div className="content">
+                                                <h4 className="title">Computer Vision</h4>
+                                                <p>Enabling machines to interpret and understand visual information.</p>
+                                            </div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
                 <br></br>
+                <br></br>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Key Features</h2>
                     </div>
                     <div className="row justify-content-center">
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
                                     <img src="assets/img/icon/code.png" alt="Icon" />
@@ -297,7 +313,7 @@ function AI() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
                                     <img src="assets/img/icon/mike.png" alt="Icon" />
@@ -308,7 +324,7 @@ function AI() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
                                     <img src="assets/img/icon/laptop.png" alt="Icon" />
@@ -322,48 +338,69 @@ function AI() {
                     </div>
                 </div>
                 <br></br>
+                <br></br>
+                {/* <!--====== Service Section-2 Start ======--> */}
                 <div className="container">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Why Choose Ero Edge for AI Services</h2>
-                    </div>
-                    <div className="row justify-content-center">
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
+                    <div class="row justify-content-center">
+                        <div className="col-lg-10 col-md-8">
+                            <div className="about-contant content-mb-lg-80">
+                                <div className="section-heading mb-20">
+                                    <h2 className="title">Why Choose Ero Edge for AI Services</h2>
                                 </div>
-                                <div className="content">
-                                    <h5 className="title">Innovative Solutions</h5>
+                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                    <li>Innovative Solutions</li>
                                     <p>Stay at the forefront of technological advancements with our innovative AI services.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Proven Expertise</h4>
+                                    <br></br>
+                                    <li>Proven Expertise</li>
                                     <p>Explore our successful AI projects and see the transformative results we've achieved.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Collaborative Approach</h4>
+                                    <br></br>
+                                    <li>Collaborative Approach </li>
                                     <p>We work closely with clients, ensuring that our AI solutions align with their business goals and objectives</p>
-                                </div>
+                                </ul>
+                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
                 </div>
+                {/* <!--====== Service  Section-2 End ======--> */}
             </section>
             {/* <!--====== Service Section End ======--> */}
+
+
+            {/* <!--====== Service Section-2 Start ======--> */}
+
+            {/* <section className="service-section section-gap">
+                <div className="container">
+                    <div class="row justify-content-center">
+                    <div className="col-lg-4 col-md-9 col-sm-10">
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
+                            </div>
+                        </div>
+                        <div className="col-lg-6col-md-8">
+                            <div className="about-contant content-mb-lg-80">
+                                <div className="section-heading mb-20">
+                                    <h2 className="title">Why Choose Ero Edge for AI Services</h2>
+                                </div>
+                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                    <li>Innovative Solutions</li>
+                                    <p>Stay at the forefront of technological advancements with our innovative AI services.</p>
+                                    <br></br>
+                                    <li>Proven Expertise</li>
+                                    <p>Explore our successful AI projects and see the transformative results we've achieved.</p>
+                                    <br></br>
+                                    <li>Collaborative Approach </li>
+                                    <p>We work closely with clients, ensuring that our AI solutions align with their business goals and objectives</p>
+                                </ul>
+                                <Link to="/Contact" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section> */}
+
+            {/* <!--====== Service  Section-2 End ======--> */}
+
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">

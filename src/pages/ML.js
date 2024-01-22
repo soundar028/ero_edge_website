@@ -238,7 +238,7 @@ function ML() {
 
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-cover-center"  style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
+            <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Services We Offer</h2>
@@ -320,49 +320,33 @@ function ML() {
                         </div>
                     </div>
                 </div>
-                <br></br>
+            </section>
+            {/* <!--====== Service Section End ======--> */}
+
+            {/* <!--====== Service Section-2 Start ======--> */}
+            <section className="service-section section-gap">
                 <div className="container">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Why Choose Ero Edge for ML Services</h2>
-                    </div>
-                    <div className="row justify-content-center">
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h5 className="title">Innovative Solutions</h5>
-                                    <p>Stay ahead in a data-driven world with our innovative ML services.</p>
-                                </div>
+                    <div class="row justify-content-center">
+                        <div className="col-lg-10 col-md-8">
+                            <div className="section-heading mb-20 text-center">
+                                <h2 className="title">Why Choose Ero Edge for ML Services</h2>
                             </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Proven Results</h4>
-                                    <p>Explore our successful ML projects and see the transformative impact on businesses.</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
-                                <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
-                                </div>
-                                <div className="content">
-                                    <h4 className="title">Collaborative Partnership</h4>
-                                    <p>We work closely with clients to ensure our ML solutions align with their strategic goals.</p>
-                                </div>
-                            </div>
+                            <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                <li>Innovative Solutions</li>
+                                <p>Stay ahead in a data-driven world with our innovative ML services.</p>
+                                <br></br>
+                                <li>Proven Results</li>
+                                <p>Explore our successful ML projects and see the transformative impact on businesses.</p>
+                                <br></br>
+                                <li>Collaborative Partnership</li>
+                                <p>We work closely with clients to ensure our ML solutions align with their strategic goals.</p>
+                            </ul>
+                            <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                         </div>
                     </div>
                 </div>
             </section>
-            {/* <!--====== Service Section End ======--> */}
+            {/* <!--====== Service  Section-2 End ======--> */}
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">

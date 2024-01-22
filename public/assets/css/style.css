@@ -5770,4 +5770,40 @@ textarea {
 	height: 100%;
 }
 
+.custom-title{
+	font-size: 20px;
+	letter-spacing: -0.5px;
+	color: var(--color-white);
+}
+
+.custom-cta-note{
+	display: block;
+	position: relative;
+	z-index: 1;
+	padding-left: 35px;
+	color: var(--color-white);
+	margin-top: 15px;
+}
+
+.custom-cta-note::before, .custom-cta-note::after {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	height: 20px;
+	width: 20px;
+	border-radius: 20px;
+	background-color: transparent;
+	border: 2px solid #ffb900;
+}
+
+.custom-cta-note::after {
+	left: 6px;
+	height: 8px;
+	width: 8px;
+	background-color: #ffb900;
+}
+
 /*# sourceMappingURL=style.css.map */

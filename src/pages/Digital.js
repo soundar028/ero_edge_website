@@ -147,7 +147,7 @@ function Digital() {
                                     <li>Industries We Serve </li>
                                     <p className="tagline">Our digital marketing strategies have proven success across various industries, including healthcare, e-commerce, technology, and more. We understand the unique challenges each sector faces and tailor our services accordingly.</p>
                                 </ul>
-                                <Link to="#" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
+                                <Link to="#" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                         <div className="col-xl-6 offset-xl-1 col-lg-10 col-md-10">
@@ -208,7 +208,7 @@ function Digital() {
             {/* <!--====== Service Section End ======--> */}
 
 
-            {/* <!--====== About Section-2 Start ======--> */}
+            {/* <!--====== Service Section-2 Start ======--> */}
 
             <section className="service-section section-gap">
                 <div className="container">
@@ -220,27 +220,21 @@ function Digital() {
                             <div class="service-boxes justify-content-center custom_row">
                                 <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-1">
-                                        <div className="icon">
-                                            <i className="flaticon-seo-1"></i>
-                                        </div>
+
                                         <h4 className="title">Data-Driven Strategies</h4>
                                         <p>Utilize analytics to refine your digital marketing approach for optimal results.</p>
                                     </div>
                                 </div>
                                 <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-4">
-                                        <div className="icon">
-                                            <i className="flaticon-startup"></i>
-                                        </div>
+
                                         <h4 className="title">Content Marketing</h4>
                                         <p>Engage your audience with compelling content that establishes your brand as an industry authority.</p>
                                     </div>
                                 </div>
                                 <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-3">
-                                        <div className="icon">
-                                            <i className="flaticon-click"></i>
-                                        </div>
+
                                         <h4 className="title">Conversion Optimization</h4>
                                         <p>Maximize the value of your traffic by optimizing for conversions and lead generation.</p>
                                     </div>
