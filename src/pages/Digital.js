@@ -50,7 +50,7 @@ function Digital() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <Link to="#" className="template-btn">
+                                    <Link to="/Contact" className="template-btn">
                                         Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
@@ -95,11 +95,14 @@ function Digital() {
                                 <li>
                                     <Link to="/About">About US</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>
@@ -241,8 +244,8 @@ function Digital() {
                                 </div>
                             </div>
                         </div>
-                        <br></br>
-                        <div className="col-lg-4 col-md-8">
+
+                        <div className="col-lg-4 col-md-8" style={{ marginTop: '50px', marginBottom: '-10px' }}>
                             <div className="about-contant content-mb-lg-80">
                                 <div className="section-heading mb-20">
                                     <h2 className="title">Why Choose Ero Edge for Digital Marketing</h2>
@@ -257,10 +260,9 @@ function Digital() {
                                     <li>Adaptability</li>
                                     <p>Stay ahead of the digital curve with a marketing team that adapts to evolving trends and technologies.</p>
                                 </ul>
-                                <Link to="/Contact" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
+                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
-
                     </div>
                 </div>
             </section>

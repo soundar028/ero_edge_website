@@ -58,6 +58,7 @@ function AI() {
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
+
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
                                         <span></span>
@@ -100,11 +101,14 @@ function AI() {
                                 <li>
                                     <Link to="/About">About US</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>
@@ -186,7 +190,7 @@ function AI() {
             {/* <!--====== Work Process Section End ======-->
         
             <!--====== Feature Section Start ======--> */}
-            <section className="feature-section section-gap-bottom bg-cover-center">
+            <section className="feature-section section-gap bg-cover-center">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">
@@ -227,7 +231,7 @@ function AI() {
                                 <Link to="#" className="template-btn mt-10">Start a Project <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-10">
+                        <div className="col-lg-6 col-md-10" style={{ paddingTop: "50px" }} >
                             <div className="feature-img text-lg-left text-center content-mb-md-50">
                                 <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-02" />
                             </div>
@@ -239,7 +243,7 @@ function AI() {
 
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
+            <section className="service-section  section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div class="row justify-content-center">
                         <div className="section-heading mb-30 text center">
@@ -248,13 +252,11 @@ function AI() {
                         <div class="row justify-content-center">
                             <div className="col-lg-4 col-md-8 col-sm-8 col-11">
                                 <div className="about-contant content-mb-lg-80">
-                                    <div className="service-illustration pr-lg-4 content-mb-md-50">
-                                        <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
+                                    <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ marginTop: "30px", marginBottom: "-60px" }}>
+                                        <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-y" />
                                     </div>
                                 </div>
                             </div>
-                            <br></br>
-
                             <div class="col-lg-8">
                                 <div class="service-boxes justify-content-center custom_row">
                                     <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
@@ -338,11 +340,10 @@ function AI() {
                     </div>
                 </div>
                 <br></br>
-                <br></br>
                 {/* <!--====== Service Section-2 Start ======--> */}
                 <div className="container">
                     <div class="row justify-content-center">
-                        <div className="col-lg-10 col-md-8">
+                        <div className="col-lg-10 col-md-8" style={{ marginBottom: "-20px" }}>
                             <div className="about-contant content-mb-lg-80">
                                 <div className="section-heading mb-20">
                                     <h2 className="title">Why Choose Ero Edge for AI Services</h2>
@@ -498,8 +499,6 @@ function AI() {
             {/* <!--====== Template Footer End ======--> */}
 
         </div>
-
-
 
     );
 }

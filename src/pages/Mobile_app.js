@@ -53,7 +53,7 @@ function Mobile_app() {
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
-                                    <Link to="#" className="template-btn">
+                                    <Link to="/Contact" className="template-btn">
                                         Contact Us
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
@@ -98,11 +98,14 @@ function Mobile_app() {
                                 <li>
                                     <Link to="/About">About Us</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>
@@ -188,20 +191,12 @@ function Mobile_app() {
                     <div className="#">
                         <div className="wow fadeInUp" data-wow-delay="0.3s">
                             <div className="row align-items-center justify-content-center">
-                                <section className="service-section section-gap">
+                                <section className="service-section">
                                     <div className="container">
                                         <div className="section-heading mb-20">
                                             <h2 className="title">Services Offered</h2>
                                         </div>
                                         <div class="row justify-content-center">
-                                            <div className="col-lg-4 col-md-8">
-                                                <div className="about-contant content-mb-lg-80">
-                                                    <div className="process-img">
-                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <br></br>
                                             <div class="col-lg-8">
                                                 <div class="service-boxes justify-content-center custom_row">
                                                     <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
@@ -224,13 +219,26 @@ function Mobile_app() {
                                                     </div>
                                                 </div>
                                             </div>
+                                            <div className="col-lg-4 col-md-8">
+                                                <div className="about-contant content-mb-lg-80" style={{ marginTop: '30px', marginBottom: '30px' }}>
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
                                         </div>
-                                        <br></br>
                                         <br></br>
                                         <div className="section-heading mb-20">
                                             <h2 className="title "> Key Features</h2>
                                         </div>
                                         <div class="row justify-content-center">
+                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11" style={{ marginTop: '30px', marginBottom: '-30px' }}>
+                                                <div className="about-contant content-mb-lg-80">
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-2.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
                                             <div class="col-lg-8">
                                                 <div class="service-boxes justify-content-center custom_row">
                                                     <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
@@ -250,14 +258,6 @@ function Mobile_app() {
                                                             <h4 className="title">Scalability</h4>
                                                             <p>Grow your user base without compromising performance or user satisfaction.</p>
                                                         </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <br></br>
-                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11">
-                                                <div className="about-contant content-mb-lg-80">
-                                                    <div className="process-img">
-                                                        <img src="assets/img/illustrations/process-2.png" alt="" />
                                                     </div>
                                                 </div>
                                             </div>

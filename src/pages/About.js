@@ -49,6 +49,7 @@ function About() {
                                 </ul>
                             </nav>
                         </div>
+
                         <div className="header-right">
                             <ul className="header-extra">
                                 <li className="header-btns d-none d-sm-block">
@@ -98,11 +99,14 @@ function About() {
                                 <li>
                                     <Link to="/About">About us</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>

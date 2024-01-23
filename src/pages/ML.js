@@ -57,6 +57,7 @@ function ML() {
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
+
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
                                         <span></span>
@@ -99,11 +100,14 @@ function ML() {
                                 <li>
                                     <Link to="/About">About US</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>
@@ -185,7 +189,7 @@ function ML() {
             {/* <!--====== Work Process Section End ======-->
         
             <!--====== Feature Section Start ======--> */}
-            <section className="feature-section section-gap-bottom">
+            <section className="feature-section section-gap">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">

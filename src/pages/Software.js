@@ -58,6 +58,7 @@ function Software() {
                                         <i className="far fa-long-arrow-right"></i>
                                     </Link>
                                 </li>
+
                                 <li className="d-xl-none">
                                     <div className="navbar-toggler">
                                         <span></span>
@@ -98,11 +99,14 @@ function Software() {
                                 <li>
                                     <Link to="/About">About Us</Link>
                                 </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
                             </ul>
                         </nav>
-                        <Link to="#" className="panel-close">
-                            <i className="fal fa-times"></i>
-                        </Link>
                     </div>
                 </div>
             </header>
