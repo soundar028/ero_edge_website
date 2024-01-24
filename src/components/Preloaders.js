@@ -3,14 +3,14 @@ import { useState, useEffect } from "react";
 
 
 
-function Preloaders ()  {
+function Preloaders() {
 
   const [loading, setLoading] = useState(false)
   useEffect(() => {
-      setLoading(true)
-      setTimeout(() => {
-          setLoading(false)
-      }, 1500)
+    setLoading(true)
+    setTimeout(() => {
+      setLoading(false)
+    }, 1500)
 
 
   }, [])
@@ -18,18 +18,18 @@ function Preloaders ()  {
   return (
     <div>{
 
-        loading ?
-            
-              <div id="preloader">
-                    <div id="loading-center">
-                        <div id="object"></div>
-                    </div>
-                </div>
-              :
-              <div>
-              </div>
+      loading ?
 
-        }    
+        <div id="preloader">
+          <div id="loading-center">
+            <div id="object"></div>
+          </div>
+        </div>
+        :
+        <div>
+        </div>
+
+    }
     </div>
   );
 };

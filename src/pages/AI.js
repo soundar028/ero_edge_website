@@ -247,7 +247,7 @@ function AI() {
                 <div className="container">
                     <div class="row justify-content-center">
                         <div className="section-heading mb-30 text center">
-                            <h2 className="title">Services We Offer</h2>
+                            <h2 className="title">Services Offered</h2>
                         </div>
                         <div class="row justify-content-center">
                             <div className="col-lg-4 col-md-8 col-sm-8 col-11">

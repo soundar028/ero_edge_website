@@ -200,19 +200,19 @@ function Software() {
                                     <h2 className="title">Services Offered</h2>
                                 </div>
                                 <div className="service-boxes justify-content-center custom_row">
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex', marginTop: "-45px" }}>
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Full-Cycle Development </h4>
                                             <p>From concept to deployment, we manage every phase of the software development life cycle.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex', marginTop: "-45px" }}>
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Custom Solutions </h4>
                                             <p>Tailored software that aligns perfectly with your business goals and processes.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex', marginTop: "-45px" }}>
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Legacy System Upgrades</h4>
                                             <p>Modernizing and enhancing outdated systems for improved performance and functionality.</p>

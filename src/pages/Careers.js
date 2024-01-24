@@ -129,32 +129,88 @@ function Careers() {
             {/* <!--====== Page Title Area End ======-->
         
             <!--====== Careers Info Start ======--> */}
-            <section className="contact-info-section section-gap">
+            <section className="contact-info-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/shape/blob-shape-5.png)" }}>
                 <div className="container">
                     <div className="row justify-content-lg-between justify-content-center">
                         <div className="col-xl-5 col-lg-6 col-md-10">
                             <div className="section-heading mb-30">
                                 <h2 className="title">Learn and Grow As A Ero Edge!</h2>
-                                <p className="tagline">Unleash your full potential at Ero Edge Technologies in the company
+                                <br></br>
+                                <p style={{color:"whitesmoke"}}>Unleash your full potential at Ero Edge Technologies in the company
                                     of an impeccably talented team, and with the constant support of our experienced leadership.</p>
                             </div>
-                            <div className="section-heading mb-30">
-                                <h2 className="title">Explore Open Positions!</h2>
-                                <p className="tagline"> AI / ML </p>
-                                <p className="tagline"> Mobile application </p>
-                                <p className="tagline"> Web application  </p>
-                                <p className="tagline"> Third party application  </p>
-                            </div>
-                            <div className="section-heading mb-30">
-                                <h2 className="title">Our Values</h2>
-                                <p className="tagline">Work-Life Balance</p>
-                                <p className="tagline">Growth Oriented</p>
-                                <p className="tagline">Teamwork</p>
-                            </div>
+                            {/* <!--====== Open position Section Start ======--> */}
+                            <section class="service-section">
+                                <div class="container">
+                                    <div class="section-heading mb-30" style={{ marginBottom: "-10px" }}>
+                                        <h2 class="title">Explore Open Positions!</h2>
+                                    </div>
+                                    <div class="row align-items-center justify-content-center" >
+                                        <div class="col-lg-15">
+                                            <div class="row service-boxes justify-content-center">
+                                            <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 class="title">Artificial Intelligence</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 class="title">Machine Learning</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 class="title">Mobile application</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 class="title">Web application</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 class="title">Third party application</h4>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            {/* <!--====== Open Position Section End ======--> */}
                         </div>
-                        <div className="col-lg-6 col-md-9">
+                        <div className="col-lg-5 col-md-9">
                             <div className="contact-img text-lg-right text-center content-mt-md-50">
                                 <img src="assets/img/illustrations/about-illustration.png" alt="about-illustration" className="animate-float-bob-y" />
+                            </div>
+                            <div className="section-heading mb-30 section-gap">
+                            <div class="container">
+                                    <div class="section-heading mb-30" style={{ marginTop: '-20px',marginBottom: "-20px"}}>
+                                        <h2 style={{ color:"whitesmoke"}}>Our Values</h2>
+                                    </div>
+                                    <div class="row align-items-center justify-content-center" >
+                                        <div class="col-lg-12">
+                                            <div class="row service-boxes justify-content-center">
+                                            <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="iconic-box no-hover-effect mt-30 color-2" style={{ display: 'flex' }}>
+                                                        <h4>Work-life Balance</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="iconic-box no-hover-effect mt-30 color-3" style={{ display: 'flex' }}>
+                                                        <h4>Growth Oriented</h4>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-6 col-sm-8 col-11">
+                                                    <div class="iconic-box no-hover-effect mt-30 color-4" style={{ display: 'flex' }}>
+                                                        <h4>Teamwork</h4>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
                             </div>
                         </div>
                     </div>
@@ -164,7 +220,7 @@ function Careers() {
         
         
             <!--====== Call To Action Start ======--> */}
-            <section className="call-to-action bg-color-secondary section-animate-icons">
+            <section className="call-to-action bg-color-secondary section-animate-icons" style={{ marginTop: "-30px" }}>
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
@@ -260,6 +316,7 @@ function Careers() {
             {/* <!--====== Template Footer End ======--> */}
 
         </div>
+
 
 
 

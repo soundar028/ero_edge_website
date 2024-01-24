@@ -175,7 +175,7 @@ function Digital() {
             <section className="service-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading mb-30 text-center">
-                        <h2 className="title">Services We Offered</h2>
+                        <h2 className="title">Services Offered</h2>
                     </div>
                     <div className="row service-boxes justify-content-center">
                         <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: "flex" }}>

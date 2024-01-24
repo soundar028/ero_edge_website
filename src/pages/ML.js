@@ -245,7 +245,7 @@ function ML() {
             <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
-                        <h2 className="title">Services We Offer</h2>
+                        <h2 className="title">Services Offered</h2>
                     </div>
                     <div className="row justify-content-center">
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
