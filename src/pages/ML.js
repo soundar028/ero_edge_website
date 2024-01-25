@@ -27,10 +27,10 @@ function ML() {
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Home" className="active">Home</Link>
+                                        <Link to="/Home">Home</Link>
                                     </li>
                                     <li>
-                                        <Link to="#">Services</Link>
+                                        <Link to="#" className="active">Services</Link>
                                         <ul className="submenu">
                                             <li><Link to="/Software">Software Development</Link></li>
                                             <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -81,10 +81,10 @@ function ML() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Home" className="active">Home</Link>
+                                    <Link to="/Home">Home</Link>
                                 </li>
                                 <li>
-                                    <Link to="#">Services</Link>
+                                    <Link to="#" className="active">Services</Link>
                                     <ul className="submenu">
                                         <li><Link to="/Software">Software Development</Link></li>
                                         <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -330,7 +330,7 @@ function ML() {
             {/* <!--====== Service Section-2 Start ======--> */}
             <section className="service-section section-gap">
                 <div className="container">
-                    <div class="row justify-content-center">
+                    <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8">
                             <div className="section-heading mb-20 text-center">
                                 <h2 className="title">Why Choose Ero Edge for ML Services</h2>

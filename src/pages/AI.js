@@ -28,10 +28,10 @@ function AI() {
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Home" className="active">Home</Link>
+                                        <Link to="/Home" >Home</Link>
                                     </li>
                                     <li>
-                                        <Link to="#">Services</Link>
+                                        <Link to="#" className="active">Services</Link>
                                         <ul className="submenu">
                                             <li><Link to="/Software">Software Development</Link></li>
                                             <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -82,10 +82,10 @@ function AI() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Home" className="active">Home</Link>
+                                    <Link to="/Home">Home</Link>
                                 </li>
                                 <li>
-                                    <Link to="#">Services</Link>
+                                    <Link to="#" className="active">Services</Link>
                                     <ul className="submenu">
                                         <li><Link to="/Software">Software Development</Link></li>
                                         <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -245,11 +245,11 @@ function AI() {
             {/* <!--====== Service Section Start ======--> */}
             <section className="service-section  section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
                 <div className="container">
-                    <div class="row justify-content-center">
+                    <div className="row justify-content-center">
                         <div className="section-heading mb-30 text center">
                             <h2 className="title">Services Offered</h2>
                         </div>
-                        <div class="row justify-content-center">
+                        <div className="row justify-content-center">
                             <div className="col-lg-4 col-md-8 col-sm-8 col-11">
                                 <div className="about-contant content-mb-lg-80">
                                     <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ marginTop: "30px", marginBottom: "-60px" }}>
@@ -257,8 +257,8 @@ function AI() {
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-8">
-                                <div class="service-boxes justify-content-center custom_row">
+                            <div className="col-lg-8">
+                                <div className="service-boxes justify-content-center custom_row">
                                     <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                         <div className="iconic-box icon-left mt-30">
                                             <div className="icon">
@@ -342,7 +342,7 @@ function AI() {
                 <br></br>
                 {/* <!--====== Service Section-2 Start ======--> */}
                 <div className="container">
-                    <div class="row justify-content-center">
+                    <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8" style={{ marginBottom: "-20px" }}>
                             <div className="about-contant content-mb-lg-80">
                                 <div className="section-heading mb-20">

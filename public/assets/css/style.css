@@ -5691,16 +5691,6 @@ textarea {
 	margin-right:-15px;
 	margin-left:-15px}
 
-.custom_hero_img{
-	position: absolute;
-	right: 0;
-	bottom: 0;
-	z-index: 1;
-	text-align: right;
-	max-width: 50%;
-	z-index: -1;
-}	
-
 .custom-title {
 	font-size: 20px;
 	letter-spacing: -0.5px;
@@ -5737,33 +5727,4 @@ textarea {
 	background-color: #ffb900;
 }
 
-.custom-cta-note-1 {
-	display: block;
-	position: relative;
-	z-index: 1;
-	padding-left: 35px;
-	color: blue;
-	margin-top: 15px;
-}
-
-.custom-cta-note-1::before, .custom-cta-note-1::after {
-	content: "";
-	position: absolute;
-	left: 0;
-	top: 50%;
-	-webkit-transform: translateY(-50%);
-	transform: translateY(-50%);
-	height: 20px;
-	width: 20px;
-	border-radius: 20px;
-	background-color: transparent;
-	border: 2px solid #ffb900;
-}
-
-.custom-cta-note-1::after {
-	left: 6px;
-	height: 8px;
-	width: 8px;
-	background-color: #ffb900;
-}
 /*# sourceMappingURL=style.css.map */

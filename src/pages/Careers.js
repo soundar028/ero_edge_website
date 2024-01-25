@@ -40,7 +40,7 @@ function Careers() {
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Careers">Careers</Link>
+                                        <Link to="/Careers" className="active">Careers</Link>
                                     </li>
                                     <li>
                                         <Link to="/About">About Us</Link>
@@ -92,7 +92,7 @@ function Careers() {
                                     </ul>
                                 </li>
                                 <li>
-                                    <Link to="/Careers">Careers</Link>
+                                    <Link to="/Careers" className="active">Careers</Link>
                                 </li>
                                 <li>
                                     <Link to="/About">About Us</Link>
@@ -136,41 +136,41 @@ function Careers() {
                             <div className="section-heading mb-30">
                                 <h2 className="title">Learn and Grow As A Ero Edge!</h2>
                                 <br></br>
-                                <p style={{color:"whitesmoke"}}>Unleash your full potential at Ero Edge Technologies in the company
+                                <p style={{ color: "whitesmoke" }}>Unleash your full potential at Ero Edge Technologies in the company
                                     of an impeccably talented team, and with the constant support of our experienced leadership.</p>
                             </div>
                             {/* <!--====== Open position Section Start ======--> */}
-                            <section class="service-section">
-                                <div class="container">
-                                    <div class="section-heading mb-30" style={{ marginBottom: "-10px" }}>
-                                        <h2 class="title">Explore Open Positions!</h2>
+                            <section className="service-section">
+                                <div className="container">
+                                    <div className="section-heading mb-30" style={{ marginBottom: "-10px" }}>
+                                        <h2 className="title">Explore Open Positions!</h2>
                                     </div>
-                                    <div class="row align-items-center justify-content-center" >
-                                        <div class="col-lg-15">
-                                            <div class="row service-boxes justify-content-center">
-                                            <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 class="title">Artificial Intelligence</h4>
+                                    <div className="row align-items-center justify-content-center" >
+                                        <div className="col-lg-15">
+                                            <div className="row service-boxes justify-content-center">
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 className="title">Artificial Intelligence</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 class="title">Machine Learning</h4>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 className="title">Machine Learning</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 class="title">Mobile application</h4>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 className="title">Mobile application</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 class="title">Web application</h4>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 className="title">Web application</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 class="title">Third party application</h4>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
+                                                        <h4 className="title">Third party application</h4>
                                                     </div>
                                                 </div>
                                             </div>
@@ -185,32 +185,32 @@ function Careers() {
                                 <img src="assets/img/illustrations/about-illustration.png" alt="about-illustration" className="animate-float-bob-y" />
                             </div>
                             <div className="section-heading mb-30 section-gap">
-                            <div class="container">
-                                    <div class="section-heading mb-30" style={{ marginTop: '-20px',marginBottom: "-20px"}}>
-                                        <h2 style={{ color:"whitesmoke"}}>Our Values</h2>
+                                <div className="container">
+                                    <div className="section-heading mb-30" style={{ marginTop: '-20px', marginBottom: "-20px" }}>
+                                        <h2 style={{ color: "whitesmoke" }}>Our Values</h2>
                                     </div>
-                                    <div class="row align-items-center justify-content-center" >
-                                        <div class="col-lg-12">
-                                            <div class="row service-boxes justify-content-center">
-                                            <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="iconic-box no-hover-effect mt-30 color-2" style={{ display: 'flex' }}>
+                                    <div className="row align-items-center justify-content-center" >
+                                        <div className="col-lg-12">
+                                            <div className="row service-boxes justify-content-center">
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="iconic-box no-hover-effect mt-30 color-2" style={{ display: 'flex' }}>
                                                         <h4>Work-life Balance</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="iconic-box no-hover-effect mt-30 color-3" style={{ display: 'flex' }}>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="iconic-box no-hover-effect mt-30 color-3" style={{ display: 'flex' }}>
                                                         <h4>Growth Oriented</h4>
                                                     </div>
                                                 </div>
-                                                <div class="col-md-6 col-sm-8 col-11">
-                                                    <div class="iconic-box no-hover-effect mt-30 color-4" style={{ display: 'flex' }}>
+                                                <div className="col-md-6 col-sm-8 col-11">
+                                                    <div className="iconic-box no-hover-effect mt-30 color-4" style={{ display: 'flex' }}>
                                                         <h4>Teamwork</h4>
                                                     </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                </div> 
+                                </div>
                             </div>
                         </div>
                     </div>

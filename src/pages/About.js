@@ -2,7 +2,6 @@ import React from "react";
 import { Link } from "react-router-dom"
 import Preloaders from "../components/Preloaders";
 
-
 function About() {
 
 
@@ -97,7 +96,7 @@ function About() {
 
                                 </li>
                                 <li>
-                                    <Link to="/About">About us</Link>
+                                    <Link to="/About" className="active">About us</Link>
                                 </li>
                                 <li>
                                     <Link to="/Contact" className="template-btn">
@@ -274,9 +273,9 @@ function About() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Counter Section End ======-->
+            {/* <!--====== Counter Section End ======--> */}
 
-    <!--====== Faq Section Start ======--> */}
+            {/* <!--====== Faq Section Start ======--> */}
             <section className="faq-section section-gap">
                 <div className="container">
                     <div className="row justify-content-center align-items-center">
@@ -331,6 +330,7 @@ function About() {
                     </div>
                 </div>
             </section>
+            {/* <!--====== Faq Section Start ======--> */}
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">

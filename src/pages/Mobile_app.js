@@ -196,22 +196,22 @@ function Mobile_app() {
                                         <div className="section-heading mb-20">
                                             <h2 className="title">Services Offered</h2>
                                         </div>
-                                        <div class="row justify-content-center">
-                                            <div class="col-lg-8">
-                                                <div class="service-boxes justify-content-center custom_row">
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                        <div className="row justify-content-center">
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-1">
                                                             <h4 className="title">IOS and Android Development </h4>
                                                             <p>Expertise in crafting seamless applications for both major platforms.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-4">
                                                             <h4 className="title">Cross-Platform Solutions</h4>
                                                             <p>Develop once, deploy everywhere with efficient cross-platform applications.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-3">
                                                             <h4 className="title">Native App Development </h4>
                                                             <p>Tailored solutions that harness the full potential of each platform.</p>
@@ -231,7 +231,7 @@ function Mobile_app() {
                                         <div className="section-heading mb-20">
                                             <h2 className="title "> Key Features</h2>
                                         </div>
-                                        <div class="row justify-content-center">
+                                        <div className="row justify-content-center">
                                             <div className="col-lg-4 col-md-8 col-sm-8 col-11" style={{ marginTop: '30px', marginBottom: '-30px' }}>
                                                 <div className="about-contant content-mb-lg-80">
                                                     <div className="process-img">
@@ -239,21 +239,21 @@ function Mobile_app() {
                                                     </div>
                                                 </div>
                                             </div>
-                                            <div class="col-lg-8">
-                                                <div class="service-boxes justify-content-center custom_row">
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-1">
                                                             <h4 className="title">Intuitive User Interfaces  </h4>
                                                             <p>User-friendly designs that enhance the overall user experience.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-4">
                                                             <h4 className="title">Performance Optimization </h4>
                                                             <p>Mobile applications that run smoothly and efficiently on various devices.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-3">
                                                             <h4 className="title">Scalability</h4>
                                                             <p>Grow your user base without compromising performance or user satisfaction.</p>
@@ -276,7 +276,7 @@ function Mobile_app() {
 
             <section className="service-section section-gap">
                 <div className="container">
-                    <div class="row justify-content-center">
+                    <div className="row justify-content-center">
                         <div className="col-lg-4 col-md-8">
                             <div className="about-contant content-mb-lg-80">
                                 <div className="section-heading mb-20">

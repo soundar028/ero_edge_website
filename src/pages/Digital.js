@@ -25,10 +25,10 @@ function Digital() {
                             <nav className="nav-menu d-none d-xl-block">
                                 <ul className="primary-menu">
                                     <li>
-                                        <Link to="/Home" className="active">Home</Link>
+                                        <Link to="/Home">Home</Link>
                                     </li>
                                     <li>
-                                        <Link to="#">Services</Link>
+                                        <Link to="#" className="active">Services</Link>
                                         <ul className="submenu">
                                             <li><Link to="/Software">Software Development</Link></li>
                                             <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -76,10 +76,10 @@ function Digital() {
                         <nav className="mobile-menu">
                             <ul className="primary-menu">
                                 <li>
-                                    <Link to="/Home" className="active">Home</Link>
+                                    <Link to="/Home">Home</Link>
                                 </li>
                                 <li>
-                                    <Link to="#">Services</Link>
+                                    <Link to="#" className="active">Services</Link>
                                     <ul className="submenu">
                                         <li><Link to="/Software">Software Development</Link></li>
                                         <li><Link to="/Web_app">Web Application Development</Link></li>
@@ -218,24 +218,24 @@ function Digital() {
                     <div className="section-heading mb-20">
                         <h2 className="title">key Features</h2>
                     </div>
-                    <div class="row justify-content-center">
-                        <div class="col-lg-8">
-                            <div class="service-boxes justify-content-center custom_row">
-                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                    <div className="row justify-content-center">
+                        <div className="col-lg-8">
+                            <div className="service-boxes justify-content-center custom_row">
+                                <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-1">
 
                                         <h4 className="title">Data-Driven Strategies</h4>
                                         <p>Utilize analytics to refine your digital marketing approach for optimal results.</p>
                                     </div>
                                 </div>
-                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-4">
 
                                         <h4 className="title">Content Marketing</h4>
                                         <p>Engage your audience with compelling content that establishes your brand as an industry authority.</p>
                                     </div>
                                 </div>
-                                <div class="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                <div className="col-lg-5 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
                                     <div className="fancy-iconic-box mt-30 color-3">
 
                                         <h4 className="title">Conversion Optimization</h4>

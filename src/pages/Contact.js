@@ -7,7 +7,7 @@ function Contact() {
 
     return (
 
-        
+
         <div>
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
@@ -176,7 +176,7 @@ function Contact() {
             <!--====== Contact Maps Start ======--> */}
             <section className="contact-map-area overflow-hidden">
                 <div className="contact-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d162839.89482870552!2d-73.94144927060226!3d40.678878939453796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1630508446475!5m2!1sen!2sbd" loading="lazy"></iframe>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d162839.89482870552!2d-73.94144927060226!3d40.678878939453796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1630508446475!5m2!1sen!2sbd" loading="lazy" title="officeLocation"></iframe>
                 </div>
             </section>
             {/* <!--====== Contact Maps End ======-->

@@ -196,7 +196,7 @@ function Web_app() {
                                         <div className="section-heading mb-20">
                                             <h2 className="title">Services Offered</h2>
                                         </div>
-                                        <div class="row justify-content-center">
+                                        <div className="row justify-content-center">
                                             <div className="col-lg-4 col-md-8">
                                                 <div className="about-contant content-mb-lg-80" style={{ marginBottom: '30px' }}>
                                                     <div className="process-img">
@@ -205,21 +205,21 @@ function Web_app() {
                                                 </div>
                                             </div>
                                             <br></br>
-                                            <div class="col-lg-8">
-                                                <div class="service-boxes justify-content-center custom_row">
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-1">
                                                             <h4 className="title">Custom Web Applications </h4>
                                                             <p>Tailored solutions to meet the unique requirements of your business.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-4">
                                                             <h4 className="title">Responsive Design </h4>
                                                             <p>Ensuring seamless user experiences across various devices and screen sizes.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-3">
                                                             <h4 className="title">E-commerce Solutions</h4>
                                                             <p>Powerful and secure platforms for online business success.</p>
@@ -232,22 +232,22 @@ function Web_app() {
                                         <div className="section-heading mb-20">
                                             <h2 className="title "> Key Features</h2>
                                         </div>
-                                        <div class="row justify-content-center">
-                                            <div class="col-lg-8">
-                                                <div class="service-boxes justify-content-center custom_row">
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                        <div className="row justify-content-center">
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-1">
                                                             <h4 className="title">User-Centric Design </h4>
                                                             <p>Intuitive interfaces that enhance user engagement and satisfaction.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
                                                         <div className="fancy-iconic-box mt-30 color-4">
                                                             <h4 className="title">Scalability </h4>
                                                             <p>Web applications designed to grow with your business and handle increased demand.</p>
                                                         </div>
                                                     </div>
-                                                    <div class="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex', paddingBottom: '50px' }}>
+                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex', paddingBottom: '50px' }}>
                                                         <div className="fancy-iconic-box mt-30 color-3">
                                                             <h4 className="title">Security</h4>
                                                             <p>Robust security measures to protect sensitive data and user information.</p>
@@ -285,12 +285,12 @@ function Web_app() {
                                                 We bring creativity and innovation to every web application project.
                                             </p>
                                             <br></br>
-                                            <h3 custom-title>Timely Delivery </h3>
+                                            <h3>Timely Delivery </h3>
                                             <p className="custom-cta-note">
                                                 Our commitment to deadlines ensures your project is delivered on schedule.
                                             </p>
                                             <br></br>
-                                            <h3 custom-title>Customer Satisfaction </h3>
+                                            <h3>Customer Satisfaction </h3>
                                             <p className="custom-cta-note">
                                                 Satisfied clients speak to the success of our web application development services.
                                             </p>
