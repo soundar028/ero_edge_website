@@ -1,6 +1,8 @@
 import React from "react";
 import { Link } from "react-router-dom"
 import Preloaders from "../components/Preloaders";
+import Hamburgers from "../components/Hamburgers";
+
 
 function About() {
 
@@ -58,18 +60,19 @@ function About() {
                                     </Link>
                                 </li>
                                 <li className="d-xl-none">
-                                    <div className="navbar-toggler">
+                                    {/* <div className="navbar-toggler">
                                         <span></span>
                                         <span></span>
                                         <span></span>
-                                    </div>
+                                    </div> */}
+                                    < Hamburgers />
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 {/* <!-- Mobile Menu --> */}
-                <div className="slide-panel mobile-slide-panel">
+                {/* <div className="slide-panel mobile-slide-panel">
                     <div className="panel-overlay"></div>
                     <div className="panel-inner">
                         <div className="panel-logo">
@@ -107,7 +110,7 @@ function About() {
                             </ul>
                         </nav>
                     </div>
-                </div>
+                </div>  */}
             </header>
             {/* <!--====== End Header ======-->
 
