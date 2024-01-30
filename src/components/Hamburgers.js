@@ -97,7 +97,7 @@ function Hamburgers() {
                 </div>
           
             {isMenuOpen && (
-                <div className=" mobile-slide-panel-1 slide-panel-1 panel-inner">
+                <div className=" mobile-slide-panel-1 slide-panel-1">
                     <div className="panel-overlay "></div>
                     {/* <div className="panel-inner"> */}
                     <div className="panel-logo">
