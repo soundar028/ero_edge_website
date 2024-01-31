@@ -5738,13 +5738,14 @@ textarea {
 	height: 100vh;
 	display: -webkit-box;
 	display: -ms-flexbox;
+	-webkit-transition: all 0.4s ease-out 0s;
+	transition: all 0.4s ease-out 0s;
+	/*
 	display: flex;
 	-webkit-box-pack: end;
 	-ms-flex-pack: end;
-	justify-content: flex-end;
-	-webkit-transition: all 0.4s ease-out 0s;
-	transition: all 0.4s ease-out 0s;
-	/* visibility: hidden;
+	justify-content: flex-end; 
+	visibility: hidden;
 	opacity: 0; */
 }
 
@@ -5754,14 +5755,13 @@ textarea {
 	top: 0;
 	width: 100vw;
 	height: 100vh;
-	/* background-color: var(--color-secondary); */
 	background-color: var(--color-white);
 	cursor: pointer;
 	z-index: 9998;
 	-webkit-transition: all 0.4s ease-out 0s;
 	transition: all 0.4s ease-out 0s;
-
 	/* opacity: 0;
+	background-color: var(--color-secondary); 
 	visibility: hidden; */
 }
 
@@ -5814,7 +5814,7 @@ textarea {
 	padding: 40px 30px;
 }
 
-.mobile-slide-panel-1 .panel-logo {
+.mobile-slide-panel-1 {
 	margin-bottom: 30px;
 }
 
@@ -5867,11 +5867,27 @@ textarea {
 	padding-left: 15px;
 }
 
-.mobile-slide-panel-1 .mobile-menu li .submenu {
-	/* display: none; */
+.mobile-slide-panel-1 .mobile-menu li{
 	padding-left: 15px;
 } 
-
-
+@media (max-width: 768px) {
+	.custom-menu{
+		margin-top: 90px;
+		margin-right: 80px;
+		margin-left: -140px;	
+	}
+	
+	.custom-panel-logo{
+		margin-top: 50px;
+		margin-left: 30px;
+		margin-bottom: 30px;
+	}
+	.custom-submenu{
+		word-wrap: break-word ;
+		width: 220px;
+		padding: auto;
+		padding-left: 15px;
+	}
+  }
 
 /*# sourceMappingURL=style.css.map */

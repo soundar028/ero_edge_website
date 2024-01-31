@@ -89,29 +89,26 @@ function Hamburgers() {
     return (
         <div>
             <div className="#" onClick={toggleMenu}>
-                {/* ☰ Menu */}
                 <div className="navbar-toggler">
                     <span></span>
                     <span></span>
                     <span></span>
                 </div>
-          
+                </div>
             {isMenuOpen && (
                 <div className=" mobile-slide-panel-1 slide-panel-1">
-                    <div className="panel-overlay "></div>
-                    {/* <div className="panel-inner"> */}
-                    <div className="panel-logo">
+                    <div className="custom-panel-logo">
                         <img src="assets/img/logo.png" alt="" />
                     </div>
                     <nav className="mobile-menu">
-                        <ul className="primary-menu">
+                        <ul className="custom-menu">
                             <li>
                                 <Link to="/Home">Home</Link>
                             </li>
                             <li>
                                 <Link to ="#" onClick={toggleSubMenu}>Services</Link>
                                 {isSubMenuOpen && (
-                                    <ul className="submenu">
+                                    <ul className="custom-submenu">
                                         <li><Link to="/Software">Software Development</Link></li>
                                         <li><Link to="/Web_app">Web Application Development</Link></li>
                                         <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
@@ -135,12 +132,9 @@ function Hamburgers() {
                             </li>
                         </ul>
                     </nav>
-                    {/* </div> */}
-                   
-                    
-                </div>
+                    </div>
             )}
-              </div>
+              
         </div>
     );
 }
