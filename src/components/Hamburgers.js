@@ -85,6 +85,9 @@ function Hamburgers() {
     const toggleSubMenu = () => {
         setSubMenuOpen(!isSubMenuOpen);
     };
+    const closeMenu = () => {
+        setMenuOpen(false);
+    };
 
     return (
         <div>
@@ -94,47 +97,55 @@ function Hamburgers() {
                     <span></span>
                     <span></span>
                 </div>
-                </div>
+            </div>
             {isMenuOpen && (
-                <div className=" mobile-slide-panel-1 slide-panel-1">
+                <div className=" mobile-slide-panel-1 slide-panel-1 hamburger-menu">
+                     <div className="panel-inner">
+                     <div className="custom-close-button" onClick={closeMenu}>
+                        <i className="fal fa-times"></i>
+                    </div>
                     <div className="custom-panel-logo">
                         <img src="assets/img/logo.png" alt="" />
                     </div>
-                    <nav className="mobile-menu">
-                        <ul className="custom-menu">
-                            <li>
-                                <Link to="/Home">Home</Link>
-                            </li>
-                            <li>
-                                <Link to ="#" onClick={toggleSubMenu}>Services</Link>
-                                {isSubMenuOpen && (
-                                    <ul className="custom-submenu">
-                                        <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                        <li><Link to="/Digital">Digital Marketing</Link></li>
-                                    </ul>
-                                )}
-                            </li>
-                            <li>
-                                <Link to="/Careers">Careers</Link>
-                            </li>
-                            <li>
-                                <Link to="/About" className="active">About us</Link>
-                            </li>
-                            <li>
-                                <Link to="/Contact" className="template-btn">
-                                    Contact Us
-                                    <i className="far fa-long-arrow-right"></i>
-                                </Link>
-                            </li>
-                        </ul>
-                    </nav>
+                    <div>
+                        <nav className="mobile-menu">
+                            {/* <ul className="custom-menu"> </ul>*/}
+                            <ul>
+                                <li>
+                                    <Link to="/Home">Home</Link>
+                                </li>
+                                <li>
+                                    <Link to="#" onClick={toggleSubMenu}>Services</Link>
+                                    {isSubMenuOpen && (
+                                        <ul className="custom-submenu">
+                                            <li><Link to="/Software">Software Development</Link></li>
+                                            <li><Link to="/Web_app">Web Application Development</Link></li>
+                                            <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                            <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                            <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                            <li><Link to="/Digital">Digital Marketing</Link></li>
+                                        </ul>
+                                    )}
+                                </li>
+                                <li>
+                                    <Link to="/Careers">Careers</Link>
+                                </li>
+                                <li>
+                                    <Link to="/About" className="active">About us</Link>
+                                </li>
+                                <li>
+                                    <Link to="/Contact" className="template-btn">
+                                        Contact Us
+                                        <i className="far fa-long-arrow-right"></i>
+                                    </Link>
+                                </li>
+                            </ul>
+                        </nav>
                     </div>
+                    </div>
+                </div>
             )}
-              
+
         </div>
     );
 }
