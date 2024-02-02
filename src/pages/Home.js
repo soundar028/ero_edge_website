@@ -1,11 +1,27 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
 import Testimonial from "../components/Testimonial";
 
 
 function Home() {
+
+    const [isMenuOpen, setMenuOpen] = useState(false);
+    const [isSubMenuOpen, setSubMenuOpen] = useState(false);
+
+    const toggleMenu = () => {
+        setMenuOpen(!isMenuOpen);
+        // Close submenu when main menu is toggled
+        setSubMenuOpen(false);
+    };
+
+    const toggleSubMenu = () => {
+        setSubMenuOpen(!isSubMenuOpen);
+    };
+    const closeMenu = () => {
+        setMenuOpen(false);
+    };
 
     {/*landing page opens at the top of the page*/ }
     useEffect(() => {
@@ -66,11 +82,66 @@ function Home() {
                                 </li>
 
                                 <li className="d-xl-none">
-                                    <div className="navbar-toggler">
+                                    {/* <div className="navbar-toggler">
                                         <span></span>
                                         <span></span>
                                         <span></span>
+                                    </div> */}
+                                    
+                                       {/* Mobile-menu */}
+                                     <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
                                     </div>
+                                    {isMenuOpen && (
+                                        <div className=" mobile-slide-panel-1 slide-panel-1 ">
+                                            <div className="panel-inner">
+                                                <div className="custom-close-button" onClick={closeMenu}>
+                                                    <i className="fal fa-times"></i>
+                                                </div>
+                                                <div className="custom-panel-logo">
+                                                    <img src="assets/img/logo.png" alt="" />
+                                                </div>
+                                                <div>
+                                                    <nav className="mobile-menu">
+                                                        <ul>
+                                                            <li>
+                                                                <Link to="/Home" className="active">Home</Link>
+                                                            </li>
+                                                            <li>
+                                                                <Link to="#" onClick={toggleSubMenu}>Services</Link>
+                                                                {isSubMenuOpen && (
+                                                                    <ul className="custom-submenu">
+                                                                        <li><Link to="/Software">Software Development</Link></li>
+                                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                                        <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
+                                                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
+                                                                        <li><Link to="/Digital">Digital Marketing</Link></li>
+                                                                    </ul>
+                                                                )}
+                                                            </li>
+                                                            <li>
+                                                                <Link to="/Careers">Careers</Link>
+                                                            </li>
+                                                            <li>
+                                                                <Link to="/About">About us</Link>
+                                                            </li>
+                                                        </ul>
+                                                        <div>
+                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                                Contact Us
+                                                                <i className="far fa-long-arrow-right"></i>
+                                                            </Link>
+                                                        </div>
+                                                    </nav>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    )}
                                 </li>
                             </ul>
                         </div>
@@ -79,7 +150,7 @@ function Home() {
 
                 {/* <!-- Mobile Menu --> */}
 
-                <div className="slide-panel mobile-slide-panel">
+                {/* <div className="slide-panel mobile-slide-panel">
                     <div className="panel-overlay"></div>
                     <div className="panel-inner">
                         <div className="panel-logo">
@@ -116,7 +187,7 @@ function Home() {
                             </ul>
                         </nav>
                     </div>
-                </div>
+                </div> */}
             </header>
 
             {/* <!--====== End Header ======-->
