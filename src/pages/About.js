@@ -1,11 +1,15 @@
 import React from "react";
 import { Link } from "react-router-dom"
+import { useEffect } from "react";
 import Preloaders from "../components/Preloaders";
 import Hamburgers from "../components/Hamburgers";
 
-
 function About() {
 
+    {/*landing page opens at the top of the page*/ }
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
 
     return (
 
@@ -65,12 +69,13 @@ function About() {
                                         <span></span>
                                         <span></span>
                                     </div> */}
-                                    < Hamburgers />
+                                    < Hamburgers /> 
                                 </li>
                             </ul>
                         </div>
                     </div>
                 </div>
+                
                 {/* <!-- Mobile Menu --> */}
                 {/* <div className="slide-panel mobile-slide-panel">
                     <div className="panel-overlay"></div>

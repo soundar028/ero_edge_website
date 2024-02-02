@@ -1,13 +1,17 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 import Preloaders from "../components/Preloaders";
 
 
 function Contact() {
 
+    {/*landing page opens at the top of the page*/ }
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    })
+
     return (
-
-
         <div>
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
@@ -104,9 +108,9 @@ function Contact() {
                     </div>
                 </div>
             </header>
-            {/* <!--====== End Header ======-->
-        
-            <!--====== Page Title Area Start ======--> */}
+            {/* <!--====== End Header ======--> */}
+
+            {/* <!--====== Page Title Area Start ======--> */}
             <section className="page-title-area">
                 <div className="container">
                     <div className="row align-items-center">
@@ -122,9 +126,9 @@ function Contact() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Page Title Area End ======-->
-        
-            <!--====== Contact Info Start ======--> */}
+            {/* <!--====== Page Title Area End ======--> */}
+
+            {/* <!--====== Contact Info Start ======--> */}
             <section className="contact-info-section section-gap">
                 <div className="container">
                     <div className="row justify-content-lg-between justify-content-center">
@@ -171,17 +175,17 @@ function Contact() {
                     </div>
                 </div>
             </section>
-            {/* <!--====== Contact Info End ======-->
-        
-            <!--====== Contact Maps Start ======--> */}
+            {/* <!--====== Contact Info End ======--> */}
+
+            {/* <!--====== Contact Maps Start ======--> */}
             <section className="contact-map-area overflow-hidden">
                 <div className="contact-map">
                     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d162839.89482870552!2d-73.94144927060226!3d40.678878939453796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1630508446475!5m2!1sen!2sbd" loading="lazy" title="officeLocation"></iframe>
                 </div>
             </section>
-            {/* <!--====== Contact Maps End ======-->
-        
-            <!--====== Contact Form Start ======--> */}
+            {/* <!--====== Contact Maps End ======--> */}
+
+            {/* <!--====== Contact Form Start ======--> */}
             <section className="contact-from-area section-gap">
                 <div className="container">
                     <div className="contact-from">
@@ -329,9 +333,9 @@ function Contact() {
                     <img src="assets/img/shape/cta-shape.png" alt="Shape" />
                 </div>
             </section>
-            {/* <!--====== Call To Action End ======-->
-        
-            <!--====== Template Footer Start ======--> */}
+            {/* <!--====== Call To Action End ======--> */}
+
+            {/* <!--====== Template Footer Start ======--> */}
             <footer className="template-footer">
                 <div className="container">
                     <div className="footer-widgets-area">

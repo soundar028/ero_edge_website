@@ -5775,8 +5775,6 @@ textarea {
 	background-color: #ffb900;
 }
 
-
-
 .custom-menu {
 	margin-top: 90px;
 	/* margin-left: -140px; */
@@ -5784,70 +5782,73 @@ textarea {
 }
 
 .custom-panel-logo {
-	margin-top: 10px;
+	margin-top: 5px;
 	margin-left: 20px;
-	margin-bottom: 10px;
+	margin-bottom: 5px;
 }
 
 .custom-close-button {
 	margin-top: 20px;
 	margin-bottom: 20px;
-	margin-left: 150px;
+	margin-left: 190px;
 }
 
 .custom-submenu {
 	word-wrap: break-word;
 	width: 250px;
-	padding: auto;
-	padding-left: 15px;
+	padding-left: 10px;
+	padding-right: 10px;
 }
 
 /*======= Header Panel =======*/
+
 .slide-panel-1 {
 	position: fixed;
-	right: 0;
+	right: 1;
 	top: 0;
-	/* background-color: transparent; */
 	z-index: 9999;
-	/* width: 100vw;
-	height: 100vh; */
+	 width: 100vw;
+	margin-left: -140px;
 	display: -webkit-box;
 	display: -ms-flexbox;
-	-webkit-transition: all 0.4s ease-out 0s;
-	transition: all 0.4s ease-out 0s;
 	display: flex;
-	/* -webkit-box-pack: end;
+
+	/* -webkit-transition: all 0.4s ease-out 0s;
+	transition: all 0.4s ease-out 0s;  
+	-webkit-box-pack: end;
 	-ms-flex-pack: end;
-	justify-content: flex-end;  */
-	/* margin-left: 150px; */
-	/* margin-right: -100px; */
-	/*
+	justify-content: flex-end;  
+	margin-left: 150px; 
+	margin-right: -100px; 
+	height: 100vh; 
+	background-color: transparent; 
 	visibility: hidden;
 	opacity: 0; */
 }
 
 .slide-panel-1 {
 	position: fixed;
-	left: 0;
-	/* margin-left: 30px; */
-	/* top: 0;
-	width: 100vw; */
+	left: 1; 
 	height: 100vh;
 	background-color: var(--color-white);
 	cursor: pointer;
 	-webkit-transition: all 0.4s ease-out 0s;
 	transition: all 0.4s ease-out 0s;
-	/* opacity: 0;
-	 z-index: 9998; 
+	/* margin-left: 30px; 
+	 top: 0;
+	width: 100vw;
+	opacity: 0;
+	z-index: 9998; 
 	background-color: var(--color-secondary); 
-	visibility: hidden; */
+	visibility: hidden; 
+	*/
 }
 
 .slide-panel-1.panel-inner {
 	max-width: 380px;
 	height: 100vh;
 	background-color: var(--color-white);
-	padding: 40px;
+	padding: 40px 30px;
 	position: relative;
 	z-index: 9999;
 	overflow-y: scroll;
@@ -5949,6 +5950,15 @@ textarea {
 	padding-left: 15px;
 }
 
-
-
+.hamburger-menu {
+	position: relative;
+	width: 300px;
+	overflow: hidden;
+	opacity: 0; /* Initially set to invisible */
+	transition: opacity 0.3s ease-in-out;
+}
+.hamburger-menu.open {
+	opacity: 1; /* Make it visible when the open class is added */
+	transform: translateX(0);
+  }
 /*# sourceMappingURL=style.css.map */

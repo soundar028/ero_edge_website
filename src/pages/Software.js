@@ -1,10 +1,16 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 import Preloaders from "../components/Preloaders";
 
 
 function Software() {
 
+
+    {/*landing page opens at the top of the page*/ }
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
 
     return (
 
