@@ -1,7 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { useEffect,useState } from "react";
+import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
+import {
+    Accordion,
+    AccordionItem,
+    AccordionItemHeading,
+    AccordionItemButton,
+    AccordionItemPanel,
+} from 'react-accessible-accordion';
 
 
 function Contact() {
@@ -77,8 +84,8 @@ function Contact() {
                                     </Link>
                                 </li>
                                 <li className="d-xl-none">
-                                       {/* Mobile-menu */}
-                                <div className="#" onClick={toggleMenu}>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
                                         <div className="navbar-toggler">
                                             <span></span>
                                             <span></span>
@@ -259,7 +266,7 @@ function Contact() {
             {/* <!--====== Contact Form End ======--> */}
 
             {/* <!--====== Faq Section Start ======--> */}
-            <section className="faq-section">
+            {/* <section className="faq-section">
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-10">
@@ -323,9 +330,153 @@ function Contact() {
                     </div>
                 </div>
             </section>
+            <br></br> */}
+
+            <section className="faq-section">
+                <div className="container">
+                    <div className="row justify-content-center">
+                        <div className="col-lg-10">
+                            <div className="section-heading text-center mb-50">
+                                <h2 className="title">Our Asked Questions</h2>
+                                <span className="tagline">Best SEO Optimization Agency</span>
+                            </div>
+                            {/* <div className="accordion" id="accordionFaqOne">
+                                <div className="accordion-item accordion-active">
+                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-1">
+                                        How do I get started with Ero Edge Technologies ?
+                                    </h5>
+                                    <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
+                                        <div className="accordion-content">
+                                            Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-2">
+                                        What industries does Ero Edge Technologies serve ?
+                                    </h5>
+                                    <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
+                                        <div className="accordion-content">
+                                            Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-3">
+                                        What sets Ero Edge apart from other software development companies ?
+                                    </h5>
+                                    <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
+                                        <div className="accordion-content">
+                                            At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-4">
+                                        How do you ensure the security of our data and information ?
+                                    </h5>
+                                    <div id="accordion-4" className="collapse" data-parent="#accordionFaqOne">
+                                        <div className="accordion-content">
+                                            We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="accordion-item">
+                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-5">
+                                        What is the typical timeline for completing a software development project?
+                                    </h5>
+                                    <div id="accordion-5" className="collapse" data-parent="#accordionFaqOne">
+                                        <div className="accordion-content">
+                                            Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>  */}
+                            <Accordion>
+                                <div className="accordion-active">
+
+                                    <AccordionItem className="accordion-item">
+                                        <AccordionItemHeading>
+                                            <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    How do I get started with Ero Edge Technologies ?
+                                                </h5>
+                                            </AccordionItemButton>
+                                        </AccordionItemHeading>
+                                        <AccordionItemPanel>
+                                            <p className="accordion-content">
+                                                Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
+                                            </p>
+                                        </AccordionItemPanel>
+                                    </AccordionItem>
+
+                                    <AccordionItem className="accordion-item">
+                                        <AccordionItemHeading>
+                                            <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    What industries does Ero Edge Technologies serve ?
+                                                </h5>
+                                            </AccordionItemButton>
+                                        </AccordionItemHeading>
+                                        <AccordionItemPanel>
+                                            <p className="accordion-content">
+                                                Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
+                                            </p>
+                                        </AccordionItemPanel>
+                                    </AccordionItem>
+
+                                    <AccordionItem className="accordion-item">
+                                        <AccordionItemHeading >
+                                            <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    What sets Ero Edge apart from other software development companies ?
+                                                </h5>
+                                            </AccordionItemButton>
+                                        </AccordionItemHeading>
+                                        <AccordionItemPanel>
+                                            <p className="accordion-content">
+                                                At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
+                                            </p>
+                                        </AccordionItemPanel>
+                                    </AccordionItem>
+
+                                    <AccordionItem className="accordion-item">
+                                        <AccordionItemHeading >
+                                            <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    How do you ensure the security of our data and information ?
+                                                </h5>
+                                            </AccordionItemButton>
+                                        </AccordionItemHeading>
+                                        <AccordionItemPanel>
+                                            <p className="accordion-content">
+                                                We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
+                                            </p>
+                                        </AccordionItemPanel>
+                                    </AccordionItem>
+
+                                    <AccordionItem className="accordion-item">
+                                        <AccordionItemHeading >
+                                            <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    What is the typical timeline for completing a software development project?
+                                                </h5>
+                                            </AccordionItemButton>
+                                        </AccordionItemHeading>
+                                        <AccordionItemPanel>
+                                            <p className="accordion-content">
+                                                Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
+                                            </p>
+                                        </AccordionItemPanel>
+                                    </AccordionItem>
+                                </div>
+                            </Accordion>
+                        </div>
+                    </div>
+                </div>
+            </section>
             <br></br>
             {/* <!--====== Faq Section End ======--> */}
-
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">

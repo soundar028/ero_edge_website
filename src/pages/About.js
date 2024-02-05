@@ -2,6 +2,15 @@ import React from "react";
 import { Link } from "react-router-dom"
 import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
+import Faqexample from "../components/Faqexample";
+import 'react-accessible-accordion/dist/fancy-example.css';
+import {
+    Accordion,
+    AccordionItem,
+    AccordionItemHeading,
+    AccordionItemButton,
+    AccordionItemPanel,
+} from 'react-accessible-accordion';
 // import Hamburgers from "../components/Hamburgers";
 
 function About() {
@@ -80,7 +89,7 @@ function About() {
                                     </Link>
                                 </li>
                                 <li className="d-xl-none">
-                                           {/* Mobile-menu */}
+                                    {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
                                         <div className="navbar-toggler">
                                             <span></span>
@@ -206,6 +215,7 @@ function About() {
                     </div>
                 </div>
             </section>
+
             {/* <!--====== Feature Section End ======--> */}
 
             <div className="service-with-team">
@@ -308,7 +318,7 @@ function About() {
             {/* <!--====== Counter Section End ======--> */}
 
             {/* <!--====== Faq Section Start ======--> */}
-            <section className="faq-section section-gap">
+            {/* <section className="faq-section section-gap">
                 <div className="container">
                     <div className="row justify-content-center align-items-center">
                         <div className="col-lg-6 order-lg-last">
@@ -361,8 +371,133 @@ function About() {
                         </div>
                     </div>
                 </div>
-            </section>
+            </section> */}
             {/* <!--====== Faq Section Start ======--> */}
+
+            <section className="faq-section section-gap">
+                <div className="container">
+                    <div className="row justify-content-center align-items-center">
+                        <div className="col-lg-6 order-lg-last">
+                            <div className="faq-image text-center text-lg-right content-mb-md-50">
+                                <img src="assets/img/faq-image.jpg" alt="faq" />
+                            </div>
+                        </div>
+                        <div className="col-lg-6 col-md-10">
+                            <div className="faq-content content-r-spacing">
+                                <div className="section-heading mb-30">
+                                    <h2 className="title">Our Team</h2>
+                                    <span className="tagline">Behind every successful project is a team of dedicated and passionate individuals. Our diverse team of developers, designers, and strategists bring a wealth of experience and expertise to the table, ensuring that every project is a success story.</span>
+                                </div>
+                                <div className="section-heading mb-30">
+                                    <h2 className="title">Our commitment</h2>
+                                </div>
+                                {/* <div className="accordion accordion-bordered" id="accordionFaqOne">
+                                    <Accordion>
+                                        <div className="accordion-item accordion-active">
+
+                                            <AccordionItem>
+                                                <AccordionItemHeading>
+                                                    <AccordionItemButton>
+                                                        <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
+                                                            Quality Assurance
+                                                        </h5>
+                                                    </AccordionItemButton>
+                                                </AccordionItemHeading>
+                                                <AccordionItemPanel>
+                                                    <p>
+                                                        Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
+                                                    </p>
+                                                </AccordionItemPanel>
+                                            </AccordionItem>
+                                            
+                                            <AccordionItem>
+                                                <AccordionItemHeading>
+                                                    <AccordionItemButton>
+                                                        <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
+                                                            Timely Delivery
+                                                        </h5>
+                                                    </AccordionItemButton>
+                                                </AccordionItemHeading>
+                                                <AccordionItemPanel>
+                                                    <p>
+                                                        We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
+                                                    </p>
+                                                </AccordionItemPanel>
+                                            </AccordionItem>
+
+                                            <AccordionItem>
+                                            <AccordionItemHeading >
+                                                <AccordionItemButton>
+                                                    <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
+                                                        Continuous Improvement
+                                                    </h5>
+                                                </AccordionItemButton>
+                                            </AccordionItemHeading>
+                                            <AccordionItemPanel>
+                                                <p>
+                                                    Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
+                                                </p>
+                                            </AccordionItemPanel>
+                                        </AccordionItem>
+                                        </div>
+                                    </Accordion>
+                                </div> */}
+
+                                <Accordion>
+                                    <div className="accordion-active">
+
+                                        <AccordionItem className="accordion-item">
+                                            <AccordionItemHeading>
+                                                <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                        Quality Assurance
+                                                    </h5>
+                                                </AccordionItemButton>
+                                            </AccordionItemHeading>
+                                            <AccordionItemPanel>
+                                                <p className="accordion-content">
+                                                    Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
+                                                </p>
+                                            </AccordionItemPanel>
+                                        </AccordionItem>
+
+                                        <AccordionItem className="accordion-item">
+                                            <AccordionItemHeading>
+                                                <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                        Timely Delivery
+                                                    </h5>
+                                                </AccordionItemButton>
+                                            </AccordionItemHeading>
+                                            <AccordionItemPanel>
+                                                <p className="accordion-content">
+                                                    We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
+                                                </p>
+                                            </AccordionItemPanel>
+                                        </AccordionItem>
+
+                                        <AccordionItem className="accordion-item">
+                                            <AccordionItemHeading >
+                                                <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
+                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                        Continuous Improvement
+                                                    </h5>
+                                                </AccordionItemButton>
+                                            </AccordionItemHeading>
+                                            <AccordionItemPanel>
+                                                <p className="accordion-content">
+                                                    Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
+                                                </p>
+                                            </AccordionItemPanel>
+                                        </AccordionItem>
+                                    </div>
+                                </Accordion>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
