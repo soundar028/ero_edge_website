@@ -84,8 +84,8 @@ function AI() {
                                 <li className="d-xl-none">
                                      {/* Mobile-menu */}
                                       <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                      <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -162,63 +162,6 @@ function AI() {
             </section>
             {/* <!--====== Page Title Area End ======-->
         
-            <!--====== Work Process Section Start ======--> */}
-            <section className="work-process-section section-gap overflow-hidden">
-                <div className="container">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Working Process</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
-                    </div>
-                    <div className="fancy-step-boxes">
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-support"></i>
-                                    </div>
-                                    <h5 className="title">Welcome To EroEdge</h5>
-                                </div>
-                                <span className="step-count">01</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.4s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-target"></i>
-                                    </div>
-                                    <h5 className="title">Choose Your Services</h5>
-                                </div>
-                                <span className="step-count">02</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.5s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-diagnostic"></i>
-                                    </div>
-                                    <h5 className="title">Your Project  Analysis</h5>
-                                </div>
-                                <span className="step-count">03</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.6s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-badge"></i>
-                                    </div>
-                                    <h5 className="title">Get Final Results</h5>
-                                </div>
-                                <span className="step-count">04</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            {/* <!--====== Work Process Section End ======-->
-        
             <!--====== Feature Section Start ======--> */}
             <section className="feature-section section-gap bg-cover-center">
                 <div className="container">
@@ -258,11 +201,10 @@ function AI() {
                                         </div>
                                     </div>
                                 </div>
-                                <Link to="#" className="template-btn mt-10">Start a Project <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-10" style={{ paddingTop: "50px" }} >
-                            <div className="feature-img text-lg-left text-center content-mb-md-50">
+                        <div className="col-lg-6 col-md-10">
+                            <div className="feature-img text-lg-left text-center content-mb-md-50"  style={{ paddingTop: "20px", marginBottom: "-20px" }} >
                                 <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-02" />
                             </div>
                         </div>
@@ -290,11 +232,11 @@ function AI() {
                             <div className="col-lg-8">
                                 <div className="service-boxes justify-content-center custom_row">
                                     <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                                        <div className="iconic-box icon-left mt-30">
+                                        <div className="iconic-box custom-iconic-box icon-left mt-30 color-4">
                                             <div className="icon">
                                                 <img src="assets/img/icon/code.png" alt="Icon" />
                                             </div>
-                                            <div className="content">
+                                            <div className="content ">
                                                 <h5 className="title">Machine Learning Solutions</h5>
                                                 <p>Crafting intelligent systems that learn and adapt over time.</p>
                                             </div>
@@ -371,7 +313,7 @@ function AI() {
                 </div>
                 <br></br>
                 {/* <!--====== Service Section-2 Start ======--> */}
-                <div className="container">
+                <div className="container" style={{marginBottom:"-30px"}}>
                     <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8" style={{ marginBottom: "-20px" }}>
                             <div className="about-contant content-mb-lg-80">
@@ -388,7 +330,6 @@ function AI() {
                                     <li>Collaborative Approach </li>
                                     <p>We work closely with clients, ensuring that our AI solutions align with their business goals and objectives</p>
                                 </ul>
-                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -396,42 +337,6 @@ function AI() {
                 {/* <!--====== Service  Section-2 End ======--> */}
             </section>
             {/* <!--====== Service Section End ======--> */}
-
-
-            {/* <!--====== Service Section-2 Start ======--> */}
-
-            {/* <section className="service-section section-gap">
-                <div className="container">
-                    <div class="row justify-content-center">
-                    <div className="col-lg-4 col-md-9 col-sm-10">
-                            <div className="service-illustration pr-lg-4 content-mb-md-50">
-                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
-                            </div>
-                        </div>
-                        <div className="col-lg-6col-md-8">
-                            <div className="about-contant content-mb-lg-80">
-                                <div className="section-heading mb-20">
-                                    <h2 className="title">Why Choose Ero Edge for AI Services</h2>
-                                </div>
-                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
-                                    <li>Innovative Solutions</li>
-                                    <p>Stay at the forefront of technological advancements with our innovative AI services.</p>
-                                    <br></br>
-                                    <li>Proven Expertise</li>
-                                    <p>Explore our successful AI projects and see the transformative results we've achieved.</p>
-                                    <br></br>
-                                    <li>Collaborative Approach </li>
-                                    <p>We work closely with clients, ensuring that our AI solutions align with their business goals and objectives</p>
-                                </ul>
-                                <Link to="/Contact" className="template-btn bordered-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section> */}
-
-            {/* <!--====== Service  Section-2 End ======--> */}
-
 
             {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">

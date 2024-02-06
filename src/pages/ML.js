@@ -82,8 +82,8 @@ function ML() {
                                 <li className="d-xl-none">
                                        {/* Mobile-menu */}
                                 <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -159,66 +159,9 @@ function ML() {
                 </div>
             </section>
             {/* <!--====== Page Title Area End ======-->
-        
-            <!--====== Work Process Section Start ======--> */}
-            <section className="work-process-section  section-gap overflow-hidden">
-                <div className="container">
-                    <div className="section-heading text-center mb-30">
-                        <h2 className="title">Working Process</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
-                    </div>
-                    <div className="fancy-step-boxes">
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.3s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-support"></i>
-                                    </div>
-                                    <h5 className="title">Welcome To EroEdge</h5>
-                                </div>
-                                <span className="step-count">01</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.4s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-target"></i>
-                                    </div>
-                                    <h5 className="title">Choose Your Services</h5>
-                                </div>
-                                <span className="step-count">02</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.5s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-diagnostic"></i>
-                                    </div>
-                                    <h5 className="title">Your Project  Analysis</h5>
-                                </div>
-                                <span className="step-count">03</span>
-                            </div>
-                        </div>
-                        <div className="single-step-box wow fadeInUp" data-wow-delay="0.6s">
-                            <div className="step-box-inner">
-                                <div className="content">
-                                    <div className="icon">
-                                        <i className="flaticon-badge"></i>
-                                    </div>
-                                    <h5 className="title">Get Final Results</h5>
-                                </div>
-                                <span className="step-count">04</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            {/* <!--====== Work Process Section End ======-->
-        
+
             <!--====== Feature Section Start ======--> */}
-            <section className="feature-section section-gap">
+            <section className="feature-section section-gap"  style={{ marginBottom: "-20px" }} >
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">
@@ -261,17 +204,16 @@ function ML() {
                                         </div>
                                     </div>
                                 </div>
-                                <Link to="#" className="template-btn mt-10">Start a Project <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
             {/* <!--====== Feature Section End ======--> */}
-
+           
 
             {/* <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-three.jpg)" }}>
+            <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-two.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Services Offered</h2>
@@ -289,7 +231,7 @@ function ML() {
                             </div>
                         </div>
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
                                     <img src="assets/img/icon/mike.png" alt="Icon" />
                                 </div>
@@ -319,7 +261,7 @@ function ML() {
                     </div>
                     <div className="row justify-content-center">
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
                                     <img src="assets/img/icon/code.png" alt="Icon" />
                                 </div>
@@ -340,8 +282,8 @@ function ML() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30">
+                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex"}}>
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
                                     <img src="assets/img/icon/laptop.png" alt="Icon" />
                                 </div>
@@ -357,7 +299,7 @@ function ML() {
             {/* <!--====== Service Section End ======--> */}
 
             {/* <!--====== Service Section-2 Start ======--> */}
-            <section className="service-section section-gap">
+            <section className="service-section section-gap"  style={{ marginBottom: "-40px" }} >
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8">
@@ -374,7 +316,6 @@ function ML() {
                                 <li>Collaborative Partnership</li>
                                 <p>We work closely with clients to ensure our ML solutions align with their strategic goals.</p>
                             </ul>
-                            <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                         </div>
                     </div>
                 </div>

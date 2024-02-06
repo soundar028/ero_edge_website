@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
 import Testimonial from "../components/Testimonial";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 
 function Home() {
@@ -23,10 +24,10 @@ function Home() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
-    useEffect(() => {
-        window.scrollTo(0, 0);
-    }, []);
+    // {/*landing page opens at the top of the page*/ }
+    // useEffect(() => {
+    //     window.scrollTo(0, 0);
+    // }, []);
 
     return (
 
@@ -44,7 +45,7 @@ function Home() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                    <img src="assets/img/ero_edge_logo_3.svg" alt="Tilke" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -90,8 +91,8 @@ function Home() {
                                     
                                        {/* Mobile-menu */}
                                      <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                        <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -213,7 +214,7 @@ function Home() {
                         </div>
 
                         <div className="col-lg-6 order-lg-last">
-                            <div className="custom-row d-lg-block wow fadeInRight" data-wow-delay="0.3s">
+                            <div className="custom-row d-lg-block wow fadeInRight" data-wow-delay="0.3s" style={{ paddingTop: "20px", marginBottom: "-50px" }}>
                                 <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
                             </div>
                         </div>
@@ -222,9 +223,36 @@ function Home() {
                 </div>
             </section>
 
-            {/* <!--====== End Hero Area ======-->
+            {/* <!--====== End Hero Area ======--> */}
 
-    <!--====== About Area Start ======--> */}
+
+            {/* <!--====== Start Hero Area ======--> */}
+    {/* <section class="hero-area-one">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-10">
+                    <div class="hero-content">
+                        <h1 class="hero-title wow fadeInDown" data-wow-delay="0.3s">
+                            Best SEO  Optimization Agency
+                        </h1>
+                        <a href="#" class="template-btn wow fadeInUp" data-wow-delay="0.4s">
+                            Let’s Talk About SEO <i class="far fa-long-arrow-right"></i>
+                        </a>
+                        <p class="wow fadeInUp" data-wow-delay="0.5s">
+                            Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-img d-none d-lg-block wow fadeInRight" data-wow-delay="0.3s">
+            <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
+        </div>
+    </section> */}
+    {/* <!--====== End Hero Area ======-->     */}
+
+
+    {/* <!--====== About Area Start ======--> */}
 
             <section className="about-section section-gap bg-color-secondary section-animate-icons">
                 <div className="container">
@@ -250,7 +278,7 @@ function Home() {
                                     </div>
                                 </div>
 
-                                <Link to="#" className="template-btn btn-hover-white-bg">Learn More Us <i className="far fa-long-arrow-right"></i></Link>
+                                <Link to="/About" className="template-btn btn-hover-white-bg">Learn More Us <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -282,8 +310,8 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Software">
                                             <div className="icon">
-                                                <i className="flaticon-seo-2"></i>
-                                            </div>
+                                                <i className="flaticon-seo-2"></i> 
+                                             </div>
                                             <h4 className="title">Software Development</h4>
                                             <p>Crafting code that transforms concepts into seamless software solutions.</p>
                                         </Link>
@@ -420,8 +448,6 @@ function Home() {
 
             {/* <!--====== Testimonial Section End ======--> */}
 
-
-
             {/* <!--====== Call To Action Start ======--> */}
 
             <section className="call-to-action bg-color-secondary section-animate-icons">
@@ -477,7 +503,7 @@ function Home() {
                                             55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
                                             <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <img src="assets/img/ero_edge_logo_3.svg" alt="Tilke" />
                                     </div>
                                 </div>
                             </div>

@@ -91,8 +91,8 @@ function About() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                    <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -204,11 +204,10 @@ function About() {
                                         </div>
                                     </div>
                                 </div>
-                                <Link to="#" className="template-btn mt-10">Start a Project <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-9">
-                            <div className="feature-img text-lg-right text-center content-mt-md-50">
+                            <div className="feature-img text-lg-right text-center content-mt-md-50" style={{ marginBottom: "-20px" }}>
                                 <img src="assets/img/illustrations/feature-illustration.png" alt="feature-illustration" className="animate-float-bob-y" />
                             </div>
                         </div>
@@ -391,58 +390,6 @@ function About() {
                                 <div className="section-heading mb-30">
                                     <h2 className="title">Our commitment</h2>
                                 </div>
-                                {/* <div className="accordion accordion-bordered" id="accordionFaqOne">
-                                    <Accordion>
-                                        <div className="accordion-item accordion-active">
-
-                                            <AccordionItem>
-                                                <AccordionItemHeading>
-                                                    <AccordionItemButton>
-                                                        <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
-                                                            Quality Assurance
-                                                        </h5>
-                                                    </AccordionItemButton>
-                                                </AccordionItemHeading>
-                                                <AccordionItemPanel>
-                                                    <p>
-                                                        Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
-                                                    </p>
-                                                </AccordionItemPanel>
-                                            </AccordionItem>
-                                            
-                                            <AccordionItem>
-                                                <AccordionItemHeading>
-                                                    <AccordionItemButton>
-                                                        <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
-                                                            Timely Delivery
-                                                        </h5>
-                                                    </AccordionItemButton>
-                                                </AccordionItemHeading>
-                                                <AccordionItemPanel>
-                                                    <p>
-                                                        We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
-                                                    </p>
-                                                </AccordionItemPanel>
-                                            </AccordionItem>
-
-                                            <AccordionItem>
-                                            <AccordionItemHeading >
-                                                <AccordionItemButton>
-                                                    <h5 style={{ display: 'flex',paddingLeft:'25px', marginTop : '-30px', justifyContent: 'flex-end'}}>
-                                                        Continuous Improvement
-                                                    </h5>
-                                                </AccordionItemButton>
-                                            </AccordionItemHeading>
-                                            <AccordionItemPanel>
-                                                <p>
-                                                    Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
-                                                </p>
-                                            </AccordionItemPanel>
-                                        </AccordionItem>
-                                        </div>
-                                    </Accordion>
-                                </div> */}
-
                                 <Accordion>
                                     <div className="accordion-active">
 
@@ -455,7 +402,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content">
+                                                <p className="accordion-content" style={{ marginBottom:'-40px'}}>
                                                     Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
                                                 </p>
                                             </AccordionItemPanel>
@@ -470,7 +417,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content">
+                                                <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
                                                     We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
                                                 </p>
                                             </AccordionItemPanel>
@@ -485,7 +432,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content">
+                                                <p className="accordion-content"  style={{ marginBottom:'-20px'}}>
                                                     Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
                                                 </p>
                                             </AccordionItemPanel>

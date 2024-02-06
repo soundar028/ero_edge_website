@@ -82,8 +82,8 @@ function Web_app() {
                                 <li className="d-xl-none">
                                        {/* Mobile-menu */}
                                 <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                <div className="navbar-toggler"  style={{ width:'50px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -202,7 +202,7 @@ function Web_app() {
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-9 col-sm-10">
-                            <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ paddingTop: "50px" }} >
+                            <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ paddingTop: "50px", marginBottom: "-30px" }} >
                                 <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-2" className="animate-float-bob-y" />
                             </div>
                         </div>

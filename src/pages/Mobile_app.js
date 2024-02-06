@@ -82,8 +82,8 @@ function Mobile_app() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                    <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -305,7 +305,7 @@ function Mobile_app() {
 
             {/* <!--====== Service Section-2 Start ======--> */}
 
-            <section className="service-section section-gap">
+            <section className="service-section section-gap"  style={{marginBottom:"-50px"}}>
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-4 col-md-8">
@@ -323,10 +323,9 @@ function Mobile_app() {
                                     <li>Client-Centric Approach </li>
                                     <p>Your goals and vision guide our development process, ensuring your complete satisfaction.</p>
                                 </ul>
-                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-9 col-sm-10">
+                        <div className="col-lg-6 col-md-9 col-sm-10" style={{marginTop:'-30px'}}>
                             <div className="service-illustration pr-lg-4 content-mb-md-50">
                                 <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
                             </div>

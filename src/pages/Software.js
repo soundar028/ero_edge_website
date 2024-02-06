@@ -83,8 +83,8 @@ function Software() {
                                 <li className="d-xl-none">
                                        {/* Mobile-menu */}
                                 <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>

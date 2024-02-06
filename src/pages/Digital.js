@@ -79,8 +79,8 @@ function Digital() {
                                 <li className="d-xl-none">
                                        {/* Mobile-menu */}
                                 <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -181,7 +181,6 @@ function Digital() {
                                     <li>Industries We Serve </li>
                                     <p className="tagline">Our digital marketing strategies have proven success across various industries, including healthcare, e-commerce, technology, and more. We understand the unique challenges each sector faces and tailor our services accordingly.</p>
                                 </ul>
-                                <Link to="#" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                         <div className="col-xl-6 offset-xl-1 col-lg-10 col-md-10">
@@ -276,7 +275,7 @@ function Digital() {
                             </div>
                         </div>
 
-                        <div className="col-lg-4 col-md-8" style={{ marginTop: '50px', marginBottom: '-10px' }}>
+                        <div className="col-lg-4 col-md-8" style={{ marginTop: '50px', marginBottom: '-60px' }}>
                             <div className="about-contant content-mb-lg-80">
                                 <div className="section-heading mb-20">
                                     <h2 className="title">Why Choose Ero Edge for Digital Marketing</h2>
@@ -291,7 +290,6 @@ function Digital() {
                                     <li>Adaptability</li>
                                     <p>Stay ahead of the digital curve with a marketing team that adapts to evolving trends and technologies.</p>
                                 </ul>
-                                <Link to="/Contact" className="template-btn">Start  a Project <i className="fas fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>

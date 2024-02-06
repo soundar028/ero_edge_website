@@ -86,8 +86,8 @@ function Contact() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler">
-                                            <span></span>
+                                    <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
+                                            <span style={{marginTop :'-2px'}}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -404,7 +404,7 @@ function Contact() {
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content">
+                                            <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
                                                 Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
                                             </p>
                                         </AccordionItemPanel>
@@ -419,7 +419,7 @@ function Contact() {
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content">
+                                            <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
                                                 Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
                                             </p>
                                         </AccordionItemPanel>
@@ -434,7 +434,7 @@ function Contact() {
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content">
+                                            <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
                                                 At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
                                             </p>
                                         </AccordionItemPanel>
@@ -449,7 +449,7 @@ function Contact() {
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content">
+                                            <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
                                                 We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
                                             </p>
                                         </AccordionItemPanel>
@@ -459,12 +459,12 @@ function Contact() {
                                         <AccordionItemHeading >
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
                                                 <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
-                                                    What is the typical timeline for completing a software development project?
+                                                    What is the typical timeline for completing a software development project ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content">
+                                            <p className="accordion-content"  style={{ marginBottom:'-20px'}}>
                                                 Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
                                             </p>
                                         </AccordionItemPanel>
