@@ -178,7 +178,7 @@ function Mobile_app() {
                                 <ul className="icon-bordered-list">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <i className="fal fa-desktop-alt"></i>
+                                            <img src="assets/img/approach.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Our Approach </h5>
@@ -187,7 +187,7 @@ function Mobile_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <i className="fal fa-desktop-alt"></i>
+                                            <img src="assets/img/technology.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Technological Expertise </h5>
@@ -196,7 +196,7 @@ function Mobile_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <i className="fal fa-desktop-alt"></i>
+                                            <img src="assets/img/industrial.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Industries We Serve </h5>

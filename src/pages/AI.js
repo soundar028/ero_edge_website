@@ -175,7 +175,7 @@ function AI() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/approach.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -184,7 +184,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/technology.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -193,7 +193,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/industrial.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
@@ -234,7 +234,7 @@ function AI() {
                                     <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                         <div className="iconic-box custom-iconic-box icon-left mt-30 color-4">
                                             <div className="icon">
-                                                <img src="assets/img/icon/code.png" alt="Icon" />
+                                                <img src="assets/img/service5.svg" alt="Tilke" />
                                             </div>
                                             <div className="content ">
                                                 <h5 className="title">Machine Learning Solutions</h5>
@@ -245,7 +245,7 @@ function AI() {
                                     <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                         <div className="iconic-box icon-left mt-30">
                                             <div className="icon">
-                                                <img src="assets/img/icon/mike.png" alt="Icon" />
+                                                <img src="assets/img/nlp.svg" alt="Tilke" />
                                             </div>
                                             <div className="content">
                                                 <h4 className="title">Natural Language Processing</h4>
@@ -279,7 +279,7 @@ function AI() {
                         <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
+                                    <img src="assets/img/data_driven.svg" alt="Tilke" />
                                 </div>
                                 <div className="content">
                                     <h5 className="title">Data-driven Insights</h5>
@@ -290,7 +290,7 @@ function AI() {
                         <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
+                                    <img src="assets/img/automation.svg" alt="Tilke" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Automation</h4>
@@ -301,7 +301,7 @@ function AI() {
                         <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
+                                    <img src="assets/img/customize.svg" alt="Tilke" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Personalization</h4>

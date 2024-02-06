@@ -310,7 +310,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Software">
                                             <div className="icon">
-                                                <i className="flaticon-seo-2"></i> 
+                                                <img src="assets/img/service1.svg" alt="Tilke" />
                                              </div>
                                             <h4 className="title">Software Development</h4>
                                             <p>Crafting code that transforms concepts into seamless software solutions.</p>
@@ -321,7 +321,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Web_app">
                                             <div className="icon">
-                                                <i className="flaticon-email"></i>
+                                                <img src="assets/img/service2.svg" alt="Tilke" />
                                             </div>
                                             <h4 className="title">Web Application Development</h4>
                                             <p>Empowering businesses with dynamic and intuitive web applications.</p>
@@ -332,7 +332,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Mobile_app">
                                             <div className="icon">
-                                                <i className="flaticon-analysis"></i>
+                                                <img src="assets/img/service3.svg" alt="Tilke" />
                                             </div>
                                             <h4 className="title">Mobile Application Development</h4>
                                             <p>Innovative mobile app development for a connected and mobile-first world.</p>
@@ -345,7 +345,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/AI">
                                             <div className="icon">
-                                                <i className="flaticon-seo"></i>
+                                                <img src="assets/img/service4.svg" alt="Tilke" />
                                             </div>
                                             <h4 className="title">Artificial Intelligence (AI)</h4>
                                             <p>Harnessing the power of Artificial Intelligence for intelligent solutions.</p>
@@ -356,7 +356,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/ML">
                                             <div className="icon">
-                                                <i className="flaticon-click"></i>
+                                                <img src="assets/img/service5.svg" alt="Tilke" />
                                             </div>
                                             <h4 className="title">Machine Learning (ML)</h4>
                                             <p>Pioneering solutions with cutting-edge Machine Learning algorithms.</p>
@@ -367,7 +367,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Digital">
                                             <div className="icon">
-                                                <i className="flaticon-subscription"></i>
+                                                <img src="assets/img/service6.svg" alt="Tilke" />
                                             </div>
                                             <h4 className="title">Digital marketing</h4>
                                             <p>Driving digital success through strategic and impactful marketing.</p>

@@ -178,7 +178,7 @@ function ML() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/approach.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -187,7 +187,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/technology.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -196,7 +196,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/industrial.svg" alt="Tilke" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
