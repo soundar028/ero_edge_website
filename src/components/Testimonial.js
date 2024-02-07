@@ -9,7 +9,7 @@ function Testimonial() {
         infinite: true,
         // dots: true,
         arrows: false,
-        speed: 500,
+        speed: 200,
         slidesToShow: 1,
         slidesToScroll: 1,
         autoplay: true,
@@ -26,7 +26,7 @@ function Testimonial() {
                     <div className="row align-items-center justify-content-lg-start justify-content-center">
                         <div className="col-lg-5">
                             <div className="section-thumb text-lg-left text-center content-mb-md-50">
-                                <img src="assets/img/testimonial-image-one.jpg" alt="" />
+                                <img src="assets/img/testimonial/testimonial.svg" alt="testimonial" />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -36,11 +36,10 @@ function Testimonial() {
                                     <span className="tagline">Best SEO Optimization Agency</span>
                                 </div>
                                 <Slick {...settings}>
-                                    {/* <div className="testimonial-slider-one">     */}
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                                Quis autem vel eum iure reprehenderit quin voluptate velit esse quam molestia consequat dolorem eum fugiat voluptas nulla pariaturor empsum dolor amet consectetur adipiscing elitsed eiusmod tempor incididunt laboret dolore magna aliquauis suspendisse
+                                            "Working with Ero Edge has been a game-changer for our project. Their commitment to excellence and timely delivery is commendable. The team's expertise and dedication have significantly contributed to the success of our collaboration."
                                             </p>
                                         </div>
                                         <div className="author">
@@ -48,15 +47,15 @@ function Testimonial() {
                                                 <img src="assets/img/author/01.png" alt="William P. Harris" />
                                             </div>
                                             <div className="author-info">
-                                                <h4 className="name">William P. Harris</h4>
-                                                <span className="title">Senior Manager</span>
+                                                <h4 className="name">Dr. Veeraragavan</h4>
+                                                <span className="title">Eternl Resilient Tech</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                                Quis autem vel eum iure reprehenderit quin voluptate velit esse quam molestia consequat dolorem eum fugiat voluptas nulla pariaturor empsum dolor amet consectetur adipiscing elitsed eiusmod tempor incididunt laboret dolore magna aliquauis suspendisse
+                                            "Ero Edge has consistently delivered outstanding results within the agreed-upon timelines. Their dedication to meeting deadlines without compromising on quality is truly commendable. Working with Ero Edge has been a smooth and rewarding experience for our team."
                                             </p>
                                         </div>
                                         <div className="author">
@@ -64,15 +63,15 @@ function Testimonial() {
                                                 <img src="assets/img/author/01.png" alt="William P. Harris" />
                                             </div>
                                             <div className="author-info">
-                                                <h4 className="name">William P. Harris</h4>
-                                                <span className="title">Senior Manager</span>
+                                                <h4 className="name">Mr. Sankar Nagarajan</h4>
+                                                <span className="title">Ero Impex</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                                Quis autem vel eum iure reprehenderit quin voluptate velit esse quam molestia consequat dolorem eum fugiat voluptas nulla pariaturor empsum dolor amet consectetur adipiscing elitsed eiusmod tempor incididunt laboret dolore magna aliquauis suspendisse
+                                            "Ero Edge has been instrumental in bringing our vision to life. The prompt completion of our project by the Ero Edge team has been crucial to its success. Their efficient communication and top-notch work make them a reliable partner in any endeavor."
                                             </p>
                                         </div>
                                         <div className="author">
@@ -80,15 +79,15 @@ function Testimonial() {
                                                 <img src="assets/img/author/01.png" alt="William P. Harris" />
                                             </div>
                                             <div className="author-info">
-                                                <h4 className="name">William P. Harris</h4>
-                                                <span className="title">Senior Manager</span>
+                                                <h4 className="name">Mr. SanthoseKumar</h4>
+                                                <span className="title">CRERA</span>
                                             </div>
                                         </div>
                                     </div>
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                                Quis autem vel eum iure reprehenderit quin voluptate velit esse quam molestia consequat dolorem eum fugiat voluptas nulla pariaturor empsum dolor amet consectetur adipiscing elitsed eiusmod tempor incididunt laboret dolore magna aliquauis suspendisse
+                                            "Ero Edge and the team have exceeded our expectations in every aspect. Their professionalism and attention to detail shine through in their work. We are truly grateful for the on-time delivery and the exceptional quality of the results."
                                             </p>
                                         </div>
                                         <div className="author">
@@ -96,13 +95,12 @@ function Testimonial() {
                                                 <img src="assets/img/author/01.png" alt="William P. Harris" />
                                             </div>
                                             <div className="author-info">
-                                                <h4 className="name">William P. Harris</h4>
-                                                <span className="title">Senior Manager</span>
+                                                <h4 className="name">Mr. Sengotuvel </h4>
+                                                <span className="title">JanaVirukcham</span>
                                             </div>
                                         </div>
 
                                     </div>
-                                    {/* </div> */}
                                 </Slick>
                             </div>
                         </div>

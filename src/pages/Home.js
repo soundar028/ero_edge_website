@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
 import Testimonial from "../components/Testimonial";
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+
 
 
 function Home() {
@@ -45,7 +45,7 @@ function Home() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo_3.svg" alt="Tilke" />
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -104,7 +104,7 @@ function Home() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -310,7 +310,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Software">
                                             <div className="icon">
-                                                <img src="assets/img/service1.svg" alt="Tilke" />
+                                                <img src="assets/img/service1.svg" alt="service_1" className="custom_img_icon"/>
                                              </div>
                                             <h4 className="title">Software Development</h4>
                                             <p>Crafting code that transforms concepts into seamless software solutions.</p>
@@ -321,7 +321,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Web_app">
                                             <div className="icon">
-                                                <img src="assets/img/service2.svg" alt="Tilke" />
+                                                <img src="assets/img/service2.svg" alt="service_2"  className="custom_img_icon"/>
                                             </div>
                                             <h4 className="title">Web Application Development</h4>
                                             <p>Empowering businesses with dynamic and intuitive web applications.</p>
@@ -332,7 +332,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Mobile_app">
                                             <div className="icon">
-                                                <img src="assets/img/service3.svg" alt="Tilke" />
+                                                <img src="assets/img/service3.svg" alt="service_3"  className="custom_img_icon"/>
                                             </div>
                                             <h4 className="title">Mobile Application Development</h4>
                                             <p>Innovative mobile app development for a connected and mobile-first world.</p>
@@ -345,7 +345,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/AI">
                                             <div className="icon">
-                                                <img src="assets/img/service4.svg" alt="Tilke" />
+                                                <img src="assets/img/service4.svg" alt="service_4"  className="custom_img_icon"/>
                                             </div>
                                             <h4 className="title">Artificial Intelligence (AI)</h4>
                                             <p>Harnessing the power of Artificial Intelligence for intelligent solutions.</p>
@@ -356,7 +356,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/ML">
                                             <div className="icon">
-                                                <img src="assets/img/service5.svg" alt="Tilke" />
+                                                <img src="assets/img/service5.svg" alt="service_5" className="custom_img_icon"/>
                                             </div>
                                             <h4 className="title">Machine Learning (ML)</h4>
                                             <p>Pioneering solutions with cutting-edge Machine Learning algorithms.</p>
@@ -367,7 +367,7 @@ function Home() {
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Digital">
                                             <div className="icon">
-                                                <img src="assets/img/service6.svg" alt="Tilke" />
+                                                <img src="assets/img/service6.svg" alt="service_6"  className="custom_img_icon"/>
                                             </div>
                                             <h4 className="title">Digital marketing</h4>
                                             <p>Driving digital success through strategic and impactful marketing.</p>
@@ -460,11 +460,8 @@ function Home() {
                         </div>
                         <div className="col-lg-7 col-md-10">
                             <div className="cta-content">
-                                <h2 className="title">Ready To Get Our Professional SEO Service Solutions ? </h2>
-                                <p className="subtitle">25 Years Of Experience We Provide SEO Services</p>
-
-                                <p className="cta-note">Get Every Single Updates</p>
-                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
+                                <h2 className="title">Explore our customized development service solutions for professional results. Are you prepared to enhance your online presence ? </h2>
+                                <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -492,18 +489,15 @@ function Home() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/ero_edge_logo_3.svg" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com" className="far fa-email">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>
+                                               
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -534,8 +528,9 @@ function Home() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>

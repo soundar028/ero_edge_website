@@ -2,7 +2,6 @@ import React from "react";
 import { Link } from "react-router-dom"
 import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
-import Faqexample from "../components/Faqexample";
 import 'react-accessible-accordion/dist/fancy-example.css';
 import {
     Accordion,
@@ -11,7 +10,7 @@ import {
     AccordionItemButton,
     AccordionItemPanel,
 } from 'react-accessible-accordion';
-// import Hamburgers from "../components/Hamburgers";
+
 
 function About() {
 
@@ -50,7 +49,7 @@ function About() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -104,7 +103,7 @@ function About() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -187,7 +186,7 @@ function About() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/our_story.svg" alt="our_story" className="custom_img_icon_2"/>
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Story</h4>
@@ -196,7 +195,7 @@ function About() {
                                     </div>
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <i className="flaticon-crop"></i>
+                                            <img src="assets/img/our_mission.svg" alt="our_mission" className="custom_img_icon_2"/>
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Mission</h4>
@@ -228,7 +227,7 @@ function About() {
                             <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                        <i className="fal fa-desktop-alt"></i>
+                                        <img src="assets/img/business_idea.svg" alt="business_idea" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
@@ -241,7 +240,7 @@ function About() {
                             <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                        <i className="fal fa-desktop-alt"></i>
+                                        <img src="assets/img/client_centric.svg" alt="client_centric" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
@@ -254,7 +253,7 @@ function About() {
                             <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                        <i className="fal fa-desktop-alt"></i>
+                                    <img src="assets/img/employee_skills.svg" alt="employee_skills" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
@@ -270,51 +269,6 @@ function About() {
             </div>
 
             {/* <!--====== Service Section End ======--> */}
-
-            {/* <!--====== Counter Section Start ======--> */}
-            <section className="counter-section counter-boxed">
-                <div className="container bg-color-primary section-wave-bg">
-                    <div className="counter-items row justify-content-lg-between justify-content-center">
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">156</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Happy Clients</h6>
-                            </div>
-                        </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">7856</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Project Complete</h6>
-                            </div>
-                        </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">25</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Years Of Experience</h6>
-                            </div>
-                        </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">8563</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Winning  Awards</h6>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            {/* <!--====== Counter Section End ======--> */}
 
             {/* <!--====== Faq Section Start ======--> */}
             {/* <section className="faq-section section-gap">
@@ -457,11 +411,8 @@ function About() {
                         </div>
                         <div className="col-lg-7 col-md-10">
                             <div className="cta-content">
-                                <h2 className="title">Ready To Get Our Professional SEO Service Solutions ? </h2>
-                                <p className="subtitle">25 Years Of Experience We Provide SEO Services</p>
-
-                                <p className="cta-note">Get Every Single Updates</p>
-                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
+                            <h2 className="title"> Ready to Transform Your Ideas into Reality ?</h2>
+                                <p className="subtitle">Contact us today to discuss your software development needs and embark on a journey to digital excellence.</p>
                             </div>
                         </div>
                     </div>
@@ -494,10 +445,13 @@ function About() {
                                             </Link>
                                         </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -518,7 +472,6 @@ function About() {
                                 <div className="widget nav-widget">
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
-                                        <li><Link to="/About">About Us</Link></li>
                                         <li><Link to="#">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>

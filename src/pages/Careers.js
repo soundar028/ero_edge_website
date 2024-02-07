@@ -41,7 +41,7 @@ function Careers() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -94,7 +94,7 @@ function Careers() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -249,8 +249,52 @@ function Careers() {
             </section>
             {/* <!--====== Careers Info End ======-->
         
-        
-            <!--====== Call To Action Start ======--> */}
+               {/* <!--====== Counter Section Start ======--> */}
+            <section className="counter-section counter-boxed">
+                <div className="container bg-color-primary section-wave-bg">
+                    <div className="counter-items row justify-content-lg-between justify-content-center">
+                        <div className="col-xl-2 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40">
+                                <div className="counter-wrap">
+                                    <span className="counter">156</span>
+                                    <span className="suffix">+</span>
+                                </div>
+                                <h6 className="title">Happy Clients</h6>
+                            </div>
+                        </div>
+                        <div className="col-xl-2 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40">
+                                <div className="counter-wrap">
+                                    <span className="counter">7856</span>
+                                    <span className="suffix">+</span>
+                                </div>
+                                <h6 className="title">Project Complete</h6>
+                            </div>
+                        </div>
+                        <div className="col-xl-2 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40">
+                                <div className="counter-wrap">
+                                    <span className="counter">25</span>
+                                    <span className="suffix">+</span>
+                                </div>
+                                <h6 className="title">Years Of Experience</h6>
+                            </div>
+                        </div>
+                        <div className="col-xl-2 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40">
+                                <div className="counter-wrap">
+                                    <span className="counter">8563</span>
+                                    <span className="suffix">+</span>
+                                </div>
+                                <h6 className="title">Winning  Awards</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            {/* <!--====== Counter Section End ======--> */}
+
+            {/*<!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons" style={{ marginTop: "-30px" }}>
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
@@ -298,10 +342,13 @@ function Careers() {
                                             </Link>
                                         </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -324,7 +371,6 @@ function Careers() {
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
                                         <li><Link to="#">Privacy & Policy</Link></li>
-                                        <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -332,8 +378,9 @@ function Careers() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
+                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>

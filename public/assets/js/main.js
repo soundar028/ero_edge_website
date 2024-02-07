@@ -18,8 +18,6 @@
     #. Preloader
     #. Accordion Class Toggle
 -----------------------------------------------------------------------------------*/
-//FontAwesome 
-import '@fortawesome/fontawesome-free/css/all.css';
 
 (function ($) {
     'use strict';

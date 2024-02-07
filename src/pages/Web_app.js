@@ -42,7 +42,7 @@ function Web_app() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -95,7 +95,7 @@ function Web_app() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -173,7 +173,7 @@ function Web_app() {
                                 <ul className="icon-bordered-list ">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="Tilke" />
+                                            <img src="assets/img/approach.svg" alt="approach"  className="custom_img_icon"/>
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Our Approach</h5>
@@ -182,7 +182,7 @@ function Web_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="Tilke" />
+                                            <img src="assets/img/technology.svg" alt="technology"  className="custom_img_icon"/>
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Technological Expertise</h5>
@@ -191,7 +191,7 @@ function Web_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="Tilke" />
+                                            <img src="assets/img/industrial.svg" alt="industrial"  className="custom_img_icon"/>
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Industries We Serve</h5>
@@ -203,7 +203,7 @@ function Web_app() {
                         </div>
                         <div className="col-lg-6 col-md-9 col-sm-10">
                             <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ paddingTop: "50px", marginBottom: "-30px" }} >
-                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-2" className="animate-float-bob-y" />
+                                <img src="assets/img/service_images/web_application_development.svg" alt="web_application_development" className="animate-float-bob-y" />
                             </div>
                         </div>
                     </div>
@@ -351,9 +351,7 @@ function Web_app() {
                             <div className="cta-content">
                                 <h2 className="title">Ready to Elevate Your Online Presence ?</h2>
                                 <p className="subtitle">Contact us today to discuss your web application development needs and discover the potential for digital growth and success.</p>
-
-                                <p className="cta-note">Get Every Single Updates</p>
-                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
+                                <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -386,10 +384,13 @@ function Web_app() {
                                             </Link>
                                         </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -398,7 +399,6 @@ function Web_app() {
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
                                         <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Web_app">Web Application Development</Link></li>
                                         <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
@@ -420,8 +420,9 @@ function Web_app() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
+                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>

@@ -40,7 +40,7 @@ function Digital() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -92,7 +92,7 @@ function Digital() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -183,7 +183,12 @@ function Digital() {
                                 </ul>
                             </div>
                         </div>
-                        <div className="col-xl-6 offset-xl-1 col-lg-10 col-md-10">
+                        <div className="col-lg-6 col-md-10">
+                            <div className="feature-img text-lg-left text-center content-mb-md-50"  style={{ paddingTop: "20px", marginBottom: "-20px" }} >
+                            <img src="assets/img/service_images/digital_market.svg" alt="digital_market" className="animate-float-bob-y" />
+                            </div>
+                        </div>
+                        {/* <div className="col-xl-6 offset-xl-1 col-lg-10 col-md-10">
                             <div className="fancy-image-gallery-two">
                                 <div className="row align-items-center">
                                     <div className="col-sm-6 wow fadeInUp">
@@ -195,7 +200,7 @@ function Digital() {
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </section>
@@ -311,9 +316,7 @@ function Digital() {
                             <div className="cta-content">
                                 <h2 className="title">Ready to Amplify Your Online Presence ?  </h2>
                                 <p className="subtitle">Contact us today to discuss your digital marketing needs and discover how our expertise can elevate your brand, increase visibility, and drive measurable success in the digital realm.</p>
-
-                                <p className="cta-note">Get Every Single Updates</p>
-                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
+                                <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -346,10 +349,13 @@ function Digital() {
                                             </Link>
                                         </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -362,7 +368,6 @@ function Digital() {
                                         <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                        <li><Link to="/Digital">Digital Marketing</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -380,8 +385,9 @@ function Digital() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
+                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>

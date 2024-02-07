@@ -42,7 +42,7 @@ function ML() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/logo.png" alt="Tilke" />
+                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -95,7 +95,7 @@ function ML() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/logo.png" alt="" />
+                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -165,8 +165,7 @@ function ML() {
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">
-                            <div className="feature-img text-lg-left text-center content-mb-md-50">
-                                <img src="assets/img/illustrations/feature-illustration-02.png" alt="feature-illustration-02" />
+                            <div className="feature-img text-lg-left text-center content-mb-md-50"><img src="assets/img/service_images/ai_second.svg" alt="artificial_intelligence_second" className="animate-float-bob-y" />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -178,7 +177,7 @@ function ML() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="Tilke" />
+                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1"/>
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -187,7 +186,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="Tilke" />
+                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon_1"/>
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -196,7 +195,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="Tilke" />
+                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon_1"/>
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
@@ -222,7 +221,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
+                                    <img src="assets/img/industrial.svg" alt="industrial" />
                                 </div>
                                 <div className="content">
                                     <h5 className="title">Predictive Analytics</h5>
@@ -233,7 +232,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
+                                    <img src="assets/img/announcement.svg" alt="announcement" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Recommendation Systems</h4>
@@ -244,7 +243,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
+                                    <img src="assets/img/pattern.svg" alt="pattern" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Pattern Recognition</h4>
@@ -263,7 +262,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
-                                    <img src="assets/img/icon/code.png" alt="Icon" />
+                                    <img src="assets/img/data_driven.svg" alt="data_driven" />
                                 </div>
                                 <div className="content">
                                     <h5 className="title">Data-driven Decision Making</h5>
@@ -274,7 +273,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/icon/mike.png" alt="Icon" />
+                                    <img src="assets/img/customize.svg" alt="customize" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Scalability</h4>
@@ -285,7 +284,7 @@ function ML() {
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex"}}>
                             <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
                                 <div className="icon">
-                                    <img src="assets/img/icon/laptop.png" alt="Icon" />
+                                    <img src="assets/img/learning.svg" alt="learning" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Continuous Learning</h4>
@@ -335,8 +334,7 @@ function ML() {
                             <div className="cta-content">
                                 <h2 className="title">Ready to Harness the Power of Machine Learning ?</h2>
                                 <p className="subtitle">Contact us today to discuss your ML requirements and discover how our expertise can bring predictive intelligence and strategic insights to your business.</p>
-                                <p className="cta-note">Get Every Single Updates</p>
-                                <Link to="#" className="template-btn">Let’s Talk SEO Expertise <i className="far fa-long-arrow-right"></i></Link>
+                                <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
                     </div>
@@ -369,10 +367,13 @@ function ML() {
                                             </Link>
                                         </div>
                                         <p>
-                                            55 Queensberry Street, North VIC <br /> 3051, Australia. <br />
-                                            <Link to="mailto:support@Tilkeinfo.com">support@Tilkeinfo.com</Link>
+                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
-                                        <img src="assets/img/logo.png" alt="Tilke" />
+                                        <p>
+                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
+                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                        </p>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
                                     </div>
                                 </div>
                             </div>
@@ -384,7 +385,6 @@ function ML() {
                                         <li><Link to="/Web_app">Web Application Development</Link></li>
                                         <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
-                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                         <li><Link to="/Digital">Digital Marketing</Link></li>
                                     </ul>
                                 </div>
@@ -403,8 +403,9 @@ function ML() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
+                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
