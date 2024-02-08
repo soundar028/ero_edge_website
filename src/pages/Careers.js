@@ -41,7 +41,7 @@ function Careers() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -79,10 +79,10 @@ function Careers() {
                                 </li>
 
                                 <li className="d-xl-none">
-                                       {/* Mobile-menu */}
-                                <div className="#" onClick={toggleMenu}>
-                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -94,7 +94,7 @@ function Careers() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -160,142 +160,154 @@ function Careers() {
             {/* <!--====== Page Title Area End ======-->
         
             <!--====== Careers Info Start ======--> */}
-            <section className="contact-info-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/shape/blob-shape-5.png)" }}>
+            <section className="contact-info-section section-gap bg-cover-center">
                 <div className="container">
                     <div className="row justify-content-lg-between justify-content-center">
                         <div className="col-xl-5 col-lg-6 col-md-10">
                             <div className="section-heading mb-30">
                                 <h2 className="title">Learn and Grow As A Ero Edge!</h2>
                                 <br></br>
-                                <p style={{ color: "whitesmoke" }}>Unleash your full potential at Ero Edge Technologies in the company
+                                <p>Unleash your full potential at Ero Edge Technologies in the company
                                     of an impeccably talented team, and with the constant support of our experienced leadership.</p>
                             </div>
                             {/* <!--====== Open position Section Start ======--> */}
-                            <section className="service-section">
-                                <div className="container">
-                                    <div className="section-heading mb-30" style={{ marginBottom: "-10px" }}>
-                                        <h2 className="title">Explore Open Positions!</h2>
-                                    </div>
-                                    <div className="row align-items-center justify-content-center" >
-                                        <div className="col-lg-15">
-                                            <div className="row service-boxes justify-content-center">
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 className="title">Artificial Intelligence</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 className="title">Machine Learning</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 className="title">Mobile application</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 className="title">Web application</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="fancy-iconic-box no-hover-effect mt-30" style={{ display: 'flex' }}>
-                                                        <h4 className="title">Third party application</h4>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </section>
-                            {/* <!--====== Open Position Section End ======--> */}
                         </div>
-                        <div className="col-lg-5 col-md-9">
+                        {/* <div className="col-lg-5 col-md-9">
                             <div className="contact-img text-lg-right text-center content-mt-md-50">
                                 <img src="assets/img/illustrations/about-illustration.png" alt="about-illustration" className="animate-float-bob-y" />
                             </div>
-                            <div className="section-heading mb-30 section-gap">
-                                <div className="container">
-                                    <div className="section-heading mb-30" style={{ marginTop: '-20px', marginBottom: "-20px" }}>
-                                        <h2 style={{ color: "whitesmoke" }}>Our Values</h2>
-                                    </div>
-                                    <div className="row align-items-center justify-content-center" >
-                                        <div className="col-lg-12">
-                                            <div className="row service-boxes justify-content-center">
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="iconic-box no-hover-effect mt-30 color-2" style={{ display: 'flex' }}>
-                                                        <h4>Work-life Balance</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="iconic-box no-hover-effect mt-30 color-3" style={{ display: 'flex' }}>
-                                                        <h4>Growth Oriented</h4>
-                                                    </div>
-                                                </div>
-                                                <div className="col-md-6 col-sm-8 col-11">
-                                                    <div className="iconic-box no-hover-effect mt-30 color-4" style={{ display: 'flex' }}>
-                                                        <h4>Teamwork</h4>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </section>
-            {/* <!--====== Careers Info End ======-->
-        
-               {/* <!--====== Counter Section Start ======--> */}
-            <section className="counter-section counter-boxed">
+            {/* <!--====== Careers Info End ======--> */}
+
+              {/* <!--====== Openings Started ======--> */}
+             
+              <div className="section-heading mb-30" style={{paddingLeft: '60px'}}>
+                <h2 className="title"> Explore Open Positions ! </h2>
+            </div>
+                    <div className="custom_grid_container justify-content-center">
+                        <div className="col-lg-5 col-md-10" style={{backgroundColor:'#0b1460'}}>
+                                <ul className="custom-icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                        <div className="content" >
+                                            <h5 className="title" style={{color: 'white'}}>Artificial Intelligence</h5>
+                                            <p style={{color: 'white'}}>
+                                                <i className="fa-solid fa-location-dot"></i>
+                                                Erode
+                                            </p>   
+                                            <Link to="/Contact" className="template-btn btn-hover-white-bg" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                    Apply Now
+                                                <i className="far fa-long-arrow-right"></i>
+                                            </Link>
+                                        </div>
+                                    </li>
+                                </ul>
+                        </div>
+                         <div className="col-lg-5 col-md-10" style={{backgroundColor:'#0b1460'}}>
+                                <ul className="custom-icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                    <div className="content" >
+                                            <h5 className="title" style={{color: 'white'}}>Machine Learning</h5>
+                                            <p style={{color: 'white'}}>
+                                            <i className="fa-solid fa-location-dot"></i>
+                                            Erode
+                                            </p>  
+                                            <Link to="/Contact" className="template-btn btn-hover-white-bg" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                    Apply Now
+                                                <i className="far fa-long-arrow-right"></i>
+                                            </Link> 
+                                        </div>
+                                    </li>
+                                </ul>
+                        </div>
+                        <div className="col-lg-5 col-md-10" style={{backgroundColor:'#0b1460'}}>
+                                <ul className="custom-icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                    <div className="content" >
+                                            <h5 className="title" style={{color: 'white'}}>Mobile Application Development</h5>
+                                            <p style={{color: 'white'}}>
+                                            <i className="fa-solid fa-location-dot"></i>
+                                            Erode
+                                            </p>  
+                                            <Link to="/Contact" className="template-btn btn-hover-white-bg" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                    Apply Now
+                                                <i className="far fa-long-arrow-right"></i>
+                                            </Link> 
+                                        </div>
+                                    </li>
+                                </ul>
+                        </div>
+                        <div className="col-lg-5 col-md-10"style={{backgroundColor:'#0b1460'}}>
+                                <ul className="custom-icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                    <div className="content" >
+                                            <h5 className="title" style={{color: 'white'}}>Web Application Development</h5>
+                                            <p style={{color: 'white'}}>
+                                            <i className="fa-solid fa-location-dot"></i>
+                                            Erode
+                                            </p>  
+                                            <Link to="/Contact" className="template-btn btn-hover-white-bg" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                    Apply Now
+                                                <i className="far fa-long-arrow-right"></i>
+                                            </Link> 
+                                        </div>
+                                    </li>
+                                </ul>
+                        </div>
+                        <div className="col-xl-5 col-lg-4 col-md-10" style={{backgroundColor:'#0b1460'}}>
+                                <ul className="custom-icon-bordered-list">
+                                    <li className="wow fadeInUp" data-wow-delay="0.3s">
+                                    <div className="content" >
+                                            <h5 className="title" style={{color: 'white'}}>Third Party Aplication</h5>
+                                            <p style={{color: 'white'}}>
+                                            <i className="fa-solid fa-location-dot"></i>
+                                            Erode
+                                            </p>   
+                                            <Link to="/Contact" className="template-btn btn-hover-white-bg" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                    Apply Now
+                                                <i className="far fa-long-arrow-right"></i>
+                                            </Link>
+                                        </div>
+                                    </li>
+                                </ul>
+                        </div>
+                    </div>
+            {/* <!--====== Openings Position End ======-->
+
+             {/* <!--====== Core Value Section Start ======--> */}
+             <div className="section-heading mb-30" style={{paddingLeft: '60px'}}>
+                <h2 className="title">Our Core Values</h2>
+            </div>
+            <section className="counter-section counter-boxed" style={{padddingTop: '5px'}}>
                 <div className="container bg-color-primary section-wave-bg">
                     <div className="counter-items row justify-content-lg-between justify-content-center">
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
+                        <div className="col-xl-4 col-lg-3 col-sm-5">
                             <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">156</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Happy Clients</h6>
+                                <h1 style={{color: 'white'}}>Transparency</h1>
+                                <h6>Foster customer loyality and confidence</h6>
                             </div>
                         </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">7856</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Project Complete</h6>
+                        <div className="col-xl-4 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40" style={{ paddingLeft: '20px' }}>
+                                <h1 style={{color: 'white'}}>Togetherness</h1>
+                                <h6>Binds the team and give us strength</h6>
                             </div>
                         </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">25</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Years Of Experience</h6>
-                            </div>
-                        </div>
-                        <div className="col-xl-2 col-lg-3 col-sm-5">
-                            <div className="counter-item counter-white mt-40">
-                                <div className="counter-wrap">
-                                    <span className="counter">8563</span>
-                                    <span className="suffix">+</span>
-                                </div>
-                                <h6 className="title">Winning  Awards</h6>
+                        <div className="col-xl-4 col-lg-3 col-sm-5">
+                            <div className="counter-item counter-white mt-40" style={{ paddingLeft: '20px' }}>
+                                <h1 style={{color: 'white'}}>Trust</h1>
+                                <h6>Foundation to nurture meaningful relationships</h6>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-            {/* <!--====== Counter Section End ======--> */}
+            {/* <!--====== Core Value Section End ======--> */}
 
             {/*<!--====== Call To Action Start ======--> */}
-            <section className="call-to-action bg-color-secondary section-animate-icons" style={{ marginTop: "-30px" }}>
+            <section className="call-to-action bg-color-secondary section-animate-icons" style={{ marginTop: "30px" }}>
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
@@ -334,21 +346,14 @@ function Careers() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -370,7 +375,7 @@ function Careers() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                     </ul>
                                 </div>
                             </div>
@@ -378,7 +383,7 @@ function Careers() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>

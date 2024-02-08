@@ -42,7 +42,7 @@ function Mobile_app() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -82,8 +82,8 @@ function Mobile_app() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -95,7 +95,7 @@ function Mobile_app() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -166,7 +166,7 @@ function Mobile_app() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-9 col-sm-10">
                             <div className="service-illustration pr-lg-4 content-mb-md-50">
-                            <img src="assets/img/service_images/mobile_application_development.jpg" alt="mobile_application_development" className="animate-float-bob-y" />
+                                <img src="assets/img/service_images/mobile_application_development.jpg" alt="mobile_application_development" className="animate-float-bob-y" />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -178,7 +178,7 @@ function Mobile_app() {
                                 <ul className="icon-bordered-list">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach"  className="custom_img_icon"/>
+                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Our Approach </h5>
@@ -187,7 +187,7 @@ function Mobile_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="technology"  className="custom_img_icon"/>
+                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Technological Expertise </h5>
@@ -196,7 +196,7 @@ function Mobile_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="industrial"  className="custom_img_icon"/>
+                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Industries We Serve </h5>
@@ -305,7 +305,7 @@ function Mobile_app() {
 
             {/* <!--====== Service Section-2 Start ======--> */}
 
-            <section className="service-section section-gap"  style={{marginBottom:"-50px"}}>
+            <section className="service-section section-gap" style={{ marginBottom: "-50px" }}>
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-4 col-md-8">
@@ -325,7 +325,7 @@ function Mobile_app() {
                                 </ul>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-9 col-sm-10" style={{marginTop:'-30px'}}>
+                        <div className="col-lg-6 col-md-9 col-sm-10" style={{ marginTop: '-30px' }}>
                             <div className="service-illustration pr-lg-4 content-mb-md-50">
                                 <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
                             </div>
@@ -374,21 +374,14 @@ function Mobile_app() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -409,7 +402,7 @@ function Mobile_app() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
@@ -418,7 +411,7 @@ function Mobile_app() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>

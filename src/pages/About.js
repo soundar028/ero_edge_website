@@ -49,7 +49,7 @@ function About() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -90,8 +90,8 @@ function About() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -103,7 +103,7 @@ function About() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -186,7 +186,7 @@ function About() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/our_story.svg" alt="our_story" className="custom_img_icon_2"/>
+                                            <img src="assets/img/our_story.svg" alt="our_story" className="custom_img_icon_2" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Story</h4>
@@ -195,7 +195,7 @@ function About() {
                                     </div>
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/our_mission.svg" alt="our_mission" className="custom_img_icon_2"/>
+                                            <img src="assets/img/our_mission.svg" alt="our_mission" className="custom_img_icon_2" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Mission</h4>
@@ -253,7 +253,7 @@ function About() {
                             <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                    <img src="assets/img/employee_skills.svg" alt="employee_skills" />
+                                        <img src="assets/img/employee_skills.svg" alt="employee_skills" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
@@ -356,7 +356,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content" style={{ marginBottom:'-40px'}}>
+                                                <p className="accordion-content" style={{ marginBottom: '-40px' }}>
                                                     Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
                                                 </p>
                                             </AccordionItemPanel>
@@ -371,7 +371,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content"  style={{ marginBottom:'-40px'}}>
+                                                <p className="accordion-content" style={{ marginBottom: '-40px' }}>
                                                     We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
                                                 </p>
                                             </AccordionItemPanel>
@@ -386,7 +386,7 @@ function About() {
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content"  style={{ marginBottom:'-20px'}}>
+                                                <p className="accordion-content" style={{ marginBottom: '-20px' }}>
                                                     Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
                                                 </p>
                                             </AccordionItemPanel>
@@ -411,7 +411,7 @@ function About() {
                         </div>
                         <div className="col-lg-7 col-md-10">
                             <div className="cta-content">
-                            <h2 className="title"> Ready to Transform Your Ideas into Reality ?</h2>
+                                <h2 className="title"> Ready to Transform Your Ideas into Reality ?</h2>
                                 <p className="subtitle">Contact us today to discuss your software development needs and embark on a journey to digital excellence.</p>
                             </div>
                         </div>
@@ -437,21 +437,14 @@ function About() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -472,7 +465,7 @@ function About() {
                                 <div className="widget nav-widget">
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>

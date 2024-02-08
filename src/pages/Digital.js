@@ -40,7 +40,7 @@ function Digital() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -77,10 +77,10 @@ function Digital() {
                                     </Link>
                                 </li>
                                 <li className="d-xl-none">
-                                       {/* Mobile-menu */}
-                                <div className="#" onClick={toggleMenu}>
-                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -92,7 +92,7 @@ function Digital() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -170,37 +170,25 @@ function Digital() {
                                 <p>
                                     Welcome to Ero Edge Technologies, your gateway to results-driven Digital Marketing solutions. Transform your online presence, connect with your audience, and drive measurable success with our comprehensive suite of digital marketing services.
                                 </p>
-                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
-
-                                    <li>Our Approach </li>
-                                    <p>At Ero Edge, we take a holistic approach to digital marketing, integrating strategies that resonate with your brand and goals. From enhancing your online visibility to maximizing engagement, we tailor our solutions to ensure you stand out in the digital landscape</p>
-                                    <br></br>
-                                    <li>Technological Expertise </li>
-                                    <p className="tagline">Our digital marketing experts are well-versed in the latest tools and trends, ensuring that your campaigns are not only effective but also ahead of the curve.</p>
-                                    <br></br>
-                                    <li>Industries We Serve </li>
-                                    <p className="tagline">Our digital marketing strategies have proven success across various industries, including healthcare, e-commerce, technology, and more. We understand the unique challenges each sector faces and tailor our services accordingly.</p>
+                                <ul className="custom_circle_list mb-40 mt-30 wow fadeInUp">
+                                    <div className="icon">
+                                        <li><img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_3" />Our Approach </li>
+                                        <p>At Ero Edge, we take a holistic approach to digital marketing, integrating strategies that resonate with your brand and goals. From enhancing your online visibility to maximizing engagement, we tailor our solutions to ensure you stand out in the digital landscape</p>
+                                        <br></br>
+                                        <li><img src="assets/img/technology.svg" alt="technology" className="custom_img_icon_3" />Technological Expertise </li>
+                                        <p>Our digital marketing experts are well-versed in the latest tools and trends, ensuring that your campaigns are not only effective but also ahead of the curve.</p>
+                                        <br></br>
+                                        <li><img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon_3" />Industries We Serve </li>
+                                        <p>Our digital marketing strategies have proven success across various industries, including healthcare, e-commerce, technology, and more. We understand the unique challenges each sector faces and tailor our services accordingly.</p>
+                                    </div>
                                 </ul>
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
-                            <div className="feature-img text-lg-left text-center content-mb-md-50"  style={{ paddingTop: "20px", marginBottom: "-20px" }} >
-                            <img src="assets/img/service_images/digital_market.svg" alt="digital_market" className="animate-float-bob-y" />
+                            <div className="feature-img text-lg-left text-center content-mb-md-50" style={{ paddingTop: "20px", marginBottom: "-20px" }} >
+                                <img src="assets/img/service_images/digital_market.svg" alt="digital_market" className="animate-float-bob-y" />
                             </div>
                         </div>
-                        {/* <div className="col-xl-6 offset-xl-1 col-lg-10 col-md-10">
-                            <div className="fancy-image-gallery-two">
-                                <div className="row align-items-center">
-                                    <div className="col-sm-6 wow fadeInUp">
-                                        <img className="mb-30" src="assets/img/fancy-gallery/05.jpg" alt="fancy-gallery-05" />
-                                    </div>
-                                    <div className="col-sm-6 wow fadeInUp">
-                                        <img className="mb-30" src="assets/img/fancy-gallery/06.jpg" alt="fancy-gallery-06" />
-                                        <img className="mb-30" src="assets/img/fancy-gallery/07.jpg" alt="fancy-gallery-07" />
-                                    </div>
-                                </div>
-                            </div>
-                        </div> */}
                     </div>
                 </div>
             </section>
@@ -341,21 +329,14 @@ function Digital() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -376,7 +357,7 @@ function Digital() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
@@ -385,7 +366,7 @@ function Digital() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>

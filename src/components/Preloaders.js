@@ -10,7 +10,7 @@ function Preloaders() {
     setLoading(true)
     setTimeout(() => {
       setLoading(false)
-    }, 1500)
+    }, 1000)
 
 
   }, [])

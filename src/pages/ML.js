@@ -42,7 +42,7 @@ function ML() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -80,10 +80,10 @@ function ML() {
                                 </li>
 
                                 <li className="d-xl-none">
-                                       {/* Mobile-menu */}
-                                <div className="#" onClick={toggleMenu}>
-                                <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -95,7 +95,7 @@ function ML() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -161,7 +161,7 @@ function ML() {
             {/* <!--====== Page Title Area End ======-->
 
             <!--====== Feature Section Start ======--> */}
-            <section className="feature-section section-gap"  style={{ marginBottom: "-20px" }} >
+            <section className="feature-section section-gap" style={{ marginBottom: "-20px" }} >
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-10">
@@ -177,7 +177,7 @@ function ML() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1"/>
+                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -186,7 +186,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon_1"/>
+                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -195,7 +195,7 @@ function ML() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon_1"/>
+                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
@@ -209,7 +209,7 @@ function ML() {
                 </div>
             </section>
             {/* <!--====== Feature Section End ======--> */}
-           
+
 
             {/* <!--====== Service Section Start ======--> */}
             <section className="service-section section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/hero-bg-two.jpg)" }}>
@@ -230,7 +230,7 @@ function ML() {
                             </div>
                         </div>
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor: ' rgba(241, 56, 0, 0.04)' }}>
                                 <div className="icon">
                                     <img src="assets/img/announcement.svg" alt="announcement" />
                                 </div>
@@ -260,7 +260,7 @@ function ML() {
                     </div>
                     <div className="row justify-content-center">
                         <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor: ' rgba(241, 56, 0, 0.04)' }}>
                                 <div className="icon">
                                     <img src="assets/img/data_driven.svg" alt="data_driven" />
                                 </div>
@@ -281,8 +281,8 @@ function ML() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex"}}>
-                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor : ' rgba(241, 56, 0, 0.04)'}}>
+                        <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                            <div className="iconic-box icon-left mt-30" style={{ backgroundColor: ' rgba(241, 56, 0, 0.04)' }}>
                                 <div className="icon">
                                     <img src="assets/img/learning.svg" alt="learning" />
                                 </div>
@@ -298,7 +298,7 @@ function ML() {
             {/* <!--====== Service Section End ======--> */}
 
             {/* <!--====== Service Section-2 Start ======--> */}
-            <section className="service-section section-gap"  style={{ marginBottom: "-40px" }} >
+            <section className="service-section section-gap" style={{ marginBottom: "-40px" }} >
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8">
@@ -359,21 +359,14 @@ function ML() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -394,7 +387,7 @@ function ML() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
@@ -403,7 +396,7 @@ function ML() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>

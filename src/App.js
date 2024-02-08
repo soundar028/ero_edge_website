@@ -9,6 +9,7 @@ import ML from './pages/ML';
 import Mobile_app from './pages/Mobile_app';
 import Software from './pages/Software';
 import Web_app from './pages/Web_app';
+import Privacy from './pages/Privacy';
 
 
 
@@ -30,6 +31,7 @@ function App() {
           <Route path="/Home" element={<Home />} />
           <Route path="/ML" element={<ML />} />
           <Route path="/Mobile_app" element={<Mobile_app />} />
+          <Route path="/Privacy" element={<Privacy />} />
           <Route path="/Software" element={<Software />} />
           <Route path="/Web_app" element={<Web_app />} />
         </Routes>

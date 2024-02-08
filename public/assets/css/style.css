@@ -5807,7 +5807,7 @@ textarea {
 	right: 1;
 	top: 0;
 	z-index: 9999;
-	 width: 100vw;
+	width: 100vw;
 	margin-left: -140px;
 	display: -webkit-box;
 	display: -ms-flexbox;
@@ -5828,7 +5828,7 @@ textarea {
 
 .slide-panel-1 {
 	position: fixed;
-	left: 1; 
+	left: 1;
 	height: 100vh;
 	background-color: var(--color-white);
 	cursor: pointer;
@@ -5950,33 +5950,152 @@ textarea {
 	padding-left: 15px;
 }
 
-.custom_img_icon{
+.custom_img_icon {
 	height: 100px;
 }
 
-.custom_img_icon_1{
-	width : 200px;
+.custom_img_icon_1 {
+	width: 200px;
 	height: 100px
 }
 
-.custom_img_icon_2{
-	width : 250px;
+.custom_img_icon_2 {
+	width: 250px;
 	height: 150px
 }
 
-.custom_logo_design{
-	width:250px;
-	padding-top: 15px;
-	 padding-bottom: 15px;
+.custom_img_icon_3 {
+	width: 50px;
 }
 
-.custom_logo_menu_design{
-	width:150px;
-	margin-top:-50px;
+.custom_logo_design {
+	width: 250px;
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+
+.custom_logo_menu_design {
+	width: 150px;
+	margin-top: -50px;
 	padding-bottom: 10px;
 }
-.custom_logo_footer_design{
-	width:200px;
+
+.custom_logo_footer_design {
+	width: 200px;
+}
+
+.custom_hero_area_one {
+	font-size: 85px;
+	margin-bottom: 5px;
+	font-size: 18px;
+	font-weight: 600;
+	font-family: var(--font-nunito);
+	color: var(--color-secondary);
+	line-height: 1.8;
+	margin-top: 35px;
+	padding-right: 50px;
+	padding-top: 150px;
+	padding-left: 30px;
+	padding-right: 30px;
+	position: relative;
+
+}
+
+.custom_circle_list li {
+	z-index: 1;
+	padding-left: 5px;
+	font-size: 18px;
+	font-weight: 700;
+	color: var(--color-secondary);
+}
+
+.custom_circle_list li:not(:last-child) {
+	margin-bottom: 15px;
+}
+
+.custom_circle_list li::before {
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	height: 25px;
+	background-color: var(--color-primary);
+	color: var(--color-white);
+	font-family: "Font Awesome 5 Pro";
+	display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	-webkit-box-pack: center;
+	-ms-flex-pack: center;
+	justify-content: center;
+	border-radius: 50%;
+}
+
+/*======= Icon Bordered Box =======*/
+.custom_grid_container{
+	    display: flex;
+		grid-template-columns: auto auto;
+		row-gap: 5px;
+		column-gap: 5px;
+		flex-wrap: wrap;
+		margin-top: 10px;
+		margin-bottom: 20px;
+		margin-left: 20px;
+		margin-right: 20px
+}
+.custom-icon-bordered-list li {
+	-webkit-box-shadow: 0px 10px 60px 0px rgba(38, 103, 255, 0.1);
+	box-shadow: 0px 10px 60px 0px rgba(38, 103, 255, 0.1);
+	border-radius: 5px;
+   display: -webkit-box;
+	display: -ms-flexbox;
+	display: flex;
+	-webkit-box-align: center;
+	-ms-flex-align: center;
+	align-items: center;
+	line-height: 1.7;
+	padding: 25px 25px;
+	position: relative;
+	z-index: 1;
+}
+
+.custom-icon-bordered-list {
+	margin-bottom: 10px;
+}
+.custom-icon-bordered-list li .icon {
+	color: var(--color-primary);
+	font-size: 50px;
+	line-height: 0.5;
+	-webkit-box-flex: 0;
+	-ms-flex: 0 0 55px;
+	flex: 0 0 55px;
+}
+
+.custom-icon-bordered-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 50%;
+	-webkit-transform: translateY(-50%);
+	transform: translateY(-50%);
+	height: 0%;
+	width: 5px;
+	background-color: var(--color-primary);
+	border-radius: 2.5px;
+	-webkit-transition: 0.3s;
+	transition: 0.3s;
+	visibility: hidden;
+	opacity: 0;
+}
+
+.custom-icon-bordered-list li:hover::before {
+	visibility: visible;
+	opacity: 1;
+	height: 110%;
+	margin-left: -15px;
+	margin-top: 5px;
 }
 
 

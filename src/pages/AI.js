@@ -7,7 +7,7 @@ import Preloaders from "../components/Preloaders";
 
 function AI() {
 
-    
+
     const [isMenuOpen, setMenuOpen] = useState(false);
     const [isSubMenuOpen, setSubMenuOpen] = useState(false);
 
@@ -44,7 +44,7 @@ function AI() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -82,10 +82,10 @@ function AI() {
                                 </li>
 
                                 <li className="d-xl-none">
-                                     {/* Mobile-menu */}
-                                      <div className="#" onClick={toggleMenu}>
-                                      <div className="navbar-toggler"  style={{ width:'45px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -97,7 +97,7 @@ function AI() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -175,7 +175,7 @@ function AI() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1"/>
+                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -184,7 +184,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="approach" className="custom_img_icon_1"/>
+                                            <img src="assets/img/technology.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -193,7 +193,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="approach" className="custom_img_icon_1"/>
+                                            <img src="assets/img/industrial.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
@@ -204,8 +204,8 @@ function AI() {
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
-                            <div className="feature-img text-lg-left text-center content-mb-md-50"  style={{ paddingTop: "20px", marginBottom: "-20px" }} >
-                            <img src="assets/img/service_images/ai_first.svg" alt="artificial_intelligence_first" className="animate-float-bob-y" />
+                            <div className="feature-img text-lg-left text-center content-mb-md-50" style={{ paddingTop: "20px", marginBottom: "-20px" }} >
+                                <img src="assets/img/service_images/ai_first.svg" alt="artificial_intelligence_first" className="animate-float-bob-y" />
                             </div>
                         </div>
                     </div>
@@ -225,7 +225,7 @@ function AI() {
                             <div className="col-lg-4 col-md-8 col-sm-8 col-11">
                                 <div className="about-contant content-mb-lg-80">
                                     <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ marginTop: "30px", marginBottom: "-60px" }}>
-                                    <img src="assets/img/service_images/ml.svg" alt="machine_learning" className="animate-float-bob-x" />
+                                        <img src="assets/img/service_images/ml.svg" alt="machine_learning" className="animate-float-bob-x" />
                                     </div>
                                 </div>
                             </div>
@@ -313,7 +313,7 @@ function AI() {
                 </div>
                 <br></br>
                 {/* <!--====== Service Section-2 Start ======--> */}
-                <div className="container" style={{marginBottom:"-30px"}}>
+                <div className="container" style={{ marginBottom: "-30px" }}>
                     <div className="row justify-content-center">
                         <div className="col-lg-10 col-md-8" style={{ marginBottom: "-20px" }}>
                             <div className="about-contant content-mb-lg-80">
@@ -376,21 +376,14 @@ function AI() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <div className="phone-number">
-                                            <span>Phone Number</span>
-                                            <Link to="tel:+01234567899">
-                                                <i className="far fa-phone"></i>
-                                                +012 (345) 678 99
-                                            </Link>
-                                        </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -411,7 +404,7 @@ function AI() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
@@ -420,7 +413,7 @@ function AI() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>

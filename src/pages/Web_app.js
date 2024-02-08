@@ -42,7 +42,7 @@ function Web_app() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design"/>
+                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -80,10 +80,10 @@ function Web_app() {
                                     </Link>
                                 </li>
                                 <li className="d-xl-none">
-                                       {/* Mobile-menu */}
-                                <div className="#" onClick={toggleMenu}>
-                                <div className="navbar-toggler"  style={{ width:'50px', height: '40px'}}>
-                                            <span style={{marginTop :'-2px'}}></span>
+                                    {/* Mobile-menu */}
+                                    <div className="#" onClick={toggleMenu}>
+                                        <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
+                                            <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -95,7 +95,7 @@ function Web_app() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design"/>
+                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -173,7 +173,7 @@ function Web_app() {
                                 <ul className="icon-bordered-list ">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach"  className="custom_img_icon"/>
+                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Our Approach</h5>
@@ -182,7 +182,7 @@ function Web_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="technology"  className="custom_img_icon"/>
+                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Technological Expertise</h5>
@@ -191,7 +191,7 @@ function Web_app() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="industrial"  className="custom_img_icon"/>
+                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Industries We Serve</h5>
@@ -384,13 +384,13 @@ function Web_app() {
                                             </Link>
                                         </div>
                                         <p>
-                                        483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
                                         </p>
                                         <p>
                                             <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>   
+                                            <i className="far fa-phone">  +91 9698143213</i>
                                         </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design"/>
+                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -411,7 +411,7 @@ function Web_app() {
                                     <h4 className="widget-title">Support</h4>
                                     <ul>
                                         <li><Link to="/About">About Us</Link></li>
-                                        <li><Link to="#">Privacy & Policy</Link></li>
+                                        <li><Link to="/Privacy">Privacy & Policy</Link></li>
                                         <li><Link to="/Careers">Need a Career?</Link></li>
                                     </ul>
                                 </div>
@@ -420,7 +420,7 @@ function Web_app() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                    <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
                                         <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
