@@ -29,7 +29,7 @@ function Careers() {
 
     return (
 
-        <div className="contact-info-section section-gap bg-cover-center" style={{ backgroundColor: "whiteSmoke" }}>
+        <div className="contact-info-section section-gap bg-cover-center">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}
