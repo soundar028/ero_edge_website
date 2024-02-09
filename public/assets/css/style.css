@@ -5775,12 +5775,6 @@ textarea {
 	background-color: #ffb900;
 }
 
-.custom-menu {
-	margin-top: 90px;
-	/* margin-left: -140px; */
-
-}
-
 .custom-panel-logo {
 	margin-top: 5px;
 	margin-left: 20px;
@@ -5790,7 +5784,7 @@ textarea {
 .custom-close-button {
 	margin-top: 20px;
 	margin-bottom: 20px;
-	margin-left: 190px;
+	margin-left: 185px;
 }
 
 .custom-submenu {
@@ -5800,7 +5794,7 @@ textarea {
 	padding-right: 10px;
 }
 
-/*======= Header Panel =======*/
+/*======= Header Panel Mobile View =======*/
 
 .slide-panel-1 {
 	position: fixed;
@@ -5950,6 +5944,8 @@ textarea {
 	padding-left: 15px;
 }
 
+/* <------Custom Image Icon -------> */
+
 .custom_img_icon {
 	height: 100px;
 }
@@ -5967,6 +5963,8 @@ textarea {
 .custom_img_icon_3 {
 	width: 50px;
 }
+
+ /* <----custom Logo -----> */
 
 .custom_logo_design {
 	width: 250px;
@@ -6033,7 +6031,7 @@ textarea {
 	border-radius: 50%;
 }
 
-/*======= Icon Bordered Box =======*/
+/*======= Icon Bordered Box In Careers =======*/
 .custom_grid_container{
 	    display: flex;
 		grid-template-columns: auto auto;
@@ -6093,10 +6091,13 @@ textarea {
 .custom-icon-bordered-list li:hover::before {
 	visibility: visible;
 	opacity: 1;
-	height: 110%;
+	height: 140%;
 	margin-left: -15px;
-	margin-top: 5px;
+	margin-top: 28px;
 }
 
+.custom-btn {
+	margin-left: 30px;
+}
 
 /*# sourceMappingURL=style.css.map */

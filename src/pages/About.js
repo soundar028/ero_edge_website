@@ -90,7 +90,7 @@ function About() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
                                             <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
@@ -207,7 +207,7 @@ function About() {
                         </div>
                         <div className="col-lg-6 col-md-9">
                             <div className="feature-img text-lg-right text-center content-mt-md-50" style={{ marginBottom: "-20px" }}>
-                                <img src="assets/img/illustrations/feature-illustration.png" alt="feature-illustration" className="animate-float-bob-y" />
+                                <img src="assets/img/service_images/fresh_ideas.jpg" alt="fresh_ideas" className="animate-float-bob-y" />
                             </div>
                         </div>
                     </div>
@@ -332,7 +332,7 @@ function About() {
                     <div className="row justify-content-center align-items-center">
                         <div className="col-lg-6 order-lg-last">
                             <div className="faq-image text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/faq-image.jpg" alt="faq" />
+                                <img src="assets/img/service_images/faq.jpg" alt="faq" />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -406,7 +406,7 @@ function About() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
                             <div className="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" className="animate-float-bob-y" />
+                                <img src="assets/img/illustrations/cta-illustrations.png" alt="cta-illustrations" />
                             </div>
                         </div>
                         <div className="col-lg-7 col-md-10">
@@ -437,13 +437,20 @@ function About() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <p>
-                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                        </p>
-                                        <p>
-                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>
-                                        </p>
+                                            <div className="icon">
+                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                                </i>
+                                            </div>
+                                            <div className="icon">
+                                                <Link to="mailto:support@eroedgetechnologies.com">
+                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
+                                                    </i>
+                                                </Link>
+                                            </div>
+                                            <div className="icon">
+                                                <i className="fal fa-phone"> +91 9698143213
+                                                </i>
+                                            </div>
                                         <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>

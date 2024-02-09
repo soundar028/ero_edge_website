@@ -55,7 +55,7 @@ function Privacy() {
                                         </ul>
                                     </li>
                                     <li>
-                                        <Link to="/Careers" className="active">Careers</Link>
+                                        <Link to="/Careers">Careers</Link>
                                     </li>
                                     <li>
                                         <Link to="/About">About Us</Link>
@@ -75,7 +75,7 @@ function Privacy() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
                                             <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
@@ -110,7 +110,7 @@ function Privacy() {
                                                                 )}
                                                             </li>
                                                             <li>
-                                                                <Link to="/Careers" className="active">Careers</Link>
+                                                                <Link to="/Careers">Careers</Link>
                                                             </li>
                                                             <li>
                                                                 <Link to="/About">About us</Link>
@@ -225,7 +225,7 @@ function Privacy() {
             {/* <!--====== Privacy policy End ======--> */}
 
             {/*<!--====== Template Footer Start ======--> */}
-            <footer className="template-footer">
+            <footer className="template-footer bg-color-secondary text-white-version">
                 <div className="container">
                     <div className="footer-widgets-area">
                         <div className="row">
@@ -233,14 +233,21 @@ function Privacy() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <p>
-                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                        </p>
-                                        <p>
-                                            <Link to="mailto:support@eroedgetechnologies.com">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>
-                                        </p>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            <div className="icon">
+                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                                </i>
+                                            </div>
+                                            <div className="icon">
+                                                <Link to="mailto:support@eroedgetechnologies.com">
+                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
+                                                    </i>
+                                                </Link>
+                                            </div>
+                                            <div className="icon">
+                                                <i className="fal fa-phone"> +91 9698143213
+                                                </i>
+                                            </div>
+                                        <img src="assets/img/ero_edge_logo_1.png" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -271,8 +278,8 @@ function Privacy() {
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
                                         <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
+                                        <li><Link to="https://www.facebook.com/p/Ero-Edge-Technologies-Private-Limited-61556438934930/"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="https://www.instagram.com/ero_edge_technologies/"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>

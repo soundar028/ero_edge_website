@@ -43,8 +43,8 @@ function Testimonial() {
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo">
-                                                <img src="assets/img/author/01.png" alt="William P. Harris" />
+                                            <div className="author-photo" style={{marginRight:'-3px'}}>
+                                            <img src="assets/img/testimonial/eternls.png" alt="eternl" style={{marginLeft:'-30px'}}/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Dr. Veeraragavan</h4>
@@ -59,8 +59,8 @@ function Testimonial() {
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo">
-                                                <img src="assets/img/author/01.png" alt="William P. Harris" />
+                                            <div className="author-photo" style={{marginRight:'-3px'}}>
+                                            <img src="assets/img/testimonial/ero_impexs.png" alt="ero_impex" style={{marginLeft:'-30px'}}/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. Sankar Nagarajan</h4>
@@ -75,8 +75,8 @@ function Testimonial() {
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo">
-                                                <img src="assets/img/author/01.png" alt="William P. Harris" />
+                                            <div className="author-photo" style={{marginRight:'-10px'}}>
+                                            <img src="assets/img/testimonial/profiles.jpg" alt="profile" style={{marginLeft:'-30px'}}/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. SanthoseKumar</h4>
@@ -91,12 +91,12 @@ function Testimonial() {
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo">
-                                                <img src="assets/img/author/01.png" alt="William P. Harris" />
+                                            <div className="author-photo" style={{marginRight:'-3px'}}>
+                                            <img src="assets/img/testimonial/profiles.jpg" alt="profile" style={{marginLeft:'-30px'}}/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. Sengotuvel </h4>
-                                                <span className="title">JanaVirukcham</span>
+                                                <span className="title">JanaVirucham</span>
                                             </div>
                                         </div>
 

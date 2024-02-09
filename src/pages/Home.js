@@ -24,10 +24,10 @@ function Home() {
         setMenuOpen(false);
     };
 
-    // {/*landing page opens at the top of the page*/ }
-    // useEffect(() => {
-    //     window.scrollTo(0, 0);
-    // }, []);
+    {/*landing page opens at the top of the page*/ }
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, []);
 
     return (
 
@@ -91,7 +91,7 @@ function Home() {
 
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler" style={{ width: '45px', height: '40px' }}>
+                                        <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
                                             <span style={{ marginTop: '-2px' }}></span>
                                             <span></span>
                                             <span></span>
@@ -215,7 +215,7 @@ function Home() {
 
                         <div className="col-lg-6 order-lg-last">
                             <div className="custom-row d-lg-block wow fadeInRight" data-wow-delay="0.3s" style={{ paddingTop: "20px", marginBottom: "-50px" }}>
-                                <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
+                                <img src="assets/img/illustrations/hero-illustration-one.png" alt="Illustration" />
                             </div>
                         </div>
 
@@ -455,7 +455,7 @@ function Home() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-5 order-lg-last">
                             <div className="cta-illustrations text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/cta-illustrations.png" alt="cta-illustrations" />
+                                <img src="assets/img/illustrations/cta-illustrations.png" alt="cta-illustrations" />
                             </div>
                         </div>
                         <div className="col-lg-7 col-md-10">
@@ -489,13 +489,20 @@ function Home() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                        <p>
-                                            483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                        </p>
-                                        <p>
-                                            <Link to="mailto:support@eroedgetechnologies.com" className="far fa-email">support@eroedgetechnologies.com</Link>
-                                            <i className="far fa-phone">  +91 9698143213</i>
-                                        </p>
+                                            <div className="icon">
+                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
+                                                </i>
+                                            </div>
+                                            <div className="icon">
+                                                <Link to="mailto:support@eroedgetechnologies.com">
+                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
+                                                    </i>
+                                                </Link>
+                                            </div>
+                                            <div className="icon">
+                                                <i className="fal fa-phone"> +91 9698143213
+                                                </i>
+                                            </div>
                                         <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
@@ -528,8 +535,8 @@ function Home() {
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
                                         <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-instagram"></i></Link></li>
+                                        <li><Link to="https://www.facebook.com/p/Ero-Edge-Technologies-Private-Limited-61556438934930/"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="https://www.instagram.com/ero_edge_technologies/"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
