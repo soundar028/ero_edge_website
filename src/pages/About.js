@@ -30,7 +30,7 @@ function About() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -49,7 +49,7 @@ function About() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -90,8 +90,8 @@ function About() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -103,7 +103,7 @@ function About() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -132,7 +132,7 @@ function About() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -186,7 +186,7 @@ function About() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/our_story.svg" alt="our_story" className="custom_img_icon_2" />
+                                            <img src="assets/img/icon/our_story.svg" alt="our_story" className="custom_img_icon_2" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Story</h4>
@@ -195,7 +195,7 @@ function About() {
                                     </div>
                                     <div className="simple-icon-box icon-left wow fadeInUp mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/our_mission.svg" alt="our_mission" className="custom_img_icon_2" />
+                                            <img src="assets/img/icon/our_mission.svg" alt="our_mission" className="custom_img_icon_2" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Mission</h4>
@@ -205,9 +205,9 @@ function About() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-9">
+                        <div className="col-lg-6 col-md-10">
                             <div className="feature-img text-lg-right text-center content-mt-md-50" style={{ marginBottom: "-20px" }}>
-                                <img src="assets/img/service_images/fresh_ideas.jpg" alt="fresh_ideas" className="animate-float-bob-y" />
+                                <img src="assets/img/service_images/fresh_idea.jpg" alt="fresh_ideas" className="animate-float-bob-x" />
                             </div>
                         </div>
                     </div>
@@ -224,10 +224,10 @@ function About() {
                             <h2 className="title">What Sets Us Apart</h2>
                         </div>
                         <div className="row justify-content-center">
-                            <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                            <div className="col-lg-4 col-sm-6 wow fadeInUp custom_card_align">
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                        <img src="assets/img/business_idea.svg" alt="business_idea" />
+                                        <img src="assets/img/icon/business_idea.svg" alt="business_idea" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
@@ -237,29 +237,29 @@ function About() {
                                     </div>
                                 </div>
                             </div>
-                            <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                            <div className="col-lg-4 col-sm-6 wow fadeInUp custom_card_align">
                                 <div className="iconic-box icon-left bg-white mt-30">
                                     <div className="icon">
-                                        <img src="assets/img/client_centric.svg" alt="client_centric" />
-                                    </div>
-                                    <div className="content">
-                                        <h5 className="title">
-                                            Client-Centric Approach
-                                        </h5>
-                                        <p>Your success is our priority. We believe in building lasting partnerships, working collaboratively to understand your goals and deliver solutions that exceed expectations.</p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-lg-4 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
-                                <div className="iconic-box icon-left bg-white mt-30">
-                                    <div className="icon">
-                                        <img src="assets/img/employee_skills.svg" alt="employee_skills" />
+                                        <img src="assets/img/icon/employee_skills.svg" alt="employee_skills" />
                                     </div>
                                     <div className="content">
                                         <h5 className="title">
                                             <Link to="/Service_details">Expertise Across Domains</Link>
                                         </h5>
                                         <p>From software and web application development to AI, ML, and digital marketing, our diverse expertise allows us to offer comprehensive solutions tailored to your specific needs.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="col-lg-4 col-sm-6 wow fadeInUp custom_card_align">
+                                <div className="iconic-box icon-left bg-white mt-30">
+                                    <div className="icon">
+                                        <img src="assets/img/icon/client_centric.svg" alt="client_centric" />
+                                    </div>
+                                    <div className="content">
+                                        <h5 className="title">
+                                            Client-Centric Approach
+                                        </h5>
+                                        <p>Your success is our priority. We believe in building lasting partnerships, working collaboratively to understand your goals and deliver solutions that exceed expectations.</p>
                                     </div>
                                 </div>
                             </div>
@@ -271,68 +271,13 @@ function About() {
             {/* <!--====== Service Section End ======--> */}
 
             {/* <!--====== Faq Section Start ======--> */}
-            {/* <section className="faq-section section-gap">
-                <div className="container">
-                    <div className="row justify-content-center align-items-center">
-                        <div className="col-lg-6 order-lg-last">
-                            <div className="faq-image text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/faq-image.jpg" alt="faq" />
-                            </div>
-                        </div>
-                        <div className="col-lg-6 col-md-10">
-                            <div className="faq-content content-r-spacing">
-                                <div className="section-heading mb-30">
-                                    <h2 className="title">Our Team</h2>
-                                    <span className="tagline">Behind every successful project is a team of dedicated and passionate individuals. Our diverse team of developers, designers, and strategists bring a wealth of experience and expertise to the table, ensuring that every project is a success story.</span>
-                                </div>
-                                <div className="section-heading mb-30">
-                                    <h2 className="title">Our commitment</h2>
-                                </div>
-                                <div className="accordion accordion-bordered" id="accordionFaqOne">
-                                    <div className="accordion-item accordion-active">
-                                        <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-1">
-                                            Quality Assurance
-                                        </h5>
-                                        <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
-                                            <div className="accordion-content">
-                                                Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="accordion-item">
-                                        <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-2">
-                                            Timely Delivery
-                                        </h5>
-                                        <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
-                                            <div className="accordion-content">
-                                                We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div className="accordion-item">
-                                        <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-3">
-                                            Continuous Improvement
-                                        </h5>
-                                        <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
-                                            <div className="accordion-content">
-                                                Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section> */}
-            {/* <!--====== Faq Section Start ======--> */}
 
             <section className="faq-section section-gap">
                 <div className="container">
                     <div className="row justify-content-center align-items-center">
                         <div className="col-lg-6 order-lg-last">
                             <div className="faq-image text-center text-lg-right content-mb-md-50">
-                                <img src="assets/img/service_images/faq.jpg" alt="faq" />
+                                <img src="assets/img/service_images/faq.jpg" className="animate-float-bob-y" alt="faq" style={{ marginTop: "-100px" }} />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -350,13 +295,13 @@ function About() {
                                         <AccordionItem className="accordion-item">
                                             <AccordionItemHeading>
                                                 <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    <h5 className="about_faq_heading">
                                                         Quality Assurance
                                                     </h5>
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                                <p className="accordion-content faq_paragraph">
                                                     Rigorous testing and quality assurance processes ensure that every product we deliver meets the highest standards.
                                                 </p>
                                             </AccordionItemPanel>
@@ -365,13 +310,13 @@ function About() {
                                         <AccordionItem className="accordion-item">
                                             <AccordionItemHeading>
                                                 <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    <h5 className="about_faq_heading">
                                                         Timely Delivery
                                                     </h5>
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                                <p className="accordion-content faq_paragraph">
                                                     We understand the value of time in the fast-paced digital world. Our commitment to deadlines ensures that your projects are delivered on schedule.
                                                 </p>
                                             </AccordionItemPanel>
@@ -380,13 +325,13 @@ function About() {
                                         <AccordionItem className="accordion-item">
                                             <AccordionItemHeading >
                                                 <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                    <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                    <h5 className="about_faq_heading">
                                                         Continuous Improvement
                                                     </h5>
                                                 </AccordionItemButton>
                                             </AccordionItemHeading>
                                             <AccordionItemPanel>
-                                                <p className="accordion-content" style={{ marginBottom: '-20px' }}>
+                                                <p className="accordion-content faq_paragraph_last">
                                                     Technology evolves, and so do we. We are committed to staying at the forefront of industry trends, bringing the latest innovations to your projects.
                                                 </p>
                                             </AccordionItemPanel>
@@ -437,21 +382,24 @@ function About() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -481,15 +429,16 @@ function About() {
                                 <div className="widget">
                                     <h4 className="widget-title">Follow</h4>
                                     <ul className="social-links">
-                                        <li><Link to="#"><i className="fab fa-facebook-square"></i></Link></li>
-                                        <li><Link to="#"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.linkedin.com/company/ero-edge-technologies-private-limited"><i className="fab fa-linkedin"></i></Link></li>
+                                        <li><Link to="https://www.facebook.com/p/Ero-Edge-Technologies-Private-Limited-61556438934930/"><i className="fab fa-facebook-square"></i></Link></li>
+                                        <li><Link to="https://www.instagram.com/ero_edge_technologies/"><i className="fab fa-instagram"></i></Link></li>
                                     </ul>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>
