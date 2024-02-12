@@ -22,7 +22,7 @@ function Software() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -42,7 +42,7 @@ function Software() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -83,8 +83,8 @@ function Software() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -96,7 +96,7 @@ function Software() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -125,7 +125,7 @@ function Software() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -167,7 +167,7 @@ function Software() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-6 col-md-9 col-sm-10">
                             <div className="service-illustration pr-lg-4 content-mb-md-50">
-                                <img src="assets/img/service_images/software_development.svg" alt="software_development" className="animate-float-bob-y" style={{marginTop:'-30px', marginBottom:'-40px'}} />
+                                <img src="assets/img/service_images/software_development.svg" alt="software_development" className="animate-float-bob-y" style={{ marginTop: '-30px', marginBottom: '-40px' }} />
                             </div>
                         </div>
                         <div className="col-lg-6 col-md-10">
@@ -179,7 +179,7 @@ function Software() {
                                 <ul className="icon-bordered-list">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon" />
+                                            <img src="assets/img/icon/approach.svg" alt="approach" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Our Approach </h5>
@@ -188,7 +188,7 @@ function Software() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon" />
+                                            <img src="assets/img/icon/technology.svg" alt="technology" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Technological Expertise </h5>
@@ -197,7 +197,7 @@ function Software() {
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon" />
+                                            <img src="assets/img/icon/industrial.svg" alt="industrial" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
                                             <h5 className="title">Industries We Serve </h5>
@@ -217,7 +217,6 @@ function Software() {
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
                         <h2 className="title">Software Development</h2>
-                        <span className="tagline">Best Software Development Providers</span>
                     </div>
                     <div className="process-boxes">
                         <div className="single-process-box wow fadeInUp" data-wow-delay="0.3s">
@@ -231,19 +230,19 @@ function Software() {
                                     <h2 className="title">Services Offered</h2>
                                 </div>
                                 <div className="service-boxes justify-content-center custom_row">
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex', marginTop: "-45px" }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_software_card_align" data-wow-delay="0.1s">
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Full-Cycle Development </h4>
                                             <p>From concept to deployment, we manage every phase of the software development life cycle.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex', marginTop: "-45px" }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_software_card_align" data-wow-delay="0.2s">
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Custom Solutions </h4>
                                             <p>Tailored software that aligns perfectly with your business goals and processes.</p>
                                         </div>
                                     </div>
-                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex', marginTop: "-45px" }}>
+                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_software_card_align" data-wow-delay="0.3s">
                                         <div className="fancy-iconic-box no-hover-effect mt-30">
                                             <h4 className="title">Legacy System Upgrades</h4>
                                             <p>Modernizing and enhancing outdated systems for improved performance and functionality.</p>
@@ -357,21 +356,24 @@ function Software() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -410,7 +412,7 @@ function Software() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By  <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>

@@ -9,6 +9,7 @@ import {
     AccordionItemButton,
     AccordionItemPanel,
 } from 'react-accessible-accordion';
+import ContactForm from "../components/contactForm";
 
 
 function Contact() {
@@ -29,10 +30,10 @@ function Contact() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
-    })
+    }, []);
 
     return (
         <div>
@@ -47,7 +48,7 @@ function Contact() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -86,8 +87,8 @@ function Contact() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -99,7 +100,7 @@ function Contact() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -165,7 +166,7 @@ function Contact() {
                         <div className="col-xl-5 col-lg-6 col-md-10">
                             <div className="section-heading mb-30">
                                 <h2 className="title">Ready To Get Popular Marketing Service</h2>
-                                <span className="tagline">Best SEO Optimization Agency</span>
+                                <span className="tagline">Crafting Tomorrow's Software Today.</span>
                             </div>
                             <div className="contact-info-box wow fadeInUp">
                                 <div className="single-contact-info">
@@ -183,7 +184,7 @@ function Contact() {
                                     </div>
                                     <div className="content">
                                         <h4 className="info-title">Email Us</h4>
-                                        <p>support@eroedgetechnologies.com</p>
+                                        <p>support@eroedge<br />technologies.com</p>
                                     </div>
                                 </div>
                                 <div className="single-contact-info">
@@ -199,7 +200,7 @@ function Contact() {
                         </div>
                         <div className="col-lg-6 col-md-9">
                             <div className="contact-img text-lg-right text-center content-mt-md-50">
-                                <img src="assets/img/service_images/contacts.jpg" alt="contacts" className="animate-float-bob-y" />
+                                <img src="assets/img/service_images/contacts.jpg" alt="contacts" className="animate-float-bob-y" style={{ marginBottom: "-50px" }} />
                             </div>
                         </div>
                     </div>
@@ -207,204 +208,32 @@ function Contact() {
             </section>
             {/* <!--====== Contact Info End ======--> */}
 
-            {/* <!--====== Contact Maps Start ======--> */}
-            <section className="contact-map-area overflow-hidden">
-                <div className="contact-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d162839.89482870552!2d-73.94144927060226!3d40.678878939453796!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbd!4v1630508446475!5m2!1sen!2sbd" loading="lazy" title="officeLocation"></iframe>
-                </div>
-            </section>
-            {/* <!--====== Contact Maps End ======--> */}
+            <ContactForm />
 
-            {/* <!--====== Contact Form Start ======--> */}
-            <section className="contact-from-area section-gap">
-                <div className="container">
-                    <div className="contact-from">
-                        <div className="section-heading text-center mb-60">
-                            <h2 className="title">Send Us Message</h2>
-                            <span className="tagline">Best Digital Agency Solutions</span>
-                        </div>
-                        <form action="#">
-                            <div className="row">
-                                <div className="col-md-4 col-sm-6">
-                                    <div className="input-field">
-                                        <input type="text" placeholder="Your Full Name" />
-                                    </div>
-                                </div>
-                                <div className="col-md-4 col-sm-6">
-                                    <div className="input-field">
-                                        <input type="text" placeholder="Phone Number" />
-                                    </div>
-                                </div>
-                                <div className="col-md-4">
-                                    <div className="input-field">
-                                        <input type="email" placeholder="Email Address" />
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="input-field">
-                                        <input type="text" placeholder="Website" />
-                                    </div>
-                                </div>
-                                <div className="col-sm-6">
-                                    <div className="input-field">
-                                        <input type="text" placeholder="Subject" />
-                                    </div>
-                                </div>
-                                <div className="col-12">
-                                    <div className="input-field">
-                                        <textarea placeholder="Message"></textarea>
-                                    </div>
-                                </div>
-                                <div className="col-12">
-                                    <button className="template-btn w-100">Send Message</button>
-                                </div>
-                            </div>
-                        </form>
-                    </div>
-                </div>
-            </section>
             {/* <!--====== Contact Form End ======--> */}
 
             {/* <!--====== Faq Section Start ======--> */}
-            {/* <section className="faq-section">
-                <div className="container">
-                    <div className="row justify-content-center">
-                        <div className="col-lg-10">
-                            <div className="section-heading text-center mb-50">
-                                <h2 className="title">Our Asked Questions</h2>
-                                <span className="tagline">Best SEO Optimization Agency</span>
-                            </div>
-                            <div className="accordion" id="accordionFaqOne">
-                                <div className="accordion-item accordion-active">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-1">
-                                        How do I get started with Ero Edge Technologies ?
-                                    </h5>
-                                    <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-2">
-                                        What industries does Ero Edge Technologies serve ?
-                                    </h5>
-                                    <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-3">
-                                        What sets Ero Edge apart from other software development companies ?
-                                    </h5>
-                                    <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-4">
-                                        How do you ensure the security of our data and information ?
-                                    </h5>
-                                    <div id="accordion-4" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-5">
-                                        What is the typical timeline for completing a software development project?
-                                    </h5>
-                                    <div id="accordion-5" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <br></br> */}
-
             <section className="faq-section">
                 <div className="container">
                     <div className="row justify-content-center">
                         <div className="col-lg-10">
                             <div className="section-heading text-center mb-50">
                                 <h2 className="title">Our Asked Questions</h2>
-                                <span className="tagline">Best SEO Optimization Agency</span>
+                                <span className="tagline">Empowering Dreams through Code Excellence.</span>
                             </div>
-                            {/* <div className="accordion" id="accordionFaqOne">
-                                <div className="accordion-item accordion-active">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-1">
-                                        How do I get started with Ero Edge Technologies ?
-                                    </h5>
-                                    <div id="accordion-1" className="collapse show" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-2">
-                                        What industries does Ero Edge Technologies serve ?
-                                    </h5>
-                                    <div id="accordion-2" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title collapsed" data-toggle="collapse" data-target="#accordion-3">
-                                        What sets Ero Edge apart from other software development companies ?
-                                    </h5>
-                                    <div id="accordion-3" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-4">
-                                        How do you ensure the security of our data and information ?
-                                    </h5>
-                                    <div id="accordion-4" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
-                                        </div>
-                                    </div>
-                                </div>
-                                <div className="accordion-item">
-                                    <h5 className="accordion-title" data-toggle="collapse" data-target="#accordion-5">
-                                        What is the typical timeline for completing a software development project?
-                                    </h5>
-                                    <div id="accordion-5" className="collapse" data-parent="#accordionFaqOne">
-                                        <div className="accordion-content">
-                                            Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>  */}
                             <Accordion>
                                 <div className="accordion-active">
 
                                     <AccordionItem className="accordion-item">
                                         <AccordionItemHeading>
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                <h5 className="contact_faq_heading">
                                                     How do I get started with Ero Edge Technologies ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                            <p className="accordion-content faq_paragraph">
                                                 Getting started is simple. Reach out to us through our contact form, and one of our dedicated team members will connect with you promptly to discuss your requirements and outline the next steps.
                                             </p>
                                         </AccordionItemPanel>
@@ -413,13 +242,13 @@ function Contact() {
                                     <AccordionItem className="accordion-item">
                                         <AccordionItemHeading>
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                <h5 className="contact_faq_heading">
                                                     What industries does Ero Edge Technologies serve ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                            <p className="accordion-content faq_paragraph">
                                                 Ero Edge Technologies caters to a diverse range of industries, including healthcare, finance, e-commerce, and more. Our expertise allows us to tailor solutions to meet the unique challenges of each sector.
                                             </p>
                                         </AccordionItemPanel>
@@ -428,13 +257,13 @@ function Contact() {
                                     <AccordionItem className="accordion-item">
                                         <AccordionItemHeading >
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                <h5 className="contact_faq_heading">
                                                     What sets Ero Edge apart from other software development companies ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                            <p className="accordion-content faq_paragraph">
                                                 At Ero Edge, we stand out through our commitment to innovation, a client-centric approach, and expertise across various domains. Our focus on quality, timely delivery, and continuous improvement sets us apart in the competitive landscape.
                                             </p>
                                         </AccordionItemPanel>
@@ -443,13 +272,13 @@ function Contact() {
                                     <AccordionItem className="accordion-item">
                                         <AccordionItemHeading >
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                <h5 className="contact_faq_heading">
                                                     How do you ensure the security of our data and information ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content" style={{ marginBottom: '-40px' }}>
+                                            <p className="accordion-content faq_paragraph">
                                                 We prioritize the security of your data. Ero Edge Technologies implements robust security measures at every stage of the development process, ensuring the confidentiality and integrity of your information.
                                             </p>
                                         </AccordionItemPanel>
@@ -458,13 +287,13 @@ function Contact() {
                                     <AccordionItem className="accordion-item">
                                         <AccordionItemHeading >
                                             <AccordionItemButton style={{ backgroundColor: "rgb(38, 103, 255, 0.07)" }}>
-                                                <h5 style={{ display: 'flex', paddingLeft: '25px', marginTop: '-30px', fontSize: '18px' }}>
+                                                <h5 className="contact_faq_heading">
                                                     What is the typical timeline for completing a software development project ?
                                                 </h5>
                                             </AccordionItemButton>
                                         </AccordionItemHeading>
                                         <AccordionItemPanel>
-                                            <p className="accordion-content" style={{ marginBottom: '-20px' }}>
+                                            <p className="accordion-content faq_paragraph_last">
                                                 Project timelines can vary based on the complexity and scope of the project. During our initial discussions, we'll provide you with a detailed timeline based on your requirements. Our commitment to timely delivery ensures your project progresses efficiently.
                                             </p>
                                         </AccordionItemPanel>
@@ -516,21 +345,24 @@ function Contact() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -570,16 +402,13 @@ function Contact() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>
             {/* <!--====== Template Footer End ======--> */}
 
         </div>
-
-
-
     );
 }
 

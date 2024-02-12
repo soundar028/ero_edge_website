@@ -24,7 +24,7 @@ function AI() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -44,7 +44,7 @@ function AI() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -84,8 +84,8 @@ function AI() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -97,7 +97,7 @@ function AI() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -126,7 +126,7 @@ function AI() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -175,7 +175,7 @@ function AI() {
                                 <div className="feature-lists">
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon_1" />
+                                            <img src="assets/img/icon/approach.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Our Approach</h4>
@@ -184,7 +184,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="approach" className="custom_img_icon_1" />
+                                            <img src="assets/img/icon/technology.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Technological Expertise</h4>
@@ -193,7 +193,7 @@ function AI() {
                                     </div>
                                     <div className="simple-icon-box icon-left mb-30">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="approach" className="custom_img_icon_1" />
+                                            <img src="assets/img/icon/industrial.svg" alt="approach" className="custom_img_icon_1" />
                                         </div>
                                         <div className="content">
                                             <h4 className="title">Industries We Serve</h4>
@@ -205,7 +205,7 @@ function AI() {
                         </div>
                         <div className="col-lg-6 col-md-10">
                             <div className="feature-img text-lg-left text-center content-mb-md-50" style={{ paddingTop: "20px", marginBottom: "-20px" }} >
-                                <img src="assets/img/service_images/ai_first.svg" alt="artificial_intelligence_first" className="animate-float-bob-y" style={{marginTop:'-30px', marginBottom:'-40px'}}/>
+                                <img src="assets/img/service_images/ai_first.svg" alt="artificial_intelligence_first" className="animate-float-bob-y service_img_align" />
                             </div>
                         </div>
                     </div>
@@ -225,16 +225,16 @@ function AI() {
                             <div className="col-lg-4 col-md-8 col-sm-8 col-11">
                                 <div className="about-contant content-mb-lg-80">
                                     <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ marginTop: "30px", marginBottom: "-60px" }}>
-                                        <img src="assets/img/service_images/ml.svg" alt="machine_learning" className="animate-float-bob-x" style={{marginTop:'-30px', marginBottom:'-40px'}}/>
+                                        <img src="assets/img/service_images/ml.svg" alt="machine_learning" className="animate-float-bob-x service_img_align" />
                                     </div>
                                 </div>
                             </div>
                             <div className="col-lg-8">
                                 <div className="service-boxes justify-content-center custom_row">
-                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp custom_card_align">
                                         <div className="iconic-box custom-iconic-box icon-left mt-30 color-4">
                                             <div className="icon">
-                                                <img src="assets/img/service5.svg" alt="service5" />
+                                                <img src="assets/img/icon/service5.svg" alt="service5" />
                                             </div>
                                             <div className="content ">
                                                 <h5 className="title">Machine Learning Solutions</h5>
@@ -242,10 +242,10 @@ function AI() {
                                             </div>
                                         </div>
                                     </div>
-                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp custom_card_align">
                                         <div className="iconic-box icon-left mt-30">
                                             <div className="icon">
-                                                <img src="assets/img/nlp.svg" alt="nlp" />
+                                                <img src="assets/img/icon/nlp.svg" alt="nlp" />
                                             </div>
                                             <div className="content">
                                                 <h4 className="title">Natural Language Processing</h4>
@@ -253,7 +253,7 @@ function AI() {
                                             </div>
                                         </div>
                                     </div>
-                                    <div className="col-md-6 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                                    <div className="col-md-6 col-sm-6 wow fadeInUp custom_card_align" >
                                         <div className="iconic-box icon-left mt-30">
                                             <div className="icon">
                                                 <img src="assets/img/icon/laptop.png" alt="laptop" />
@@ -276,10 +276,10 @@ function AI() {
                         <h2 className="title">Key Features</h2>
                     </div>
                     <div className="row justify-content-center">
-                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp custom_card_align" >
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/data_driven.svg" alt="data_driven" />
+                                    <img src="assets/img/icon/data_driven.svg" alt="data_driven" />
                                 </div>
                                 <div className="content">
                                     <h5 className="title">Data-driven Insights</h5>
@@ -287,10 +287,10 @@ function AI() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp custom_card_align">
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/automations.png" alt="automation" />
+                                    <img src="assets/img/icon/automations.png" alt="automation" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Automation</h4>
@@ -298,10 +298,10 @@ function AI() {
                                 </div>
                             </div>
                         </div>
-                        <div className="col-lg-5 col-sm-6 wow fadeInUp" style={{ display: "flex" }}>
+                        <div className="col-lg-5 col-sm-6 wow fadeInUp custom_card_align">
                             <div className="iconic-box icon-left mt-30">
                                 <div className="icon">
-                                    <img src="assets/img/customize.svg" alt="customize" />
+                                    <img src="assets/img/icon/customize.svg" alt="customize" />
                                 </div>
                                 <div className="content">
                                     <h4 className="title">Personalization</h4>
@@ -376,21 +376,24 @@ function AI() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -429,7 +432,7 @@ function AI() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By   <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>

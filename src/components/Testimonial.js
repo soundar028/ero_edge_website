@@ -33,18 +33,18 @@ function Testimonial() {
                             <div className="testimonial-area content-l-spacing">
                                 <div className="section-heading mb-50">
                                     <h2 className="title">What’s Clients Say</h2>
-                                    <span className="tagline">Best SEO Optimization Agency</span>
+                                    <span className="tagline">Code with Passion, Serve with Precision.</span>
                                 </div>
                                 <Slick {...settings}>
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                            "Working with Ero Edge has been a game-changer for our project. Their commitment to excellence and timely delivery is commendable. The team's expertise and dedication have significantly contributed to the success of our collaboration."
+                                                "Working with Ero Edge has been a game-changer for our project. Their commitment to excellence and timely delivery is commendable. The team's expertise and dedication have significantly contributed to the success of our collaboration."
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo" style={{marginRight:'-3px'}}>
-                                            <img src="assets/img/testimonial/eternls.png" alt="eternl" style={{marginLeft:'-30px'}}/>
+                                            <div className="author-photo client_heading_align">
+                                                <img src="assets/img/testimonial/eternls.png" alt="eternl" className="client_img_align"/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Dr. Veeraragavan</h4>
@@ -55,12 +55,12 @@ function Testimonial() {
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                            "Ero Edge has consistently delivered outstanding results within the agreed-upon timelines. Their dedication to meeting deadlines without compromising on quality is truly commendable. Working with Ero Edge has been a smooth and rewarding experience for our team."
+                                                "Ero Edge has consistently delivered outstanding results within the agreed-upon timelines. Their dedication to meeting deadlines without compromising on quality is truly commendable. Working with Ero Edge has been a smooth and rewarding experience for our team."
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo" style={{marginRight:'-3px'}}>
-                                            <img src="assets/img/testimonial/ero_impexs.png" alt="ero_impex" style={{marginLeft:'-30px'}}/>
+                                            <div className="author-photo client_heading_align">
+                                                <img src="assets/img/testimonial/ero_impexs.png" alt="ero_impex" className="client_img_align"/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. Sankar Nagarajan</h4>
@@ -71,12 +71,12 @@ function Testimonial() {
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                            "Ero Edge has been instrumental in bringing our vision to life. The prompt completion of our project by the Ero Edge team has been crucial to its success. Their efficient communication and top-notch work make them a reliable partner in any endeavor."
+                                                "Ero Edge has been instrumental in bringing our vision to life. The prompt completion of our project by the Ero Edge team has been crucial to its success. Their efficient communication and top-notch work make them a reliable partner in any endeavor."
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo" style={{marginRight:'-10px'}}>
-                                            <img src="assets/img/testimonial/profiles.jpg" alt="profile" style={{marginLeft:'-30px'}}/>
+                                            <div className="author-photo" style={{ marginRight: '-10px' }}>
+                                                <img src="assets/img/testimonial/profiles.jpg" alt="profile" className="client_img_align"/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. SanthoseKumar</h4>
@@ -87,12 +87,12 @@ function Testimonial() {
                                     <div className="testimonial-item">
                                         <div className="content">
                                             <p>
-                                            "Ero Edge and the team have exceeded our expectations in every aspect. Their professionalism and attention to detail shine through in their work. We are truly grateful for the on-time delivery and the exceptional quality of the results."
+                                                "Ero Edge and the team have exceeded our expectations in every aspect. Their professionalism and attention to detail shine through in their work. We are truly grateful for the on-time delivery and the exceptional quality of the results."
                                             </p>
                                         </div>
                                         <div className="author">
-                                            <div className="author-photo" style={{marginRight:'-3px'}}>
-                                            <img src="assets/img/testimonial/profiles.jpg" alt="profile" style={{marginLeft:'-30px'}}/>
+                                            <div className="author-photo client_heading_align">
+                                                <img src="assets/img/testimonial/profiles.jpg" alt="profile" className="client_img_align"/>
                                             </div>
                                             <div className="author-info">
                                                 <h4 className="name">Mr. Sengotuvel </h4>

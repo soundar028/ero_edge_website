@@ -20,7 +20,7 @@ function Privacy() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -35,7 +35,7 @@ function Privacy() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -75,8 +75,8 @@ function Privacy() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -88,7 +88,7 @@ function Privacy() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -117,7 +117,7 @@ function Privacy() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -136,12 +136,12 @@ function Privacy() {
             {/* <!--====== End Header ======-->*/}
 
             {/* <!--====== Privacy policy start ======--> */}
-            <section className="custom_hero_area_one">
+            <section className="custom_hero_area_one privacy_bottom_align">
                 <div className="container">
-                    <div className="row">
+                    <div className="justify-content-center">
                         <div className="hero-contet">
                             <div>
-                                <h1>Disclaimer</h1>
+                                <h3>Disclaimer</h3>
                                 <br></br>
                                 <p>This Portal/Website & contents of this Portal/Website are owned,
                                     updated and maintained by Ero Edge Technologies Private Limited,
@@ -162,7 +162,7 @@ function Privacy() {
                             </div>
                             <   br></br>
                             <div>
-                                <h1>Privacy Policy</h1>
+                                <h3>Privacy Policy</h3>
                                 <br></br>
                                 <p>
                                     The Portal/Website does not automatically capture any specific personal information from you,
@@ -178,7 +178,7 @@ function Privacy() {
                             </div>
                             <br></br>
                             <div>
-                                <h1>Linking Policy – Links to external websites/portals & vice-versa</h1>
+                                <h3>Linking Policy – Links to external websites/portals & vice-versa</h3>
                                 <br></br>
                                 <p>
                                     At some places in this Portal/Website, you shall find links to other websites/portals. These links have been placed for your convenience.
@@ -195,7 +195,7 @@ function Privacy() {
                             </div>
                             <br></br>
                             <div>
-                                <h1>Copyrights & Trademarks</h1>
+                                <h3>Copyrights & Trademarks</h3>
                                 <br></br>
                                 <p>
                                     Any of the Copyrights/Trademarks, logos, service marks, collective marks, design rights or similar rights that are mentioned, used or cited in this website are the property of their respective owners.
@@ -233,21 +233,24 @@ function Privacy() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo_1.png" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo_1.png" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -286,7 +289,7 @@ function Privacy() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>

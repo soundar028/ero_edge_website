@@ -24,7 +24,7 @@ function Home() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -45,7 +45,7 @@ function Home() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -83,16 +83,10 @@ function Home() {
                                 </li>
 
                                 <li className="d-xl-none">
-                                    {/* <div className="navbar-toggler">
-                                        <span></span>
-                                        <span></span>
-                                        <span></span>
-                                    </div> */}
-
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                        <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -104,7 +98,7 @@ function Home() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -133,7 +127,7 @@ function Home() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -148,47 +142,6 @@ function Home() {
                         </div>
                     </div>
                 </div>
-
-                {/* <!-- Mobile Menu --> */}
-
-                {/* <div className="slide-panel mobile-slide-panel">
-                    <div className="panel-overlay"></div>
-                    <div className="panel-inner">
-                        <div className="panel-logo">
-                            <img src="assets/img/logo.png" alt="" />
-                        </div>
-                        <nav className="mobile-menu">
-                            <ul className="primary-menu">
-                                <li>
-                                    <Link to="/Home" className="active">Home</Link>
-                                </li>
-                                <li>
-                                    <Link to="#">Services</Link>
-                                    <ul className="submenu">
-                                        <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
-                                        <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
-                                        <li><Link to="/ML">Machine Learning (ML)</Link></li>
-                                        <li><Link to="/Digital">Digital Marketing</Link></li>
-                                    </ul>
-                                </li>
-                                <li>
-                                    <Link to="/Careers">Careers</Link>
-                                </li>
-                                <li>
-                                    <Link to="/About">About Us</Link>
-                                </li>
-                                <li>
-                                    <Link to="/Contact" className="template-btn">
-                                        Contact Us
-                                        <i className="far fa-long-arrow-right"></i>
-                                    </Link>
-                                </li>
-                            </ul>
-                        </nav>
-                    </div>
-                </div> */}
             </header>
 
             {/* <!--====== End Header ======-->
@@ -225,33 +178,6 @@ function Home() {
 
             {/* <!--====== End Hero Area ======--> */}
 
-
-            {/* <!--====== Start Hero Area ======--> */}
-            {/* <section class="hero-area-one">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6 col-md-10">
-                    <div class="hero-content">
-                        <h1 class="hero-title wow fadeInDown" data-wow-delay="0.3s">
-                            Best SEO  Optimization Agency
-                        </h1>
-                        <a href="#" class="template-btn wow fadeInUp" data-wow-delay="0.4s">
-                            Let’s Talk About SEO <i class="far fa-long-arrow-right"></i>
-                        </a>
-                        <p class="wow fadeInUp" data-wow-delay="0.5s">
-                            Quis autem vel eum iure reprehenderit qui in ea voluptate velit esse quam nihil molestiae consequatur
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="hero-img d-none d-lg-block wow fadeInRight" data-wow-delay="0.3s">
-            <img src="assets/img/hero/hero-illustration-one.png" alt="Illustration" />
-        </div>
-    </section> */}
-            {/* <!--====== End Hero Area ======-->     */}
-
-
             {/* <!--====== About Area Start ======--> */}
 
             <section className="about-section section-gap bg-color-secondary section-animate-icons">
@@ -273,7 +199,7 @@ function Home() {
                                     </div>
                                     <div className="content">
                                         <p>
-                                            Embark on a digital journey where creativity meets functionality. Unleash the potential of your projects with our leading-edge software solutions.
+                                            Embark on a digital journey where creativity meets functionality. Unleash the potential of your ideas with our leading-edge software solutions.
                                         </p>
                                     </div>
                                 </div>
@@ -297,7 +223,7 @@ function Home() {
             {/* <!--====== About Area End ======-->
 
     <!--====== Service Section Start ======--> */}
-            <section className="service-section section-gap bg-color-primary-7 bg-cover-center overflow-hidden" style={{ backgroundImage: "url(assets/img/service-bg-2.jpg)" }}>
+            <section className="service-section section-gap bg-color-primary-7 bg-cover-center overflow-hidden" style={{ backgroundImage: "url(assets/img/hero/service-bg-2.jpg)" }}>
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Services We Offer</h2>
@@ -306,33 +232,33 @@ function Home() {
                     <div className="row align-items-center justify-content-center">
                         <div className="col-lg-12">
                             <div className="justify-content-center custom_row">
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.1s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Software">
                                             <div className="icon">
-                                                <img src="assets/img/service1.svg" alt="service_1" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service1.svg" alt="service_1" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Software Development</h4>
                                             <p>Crafting code that transforms concepts into seamless software solutions.</p>
                                         </Link>
                                     </div>
                                 </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.2s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Web_app">
                                             <div className="icon">
-                                                <img src="assets/img/service2.svg" alt="service_2" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service2.svg" alt="service_2" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Web Application Development</h4>
                                             <p>Empowering businesses with dynamic and intuitive web applications.</p>
                                         </Link>
                                     </div>
                                 </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.3s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Mobile_app">
                                             <div className="icon">
-                                                <img src="assets/img/service3.svg" alt="service_3" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service3.svg" alt="service_3" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Mobile Application Development</h4>
                                             <p>Innovative mobile app development for a connected and mobile-first world.</p>
@@ -341,33 +267,33 @@ function Home() {
                                 </div>
                             </div>
                             <div className="service-boxes justify-content-center custom_row">
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.4s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.4s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/AI">
                                             <div className="icon">
-                                                <img src="assets/img/service4.svg" alt="service_4" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service4.svg" alt="service_4" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Artificial Intelligence (AI)</h4>
                                             <p>Harnessing the power of Artificial Intelligence for intelligent solutions.</p>
                                         </Link>
                                     </div>
                                 </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.5s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.5s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/ML">
                                             <div className="icon">
-                                                <img src="assets/img/service5.svg" alt="service_5" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service5.svg" alt="service_5" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Machine Learning (ML)</h4>
                                             <p>Pioneering solutions with cutting-edge Machine Learning algorithms.</p>
                                         </Link>
                                     </div>
                                 </div>
-                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.6s" style={{ display: 'flex' }}>
+                                <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.6s">
                                     <div className="fancy-iconic-box mt-30">
                                         <Link to="/Digital">
                                             <div className="icon">
-                                                <img src="assets/img/service6.svg" alt="service_6" className="custom_img_icon" />
+                                                <img src="assets/img/icon/service6.svg" alt="service_6" className="custom_img_icon" />
                                             </div>
                                             <h4 className="title">Digital marketing</h4>
                                             <p>Driving digital success through strategic and impactful marketing.</p>
@@ -388,7 +314,7 @@ function Home() {
                 <div className="container">
                     <div className="section-heading text-center mb-30">
                         <h2 className="title">Working Process</h2>
-                        <span className="tagline">Best SEO Optimization Agency</span>
+                        <span className="tagline">Innovate, Elevate, Code Great!</span>
                     </div>
                     <div className="fancy-step-boxes">
                         <div className="single-step-box wow fadeInUp" data-wow-delay="0.3s">
@@ -489,21 +415,24 @@ function Home() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -543,7 +472,7 @@ function Home() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By   <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>

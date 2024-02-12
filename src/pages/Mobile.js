@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Preloaders from "../components/Preloaders";
 
 
-function Web_app() {
+function Mobile() {
 
     const [isMenuOpen, setMenuOpen] = useState(false);
     const [isSubMenuOpen, setSubMenuOpen] = useState(false);
@@ -22,7 +22,7 @@ function Web_app() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
@@ -42,7 +42,7 @@ function Web_app() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -82,8 +82,8 @@ function Web_app() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -95,7 +95,7 @@ function Web_app() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -108,8 +108,8 @@ function Web_app() {
                                                                 {isSubMenuOpen && (
                                                                     <ul className="custom-submenu">
                                                                         <li><Link to="/Software">Software Development</Link></li>
-                                                                        <li><Link to="/Web_app" className="active">Web Application Development</Link></li>
-                                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
+                                                                        <li><Link to="/Mobile_app" className="active">Mobile Application Development</Link></li>
                                                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                                                         <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -124,7 +124,7 @@ function Web_app() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -147,77 +147,76 @@ function Web_app() {
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-md-6">
-                            <h2 className="page-title">Web Application Development</h2>
+                            <h2 className="page-title">Mobile Application Development</h2>
                         </div>
                         <div className="col-md-6">
                             <ul className="breadcrumb-nav">
                                 <li><Link to="/Home">Home</Link></li>
-                                <li>Web Application Development</li>
+                                <li>Mobile Application Development</li>
                             </ul>
                         </div>
                     </div>
                 </div>
             </section>
-            {/* <!--====== Page Title Area End ======--> */}
-
-            {/* <!--====== Service Area Started ======--> */}
+            {/* <!--====== Page Title Area End ======-->
+        
+            <!--====== Service Area Started ======--> */}
             <section className="service-top-area section-gap">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
+                        <div className="col-lg-6 col-md-9 col-sm-10">
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/service_images/mobile_application_development.jpg" alt="mobile_application_development" className="animate-float-bob-y" style={{ marginTop: '-30px', marginBottom: '-40px' }} />
+                            </div>
+                        </div>
                         <div className="col-lg-6 col-md-10">
                             <div className="service-top-content pl-xl-4">
                                 <div className="section-heading mb-50">
-                                    <h2 className="title">We’re Very Experience In Web Application Development</h2>
-                                    <span className="tagline">Explore the future of digital interactivity with our Web Application Development Services. At Ero Edge Technologies, we specialize in creating dynamic and feature-rich web applications that elevate your online presence and engage your audience effectively. </span>
+                                    <h2 className="title">We’re Very Experience In Mobile Application Development</h2>
+                                    <span className="tagline">Embark on a journey of mobile innovation with Ero Edge Technologies. Our Mobile Application Development Services are designed to turn your app ideas into reality, creating engaging and user-friendly experiences that resonate with your audience.</span>
                                 </div>
-                                <ul className="icon-bordered-list ">
+                                <ul className="icon-bordered-list">
                                     <li className="wow fadeInUp" data-wow-delay="0.3s">
                                         <div className="icon">
-                                            <img src="assets/img/approach.svg" alt="approach" className="custom_img_icon" />
+                                            <img src="assets/img/icon/approach.svg" alt="approach" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
-                                            <h5 className="title">Our Approach</h5>
-                                            <p>Our web application development process is driven by a commitment to delivering innovative solutions that align with your business objectives. We believe in creating not just applications but immersive experiences for users.</p>
+                                            <h5 className="title">Our Approach </h5>
+                                            <p>At Ero Edge, we follow a comprehensive mobile app development approach, blending creativity, functionality, and cutting-edge technology. We collaborate closely with clients to understand their vision and deliver applications that stand out in the competitive mobile landscape.</p>
                                         </div>
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.4s">
                                         <div className="icon">
-                                            <img src="assets/img/technology.svg" alt="technology" className="custom_img_icon" />
+                                            <img src="assets/img/icon/technology.svg" alt="technology" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
-                                            <h5 className="title">Technological Expertise</h5>
-                                            <p>We leverage the latest technologies and frameworks to build scalable and robust web applications. Our expertise encompasses a wide range of programming languages, ensuring versatility in our solutions.</p>
+                                            <h5 className="title">Technological Expertise </h5>
+                                            <p>Our team of developers is well-versed in the latest mobile technologies and frameworks, ensuring that your mobile app is not just current but positioned for future success.</p>
                                         </div>
                                     </li>
                                     <li className="wow fadeInUp" data-wow-delay="0.5s">
                                         <div className="icon">
-                                            <img src="assets/img/industrial.svg" alt="industrial" className="custom_img_icon" />
+                                            <img src="assets/img/icon/industrial.svg" alt="industrial" className="custom_img_icon" />
                                         </div>
                                         <div className="content">
-                                            <h5 className="title">Industries We Serve</h5>
-                                            <p>Our web applications have made an impact across various industries, including healthcare, finance, e-commerce, and more. We understand the unique challenges each sector faces and tailor our solutions accordingly.</p>
+                                            <h5 className="title">Industries We Serve </h5>
+                                            <p>From healthcare and finance to entertainment and e-commerce, our mobile applications have made an impact across diverse industries. We understand the unique demands of each sector and tailor our solutions accordingly.</p>
                                         </div>
                                     </li>
                                 </ul>
                             </div>
                         </div>
-                        <div className="col-lg-6 col-md-9 col-sm-10">
-                            <div className="service-illustration pr-lg-4 content-mb-md-50" style={{ paddingTop: "50px", marginBottom: "-30px" }} >
-                                <img src="assets/img/service_images/web_application_development.svg" alt="web_application_development" className="animate-float-bob-y" />
-                            </div>
-                        </div>
                     </div>
                 </div>
             </section>
-            {/* <!--====== Service Area End ======--> */}
+            {/* <!--====== Service Area End ======-->
 
 
-            {/* <!--====== Process Section Start ======--> */}
-            <section className="process-section section-gap bg-color-primary-7 bg-cover-center" style={{ backgroundImage: "url(assets/img/service-bg-2.jpg)" }}>
+      {/* <!--====== Process Section Start ======--> */}
+            <section className="section-gap bg-cover-center" style={{ backgroundImage: "url(assets/img/hero/service-bg-2.jpg)" }}>
                 <div className="container">
                     <div className="section-heading mb-50 text-center">
-                        <h2 className="title">Web Application Development</h2>
-                        <span className="tagline">Web Application Development Providers</span>
+                        <h2 className="title">Mobile Application Development</h2>
                     </div>
                     <div className="#">
                         <div className="wow fadeInUp" data-wow-delay="0.3s">
@@ -228,33 +227,32 @@ function Web_app() {
                                             <h2 className="title">Services Offered</h2>
                                         </div>
                                         <div className="row justify-content-center">
-                                            <div className="col-lg-4 col-md-8">
-                                                <div className="about-contant content-mb-lg-80" style={{ marginBottom: '30px' }}>
-                                                    <div className="process-img">
-                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.1s">
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">IOS and Android Development </h4>
+                                                            <p>Expertise in crafting seamless applications for both major platforms.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.2s">
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Cross-Platform Solutions</h4>
+                                                            <p>Develop once, deploy everywhere with efficient cross-platform applications.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.3s">
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">Native App Development </h4>
+                                                            <p>Tailored solutions that harness the full potential of each platform.</p>
+                                                        </div>
                                                     </div>
                                                 </div>
                                             </div>
-                                            <br></br>
-                                            <div className="col-lg-8">
-                                                <div className="service-boxes justify-content-center custom_row">
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-1">
-                                                            <h4 className="title">Custom Web Applications </h4>
-                                                            <p>Tailored solutions to meet the unique requirements of your business.</p>
-                                                        </div>
-                                                    </div>
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-4">
-                                                            <h4 className="title">Responsive Design </h4>
-                                                            <p>Ensuring seamless user experiences across various devices and screen sizes.</p>
-                                                        </div>
-                                                    </div>
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-3">
-                                                            <h4 className="title">E-commerce Solutions</h4>
-                                                            <p>Powerful and secure platforms for online business success.</p>
-                                                        </div>
+                                            <div className="col-lg-4 col-md-8">
+                                                <div className="about-contant content-mb-lg-80" style={{ marginTop: '30px', marginBottom: '30px' }}>
+                                                    <div className="process-img">
+                                                        <img src="assets/img/illustrations/process-1.png" alt="" />
                                                     </div>
                                                 </div>
                                             </div>
@@ -264,33 +262,32 @@ function Web_app() {
                                             <h2 className="title "> Key Features</h2>
                                         </div>
                                         <div className="row justify-content-center">
-                                            <div className="col-lg-8">
-                                                <div className="service-boxes justify-content-center custom_row">
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.1s" style={{ display: 'flex' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-1">
-                                                            <h4 className="title">User-Centric Design </h4>
-                                                            <p>Intuitive interfaces that enhance user engagement and satisfaction.</p>
-                                                        </div>
-                                                    </div>
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.2s" style={{ display: 'flex' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-4">
-                                                            <h4 className="title">Scalability </h4>
-                                                            <p>Web applications designed to grow with your business and handle increased demand.</p>
-                                                        </div>
-                                                    </div>
-                                                    <div className="col-lg-6 col-md-6 col-sm-8 col-11 wow fadeInUp" data-wow-delay="0.3s" style={{ display: 'flex', paddingBottom: '50px' }}>
-                                                        <div className="fancy-iconic-box mt-30 color-3">
-                                                            <h4 className="title">Security</h4>
-                                                            <p>Robust security measures to protect sensitive data and user information.</p>
-                                                        </div>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                            <br></br>
-                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11">
+                                            <div className="col-lg-4 col-md-8 col-sm-8 col-11" style={{ marginTop: '30px', marginBottom: '-30px' }}>
                                                 <div className="about-contant content-mb-lg-80">
                                                     <div className="process-img">
                                                         <img src="assets/img/illustrations/process-2.png" alt="" />
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div className="col-lg-8">
+                                                <div className="service-boxes justify-content-center custom_row">
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.1s">
+                                                        <div className="fancy-iconic-box mt-30 color-1">
+                                                            <h4 className="title">Intuitive User Interfaces  </h4>
+                                                            <p>User-friendly designs that enhance the overall user experience.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.2s">
+                                                        <div className="fancy-iconic-box mt-30 color-4">
+                                                            <h4 className="title">Performance Optimization </h4>
+                                                            <p>Mobile applications that run smoothly and efficiently on various devices.</p>
+                                                        </div>
+                                                    </div>
+                                                    <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.3s">
+                                                        <div className="fancy-iconic-box mt-30 color-3">
+                                                            <h4 className="title">Scalability</h4>
+                                                            <p>Grow your user base without compromising performance or user satisfaction.</p>
+                                                        </div>
                                                     </div>
                                                 </div>
                                             </div>
@@ -299,46 +296,46 @@ function Web_app() {
                                 </section>
                             </div>
                         </div>
-
-                        {/*<!--====== Process Sectoion-2 Start ======--> */}
-
-                        <section className="call-to-action bg-color-primary section-animate-icons">
-                            <div className="container">
-                                <div className="row align-items-center justify-content-center">
-                                    <div className="col-lg-10 col-md-10">
-                                        <div className="cta-content">
-                                            <h1 className="#">
-                                                Why Choose Ero Edge for Web Application Development
-                                            </h1>
-                                            <br></br>
-                                            <h3>Innovative Solutions </h3>
-                                            <p className="custom-cta-note">
-                                                We bring creativity and innovation to every web application project.
-                                            </p>
-                                            <br></br>
-                                            <h3>Timely Delivery </h3>
-                                            <p className="custom-cta-note">
-                                                Our commitment to deadlines ensures your project is delivered on schedule.
-                                            </p>
-                                            <br></br>
-                                            <h3>Customer Satisfaction </h3>
-                                            <p className="custom-cta-note">
-                                                Satisfied clients speak to the success of our web application development services.
-                                            </p>
-                                            <br></br>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </section>
-                        {/* <!--====== Process section-2 End ======--> */}
                     </div>
                 </div>
             </section>
             {/* <!--====== Process Section End ======--> */}
 
 
-            {/*<!--====== Call To Action Start ======--> */}
+            {/* <!--====== Service Section-2 Start ======--> */}
+
+            <section className="service-section section-gap" style={{ marginBottom: "-50px" }}>
+                <div className="container">
+                    <div className="row justify-content-center">
+                        <div className="col-lg-4 col-md-8">
+                            <div className="about-contant content-mb-lg-80">
+                                <div className="section-heading mb-20">
+                                    <h2 className="title">Why Choose Ero Edge for Mobile Application Development</h2>
+                                </div>
+                                <ul className="circle-list mb-40 mt-30 wow fadeInUp">
+                                    <li>Innovative Design </li>
+                                    <p>Creative and eye-catching app designs that set your application apart.</p>
+                                    <br></br>
+                                    <li>Timely Delivery</li>
+                                    <p>We value your time and ensure that your mobile app is delivered within the agreed-upon timeframe.</p>
+                                    <br></br>
+                                    <li>Client-Centric Approach </li>
+                                    <p>Your goals and vision guide our development process, ensuring your complete satisfaction.</p>
+                                </ul>
+                            </div>
+                        </div>
+                        <div className="col-lg-6 col-md-9 col-sm-10" style={{ marginTop: '-30px' }}>
+                            <div className="service-illustration pr-lg-4 content-mb-md-50">
+                                <img src="assets/img/illustrations/service-illustration.png" alt="service-illustration" className="animate-float-bob-x" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* <!--====== Service  Section-2 End ======--> */}
+
+            {/* <!--====== Call To Action Start ======--> */}
             <section className="call-to-action bg-color-secondary section-animate-icons">
                 <div className="container">
                     <div className="row align-items-center justify-content-center">
@@ -349,8 +346,8 @@ function Web_app() {
                         </div>
                         <div className="col-lg-7 col-md-10">
                             <div className="cta-content">
-                                <h2 className="title">Ready to Elevate Your Online Presence ?</h2>
-                                <p className="subtitle">Contact us today to discuss your web application development needs and discover the potential for digital growth and success.</p>
+                                <h2 className="title">Ready to Transform Your Mobile Presence ?</h2>
+                                <p className="subtitle">Contact us today to discuss your mobile application development needs and discover how our expertise can propel your app to success in the mobile market.</p>
                                 <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
@@ -365,9 +362,9 @@ function Web_app() {
                     <img src="assets/img/shape/cta-shape.png" alt="Shape" />
                 </div>
             </section>
-            {/* <!--====== Call To Action End ======--> */}
-
-            {/* <!--====== Template Footer Start ======--> */}
+            {/* <!--====== Call To Action End ======-->
+        
+            <!--====== Template Footer Start ======--> */}
             <footer className="template-footer">
                 <div className="container">
                     <div className="footer-widgets-area">
@@ -376,21 +373,24 @@ function Web_app() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -399,7 +399,7 @@ function Web_app() {
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
                                         <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                        <li><Link to="/Web_app">Web Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                         <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -429,7 +429,7 @@ function Web_app() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By  <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>
@@ -440,4 +440,4 @@ function Web_app() {
     );
 }
 
-export default Web_app;
+export default Mobile

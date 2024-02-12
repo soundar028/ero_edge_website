@@ -22,14 +22,14 @@ function Careers() {
         setMenuOpen(false);
     };
 
-    {/*landing page opens at the top of the page*/ }
+    /*landing page opens at the top of the page*/
     useEffect(() => {
         window.scrollTo(0, 0);
     }, []);
 
     return (
 
-        <div className="contact-info-section section-gap bg-cover-center">
+        <div>
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}
@@ -41,7 +41,7 @@ function Careers() {
                         <div className="header-left">
                             <div className="site-logo">
                                 <Link to="/Home">
-                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
+                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_design" />
                                 </Link>
                             </div>
                             <nav className="nav-menu d-none d-xl-block">
@@ -81,8 +81,8 @@ function Careers() {
                                 <li className="d-xl-none">
                                     {/* Mobile-menu */}
                                     <div className="#" onClick={toggleMenu}>
-                                    <div className="navbar-toggler" style={{ width: '50px', height: '40px' }}>
-                                            <span style={{ marginTop: '-2px' }}></span>
+                                        <div className="navbar-toggler hamburger_align">
+                                            <span className="hamburger_span_align"></span>
                                             <span></span>
                                             <span></span>
                                         </div>
@@ -94,7 +94,7 @@ function Careers() {
                                                     <i className="fal fa-times"></i>
                                                 </div>
                                                 <div className="custom-panel-logo">
-                                                    <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
+                                                    <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_menu_design" />
                                                 </div>
                                                 <div>
                                                     <nav className="mobile-menu">
@@ -123,7 +123,7 @@ function Careers() {
                                                             </li>
                                                         </ul>
                                                         <div>
-                                                            <Link to="/Contact" className="template-btn" style={{ marginLeft: "25px", marginTop: "5px" }}>
+                                                            <Link to="/Contact" className="template-btn hamburger_contact_btn_align">
                                                                 Contact Us
                                                                 <i className="far fa-long-arrow-right"></i>
                                                             </Link>
@@ -160,21 +160,21 @@ function Careers() {
             {/* <!--====== Page Title Area End ======-->
         
             <!--====== Careers Info Start ======--> */}
-            <section className="contact-info-section section-gap" >
+            <section className="contact-info-section section-gap bg-cover-center careers_bg">
                 <div className="container">
                     <div className="row justify-content-lg-between justify-content-center">
                         <div className="col-xl-5 col-lg-6 col-md-10">
                             <div className="section-heading mb-30" style={{ marginBottom: '-20px' }}>
                                 <h2 className="title">Learn and Grow As A Ero Edge!</h2>
                                 <br></br>
-                                <h4 style={{ color: '#2667ff'}}>Unleash your full potential at Ero Edge Technologies in the company
+                                <h4 style={{ color: '#2667ff' }}>Unleash your full potential at Ero Edge Technologies in the company
                                     of an impeccably talented team, and with the constant support of our experienced leadership.</h4>
                             </div>
                             {/* <!--====== Open position Section Start ======--> */}
                         </div>
-                        <div className="col-lg-6 col-md-9" style={{ marginBottom: '-50px' }}>
+                        <div className="col-lg-6 col-md-9" style={{ marginBottom: '-30px' }}>
                             <div className="contact-img text-lg-right text-center content-mt-md-50">
-                                <img src="assets/img/service_images/careers.png" alt="careers"/>
+                                <img src="assets/img/service_images/careers.png" alt="careers" />
                             </div>
                         </div>
                     </div>
@@ -182,101 +182,101 @@ function Careers() {
             </section>
             {/* <!--====== Careers Info End ======--> */}
 
-            {/* <!--====== Openings Started ======--> */}
-            <div>
+            {/* <!--====== Openings Position Start ======--> */}
+            <div className="bg-cover-center careers_bg">
                 <div className="section-heading mb-30 container" >
                     <h2 className="title"> Explore Open Positions ! </h2>
                 </div>
                 <div className="custom_grid_container justify-content-center">
-                    <div className="col-lg-5 col-md-10" style={{ backgroundColor: '#0b1460'}}>
+                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title" style={{ color: 'white', paddingBottom: '10px' }}>Artificial Intelligence</h5>
-                                    <div style={{ color: 'white', paddingBottom: '10px' }}>
-                                        <i className="fal fa-map-marker-alt"> Erode</i> 
-                                        <i className="fal fa-briefcase" style={{paddingLeft: '20px'}}> 1 +Years</i>
+                                    <h5 className="title careers_card_heading_div_bg_align">Artificial Intelligence</h5>
+                                    <div className="careers_card_heading_div_bg_align">
+                                        <i className="fal fa-map-marker-alt"></i> Erode
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <p style={{ borderTop: '3px solid #bbb', paddingBottom: '10px', marginTop: '-30px'}}></p>
-                        <Link to="mailto:support@hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg" style={{padding : '15px', marginLeft: '20px'}}>
-                                Apply Now
-                                <i className="far fa-long-arrow-right"></i>
-                         </Link>
+                        <p className="careers_card_p_tag_line"></p>
+                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
+                            Apply Now
+                            <i className="far fa-long-arrow-right"></i>
+                        </Link>
                     </div>
-                    <div className="col-lg-5 col-md-10" style={{ backgroundColor: '#0b1460',  paddingBottom:'10px' }}>
+                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title" style={{ color: 'white', paddingBottom: '10px' }}>Machine Learning</h5>
-                                    <div style={{ color: 'white', paddingBottom: '10px' }}>
-                                        <i className="fal fa-map-marker-alt"> Erode</i> 
-                                        <i className="fal fa-briefcase" style={{paddingLeft: '20px'}}> 1 +Years</i>
+                                    <h5 className="title careers_card_heading_div_bg_align">Machine Learning</h5>
+                                    <div className="careers_card_heading_div_bg_align">
+                                        <i className="fal fa-map-marker-alt"></i> Erode
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <p style={{ borderTop: '3px solid #bbb', paddingBottom: '10px', marginTop: '-30px'}}></p>
-                        <Link to="mailto:support@hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg" style={{padding : '15px', marginLeft: '20px'}}>
-                                Apply Now
-                                <i className="far fa-long-arrow-right"></i>
-                         </Link>
+                        <p className="careers_card_p_tag_line"></p>
+                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
+                            Apply Now
+                            <i className="far fa-long-arrow-right"></i>
+                        </Link>
                     </div>
-                    <div className="col-lg-5 col-md-10" style={{ backgroundColor: '#0b1460',  paddingBottom:'10px' }}>
+                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title" style={{ color: 'white', paddingBottom: '10px' }}>Mobile Application Development</h5>
-                                    <div style={{ color: 'white', paddingBottom: '10px' }}>
-                                        <i className="fal fa-map-marker-alt"> Erode</i> 
-                                        <i className="fal fa-briefcase" style={{paddingLeft: '20px'}}> 1 +Years</i>
+                                    <h5 className="title careers_card_heading_div_bg_align">Mobile Application Development</h5>
+                                    <div className="careers_card_heading_div_bg_align">
+                                        <i className="fal fa-map-marker-alt"></i> Erode
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <p style={{ borderTop: '3px solid #bbb', paddingBottom: '10px', marginTop: '-30px'}}></p>
-                        <Link to="mailto:support@hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg" style={{padding : '15px', marginLeft: '20px'}}>
-                                Apply Now
-                                <i className="far fa-long-arrow-right"></i>
-                         </Link>
+                        <p className="careers_card_p_tag_line"></p>
+                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
+                            Apply Now
+                            <i className="far fa-long-arrow-right"></i>
+                        </Link>
                     </div>
-                    <div className="col-lg-5 col-md-10" style={{ backgroundColor: '#0b1460', paddingBottom:'10px'}}>
+                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title" style={{ color: 'white', paddingBottom: '10px' }}>Web Application Development</h5>
-                                    <div style={{ color: 'white', paddingBottom: '10px' }}>
-                                        <i className="fal fa-map-marker-alt"> Erode</i> 
-                                        <i className="fal fa-briefcase" style={{paddingLeft: '20px'}}> 1 +Years</i>
+                                    <h5 className="title careers_card_heading_div_bg_align">Web Application Development</h5>
+                                    <div className="careers_card_heading_div_bg_align">
+                                        <i className="fal fa-map-marker-alt"></i> Erode
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <p style={{ borderTop: '3px solid #bbb', paddingBottom: '10px', marginTop: '-30px'}}></p>
-                        <Link to="mailto:support@hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg" style={{padding : '15px', marginLeft: '20px'}}>
-                                Apply Now
-                                <i className="far fa-long-arrow-right"></i>
-                         </Link>
+                        <p className="careers_card_p_tag_line"></p>
+                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
+                            Apply Now
+                            <i className="far fa-long-arrow-right"></i>
+                        </Link>
                     </div>
-                    <div className="col-xl-5 col-lg-4 col-md-10" style={{ backgroundColor: '#0b1460', paddingBottom:'10px'}}>
+                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title" style={{ color: 'white', paddingBottom: '10px' }}>Third Party Aplication</h5>
-                                    <div style={{ color: 'white', paddingBottom: '10px' }}>
-                                        <i className="fal fa-map-marker-alt"> Erode</i> 
-                                        <i className="fal fa-briefcase" style={{paddingLeft: '20px'}}> 1 +Years</i>
+                                    <h5 className="title careers_card_heading_div_bg_align">Third Party Application</h5>
+                                    <div className="careers_card_heading_div_bg_align">
+                                        <i className="fal fa-map-marker-alt"></i> Erode
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
                                     </div>
                                 </div>
                             </li>
                         </ul>
-                        <p style={{ borderTop: '3px solid #bbb', paddingBottom: '10px', marginTop: '-30px'}}></p>
-                        <Link to="mailto:support@hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg" style={{padding : '15px', marginLeft: '20px'}}>
-                                Apply Now
-                                <i className="far fa-long-arrow-right"></i>
-                         </Link>
+                        <p className="careers_card_p_tag_line"></p>
+                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
+                            Apply Now
+                            <i className="far fa-long-arrow-right"></i>
+                        </Link>
                     </div>
                 </div>
 
@@ -284,28 +284,31 @@ function Careers() {
             {/* <!--====== Openings Position End ======-->
 
              {/* <!--====== Core Value Section Start ======--> */}
-            <div>
-                <div className="section-heading mb-30 container">
+            <div className="bg-cover-center careers_bg" style={{ marginTop: "-30px" }}>
+                <div className="section-heading mb-30 container" style={{ paddingTop: "50px" }}>
                     <h2 className="title">Our Core Values</h2>
                 </div>
-                <section className="counter-section counter-boxed bg-cover-center" style={{ backgroundColor: "whiteSmoke"}}>
+                <section className="counter-section counter-boxed bg-cover-center careers_bg">
                     <div className="container bg-color-primary section-wave-bg">
                         <div className="counter-items row justify-content-lg-between justify-content-center">
                             <div className="col-xl-4 col-lg-3 col-sm-5">
                                 <div className="counter-item counter-white mt-40">
-                                    <h2 style={{ color: 'white' }}>Transparency</h2>
+                                    <h2 className="careers_core_value_heading">Transparency</h2>
+                                    <br />
                                     <h6>Foster customer loyality and confidence</h6>
                                 </div>
                             </div>
                             <div className="col-xl-4 col-lg-3 col-sm-5">
                                 <div className="counter-item counter-white mt-40">
-                                    <h2 style={{ color: 'white' }}>Togetherness</h2>
+                                    <h2 className="careers_core_value_heading">Togetherness</h2>
+                                    <br />
                                     <h6>Binds the team and give us strength</h6>
                                 </div>
                             </div>
                             <div className="col-xl-4 col-lg-3 col-sm-5">
                                 <div className="counter-item counter-white mt-40">
-                                    <h2 style={{ color: 'white' }}>Trust</h2>
+                                    <h2 className="careers_core_value_heading">Trust</h2>
+                                    <br />
                                     <h6>Foundation to nurture meaningful relationships</h6>
                                 </div>
                             </div>
@@ -326,7 +329,7 @@ function Careers() {
                         </div>
                         <div className="col-lg-7 col-md-10">
                             <div className="cta-content">
-                            <h2 className="title">Explore our customized development service solutions for professional results. Are you prepared to enhance your online presence ? </h2>
+                                <h2 className="title">Explore our customized development service solutions for professional results. Are you prepared to enhance your online presence ? </h2>
                                 <Link to="/About" className="template-btn">Get in Touch ! <i className="far fa-long-arrow-right"></i></Link>
                             </div>
                         </div>
@@ -352,21 +355,24 @@ function Careers() {
                                 <div className="widget contact-widget">
                                     <h4 className="widget-title">Contact Us</h4>
                                     <div className="contact-content">
-                                            <div className="icon">
-                                                <i className="fal fa-map-marker-alt"> 483, 3rdFloor, Block.No:18  <br /> Laakini Towers, Vasuki Street, <br />Erode.
-                                                </i>
-                                            </div>
-                                            <div className="icon">
+                                        <div className="icon">
+                                            <p>
+                                                <i className="fal fa-map-marker-alt">
+                                                </i> 483, 3rdFloor, Block.No:18<br /> Laakini Towers, Vasuki Street,<br />Erode.
+                                            </p>
+                                            <p>
                                                 <Link to="mailto:support@eroedgetechnologies.com">
-                                                    <i className="fal fa-envelope-open"> support@eroedgetechnologies.com
-                                                    </i>
+                                                    <i className="fal fa-envelope-open">
+                                                    </i> support@eroedge<br />technologies.com
                                                 </Link>
-                                            </div>
-                                            <div className="icon">
-                                                <i className="fal fa-phone"> +91 9698143213
-                                                </i>
-                                            </div>
-                                        <img src="assets/img/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
+                                            </p>
+                                            <p>
+                                                <i className="fal fa-phone">
+                                                </i> +91 9698143213
+                                            </p>
+
+                                        </div>
+                                        <img src="assets/img/logo/ero_edge_logo.webp" alt="ero_edge_logo" className="custom_logo_footer_design" />
                                     </div>
                                 </div>
                             </div>
@@ -405,7 +411,7 @@ function Careers() {
                         </div>
                     </div>
                     <div className="copyright-box">
-                        Copyright @ 2023 All Right Reserve, Share By <Link to="https://eroedgetechnologies.com/">EroEdge</Link>
+                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>
