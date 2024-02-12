@@ -288,8 +288,8 @@ function Privacy() {
                             </div>
                         </div>
                     </div>
-                    <div className="copyright-box">
-                        <p>@ 2024 Ero Edge Technologies Pvt Ltd</p>
+                    <div className="copyright-box bg-color-primary">
+                        <p className="privacy_footer_text">@ 2024 Ero Edge Technologies Pvt Ltd</p>
                     </div>
                 </div>
             </footer>

@@ -4244,13 +4244,18 @@ textarea {
 	color: white;
 }
 
+/* <--------- Machine Learning -------------> */
 .ml_card_bg_color {
 	background-color: rgba(241, 56, 0, 0.04);
 }
 
 /* <--------- Privacy-Page ---------> */
-.privacy_bottom_align{
+.privacy_bottom_align {
 	padding-bottom: 50px;
+}
+
+.privacy_footer_text {
+	color: white
 }
 
 /* <--------- Testimonial client Image and Name align ------------> */
