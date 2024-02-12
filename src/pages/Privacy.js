@@ -47,8 +47,8 @@ function Privacy() {
                                         <Link to="#">Services</Link>
                                         <ul className="submenu">
                                             <li><Link to="/Software">Software Development</Link></li>
-                                            <li><Link to="/Web_app">Web Application Development</Link></li>
-                                            <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                            <li><Link to="/Web">Web Application Development</Link></li>
+                                            <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                             <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
                                             <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                             <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -101,8 +101,8 @@ function Privacy() {
                                                                 {isSubMenuOpen && (
                                                                     <ul className="custom-submenu">
                                                                         <li><Link to="/Software">Software Development</Link></li>
-                                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                                        <li><Link to="/Web">Web Application Development</Link></li>
+                                                                        <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                                                         <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -259,8 +259,8 @@ function Privacy() {
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
                                         <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                        <li><Link to="/Web">Web Application Development</Link></li>
+                                        <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                         <li><Link to="/Digital">Digital Marketing</Link></li>

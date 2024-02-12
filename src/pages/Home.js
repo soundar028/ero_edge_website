@@ -57,8 +57,8 @@ function Home() {
                                         <Link to="#">Services</Link>
                                         <ul className="submenu">
                                             <li><Link to="/Software">Software Development</Link></li>
-                                            <li><Link to="/Web_app">Web Application Development</Link></li>
-                                            <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                            <li><Link to="/Web">Web Application Development</Link></li>
+                                            <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                             <li><Link to="/AI">Artificial Intelligence (AI)</Link></li>
                                             <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                             <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -111,8 +111,8 @@ function Home() {
                                                                 {isSubMenuOpen && (
                                                                     <ul className="custom-submenu">
                                                                         <li><Link to="/Software">Software Development</Link></li>
-                                                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                                                        <li><Link to="/Web">Web Application Development</Link></li>
+                                                                        <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                                                         <li><Link to="/Digital">Digital Marketing</Link></li>
@@ -245,7 +245,7 @@ function Home() {
                                 </div>
                                 <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.2s">
                                     <div className="fancy-iconic-box mt-30">
-                                        <Link to="/Web_app">
+                                        <Link to="/Web">
                                             <div className="icon">
                                                 <img src="assets/img/icon/service2.svg" alt="service_2" className="custom_img_icon" />
                                             </div>
@@ -256,7 +256,7 @@ function Home() {
                                 </div>
                                 <div className="col-lg-4 col-md-6 col-sm-8 col-11 wow fadeInUp custom_card_align" data-wow-delay="0.3s">
                                     <div className="fancy-iconic-box mt-30">
-                                        <Link to="/Mobile_app">
+                                        <Link to="/Mobile">
                                             <div className="icon">
                                                 <img src="assets/img/icon/service3.svg" alt="service_3" className="custom_img_icon" />
                                             </div>
@@ -441,8 +441,8 @@ function Home() {
                                     <h4 className="widget-title">Quick Link</h4>
                                     <ul>
                                         <li><Link to="/Software">Software Development</Link></li>
-                                        <li><Link to="/Web_app">Web Application Development</Link></li>
-                                        <li><Link to="/Mobile_app">Mobile Application Development</Link></li>
+                                        <li><Link to="/Web">Web Application Development</Link></li>
+                                        <li><Link to="/Mobile">Mobile Application Development</Link></li>
                                         <li><Link to="/AI">Artificial Intelligence(AI)</Link></li>
                                         <li><Link to="/ML">Machine Learning (ML)</Link></li>
                                         <li><Link to="/Digital">Digital Marketing</Link></li>
