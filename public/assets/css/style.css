@@ -4407,7 +4407,18 @@ textarea {
 
 /* user restriction for copying a content in webpage */
 .restrict_content {
+	-webkit-touch-callout: none;
+	/* iOS Safari */
+	-webkit-user-select: none;
+	/* Safari */
+	-khtml-user-select: none;
+	/* Konqueror HTML */
+	-moz-user-select: none;
+	/* Firefox */
+	-ms-user-select: none;
+	/* Internet Explorer/Edge */
 	user-select: none;
+	/* Standard syntax */
 }
 
 /*# sourceMappingURL=style.css.map */
