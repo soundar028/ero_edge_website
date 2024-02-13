@@ -27,10 +27,19 @@ function Software() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "From Idea to Reality: Software Development with Ero Edge Technologies";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Looking for scalable software solutions that adapt to your growing business? Ero Edge offers proven expertise in developing robust and flexible software applications.');
+        }
+    }, []);
+
     return (
 
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

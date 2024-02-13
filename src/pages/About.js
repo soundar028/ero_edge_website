@@ -35,10 +35,20 @@ function About() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Ero Edge Technologies: Unlocking Potential, Empowering Businesses";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Uncover the core principles and driving forces behind Ero Edge. Understand what makes us different and how we empower businesses to thrive.');
+        }
+    }, []);
+
+
     return (
 
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

@@ -28,9 +28,18 @@ function ML() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Data-Driven Innovation: Unlock Growth with Ero Edge's ML Expertise";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', "Predict customer behavior, personalize experiences, and drive growth with cutting-edge machine learning solutions from Ero Edge. Contact us to unleash your data's potential!");
+        }
+    }, []);
+
     return (
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

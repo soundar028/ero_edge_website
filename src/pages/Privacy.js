@@ -25,9 +25,18 @@ function Privacy() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Ero Edge Technologies Privacy Policy";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Learn how Ero Edge Technologies collects, uses, and protects your personal information. Our commitment to your privacy is outlined in this policy.');
+        }
+    }, []);
+
     return (
 
-        <div>
+        <div className="restrict_content">
             {/*<!--====== Start Header ======--> */}
             <header className="template-header absolute-header navbar-left header-gradient-bg sticky-header">
                 <div className="container">

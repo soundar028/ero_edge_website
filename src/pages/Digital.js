@@ -26,9 +26,18 @@ function Digital() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Reach, Engage, Convert: Supercharge Your Brand with our Expertise";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Tired of stagnant results? Our data-driven digital marketing strategies get you noticed, engage your audience, and drive measurable conversions.');
+        }
+    }, []);
+
     return (
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

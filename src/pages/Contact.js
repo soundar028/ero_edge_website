@@ -35,8 +35,17 @@ function Contact() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Partner with the Best: We're Here to Help You Succeed";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', "Don't wait, join the growing list of successful businesses powered by Ero Edge. Talk to our team and start your journey to software success!");
+        }
+    }, []);
+
     return (
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

@@ -27,9 +27,18 @@ function Careers() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Join the Innovation: Build Your Career at Ero Edge Technologies";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Are you passionate about software development? Join Ero Edge Technologies and contribute to cutting-edge projects with a vibrant team! Explore open positions now.');
+        }
+    }, []);
+
     return (
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}
@@ -192,10 +201,10 @@ function Careers() {
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title careers_card_heading_div_bg_align">Artificial Intelligence</h5>
+                                    <h5 className="title careers_card_heading_div_bg_align">Software Developer (Flutter Mobile Application)</h5>
                                     <div className="careers_card_heading_div_bg_align">
                                         <i className="fal fa-map-marker-alt"></i> Erode
-                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1 Year Experience
                                     </div>
                                 </div>
                             </li>
@@ -210,64 +219,10 @@ function Careers() {
                         <ul className="custom-icon-bordered-list">
                             <li className="wow fadeInUp" data-wow-delay="0.3s">
                                 <div className="content" >
-                                    <h5 className="title careers_card_heading_div_bg_align">Machine Learning</h5>
+                                    <h5 className="title careers_card_heading_div_bg_align">Software Developer (Laravel)</h5>
                                     <div className="careers_card_heading_div_bg_align">
                                         <i className="fal fa-map-marker-alt"></i> Erode
-                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                        <p className="careers_card_p_tag_line"></p>
-                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
-                            Apply Now
-                            <i className="far fa-long-arrow-right"></i>
-                        </Link>
-                    </div>
-                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
-                        <ul className="custom-icon-bordered-list">
-                            <li className="wow fadeInUp" data-wow-delay="0.3s">
-                                <div className="content" >
-                                    <h5 className="title careers_card_heading_div_bg_align">Mobile Application Development</h5>
-                                    <div className="careers_card_heading_div_bg_align">
-                                        <i className="fal fa-map-marker-alt"></i> Erode
-                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                        <p className="careers_card_p_tag_line"></p>
-                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
-                            Apply Now
-                            <i className="far fa-long-arrow-right"></i>
-                        </Link>
-                    </div>
-                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
-                        <ul className="custom-icon-bordered-list">
-                            <li className="wow fadeInUp" data-wow-delay="0.3s">
-                                <div className="content" >
-                                    <h5 className="title careers_card_heading_div_bg_align">Web Application Development</h5>
-                                    <div className="careers_card_heading_div_bg_align">
-                                        <i className="fal fa-map-marker-alt"></i> Erode
-                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                        <p className="careers_card_p_tag_line"></p>
-                        <Link to="mailto:hr@eroedgetechnologies.com" className="template-btn btn-hover-white-bg careers_card_btn_align ">
-                            Apply Now
-                            <i className="far fa-long-arrow-right"></i>
-                        </Link>
-                    </div>
-                    <div className="col-lg-5 col-md-10 careers_card_bg_align">
-                        <ul className="custom-icon-bordered-list">
-                            <li className="wow fadeInUp" data-wow-delay="0.3s">
-                                <div className="content" >
-                                    <h5 className="title careers_card_heading_div_bg_align">Third Party Application</h5>
-                                    <div className="careers_card_heading_div_bg_align">
-                                        <i className="fal fa-map-marker-alt"></i> Erode
-                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1+ Years
+                                        <i className="fal fa-briefcase careers_card_i_tag_align"></i> 1 to 3 Year Experience
                                     </div>
                                 </div>
                             </li>

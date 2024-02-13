@@ -4259,11 +4259,11 @@ textarea {
 }
 
 /* <--------- Testimonial client Image and Name align ------------> */
-.client_heading_align{
+.client_heading_align {
 	margin-right: -3px;
 }
 
-.client_img_align{
+.client_img_align {
 	margin-left: -30px;
 }
 
@@ -4403,6 +4403,11 @@ textarea {
 
 .custom-btn {
 	margin-left: 30px;
+}
+
+/* user restriction for copying a content in webpage */
+.restrict_content {
+	user-select: none;
 }
 
 /*# sourceMappingURL=style.css.map */

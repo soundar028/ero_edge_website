@@ -27,10 +27,20 @@ function Web() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Build a Web Presence that Converts with Cutting-Edge Development";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Whether you need a simple website or a complex web app, Ero Edge possesses the expertise to deliver dynamic and engaging online experiences that deliver results.');
+        }
+    }, []);
+
+
     return (
 
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

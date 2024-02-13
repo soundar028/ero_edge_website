@@ -29,10 +29,19 @@ function AI() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Future-Proofing Your Business: Embrace AI with Ero Edge Technologies";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Enhance your business decision-making and unlock new potential with the power of AI. Ero Edge Technologies creates innovative AI solutions for various industries.');
+        }
+    }, []);
+
     return (
 
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

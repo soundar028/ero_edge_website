@@ -29,9 +29,18 @@ function Home() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Ero Edge | Your Trusted Software Development Partner";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Ero Edge Technologies provides top-notch software development services, helping businesses build custom solutions that drive growth.');
+        }
+    }, []);
+
     return (
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}

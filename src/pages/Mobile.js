@@ -27,10 +27,19 @@ function Mobile() {
         window.scrollTo(0, 0);
     }, []);
 
+    /* Title page and meta description content has been load from here for their rspective page */
+    useEffect(() => {
+        document.title = "Native, Hybrid, Cross-Platform: We Build the Mobile App You Need - Ero Edge";
+        const metaDescriptionTag = document.querySelector('meta[name="description"]');
+        if (metaDescriptionTag) {
+            metaDescriptionTag.setAttribute('content', 'Transform your business with the power of mobile. Ero Edge crafts user-friendly and feature-rich applications, designed to enhance your brand and streamline processes.');
+        }
+    }, []);
+
     return (
 
 
-        <div>
+        <div className="restrict_content">
             {/* <!--====== Start Preloader ======--> */}
             <Preloaders />
             {/* <!--====== End Preloader ======-->  */}
