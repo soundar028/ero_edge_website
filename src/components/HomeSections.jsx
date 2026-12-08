@@ -101,6 +101,7 @@ export function Work() {
 
         {featured.map((w, idx) => (
           <article key={w.slug} className={`case${idx % 2 ? ' case-flip' : ''}`}>
+            <div className="case-media">
             <div className="case-shots">
               {w.images.map((img, i) => (
                 <figure key={img.src} className={`shot shot-${i}`}>
@@ -117,7 +118,9 @@ export function Work() {
                   ))}
                 </div>
               )}
-              {w.note && <p className="case-note">{w.note}</p>}
+            </div>
+            <p className="swipe-hint">Swipe to see more screens</p>
+            {w.note && <p className="case-note">{w.note}</p>}
             </div>
             <div className="case-body">
               <p className="case-meta">{w.client}, {w.location}</p>

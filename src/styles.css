@@ -1384,7 +1384,7 @@ main {
 }
 
 @media (min-width: 901px) {
-  .case-shots {
+  .case-media {
     position: sticky;
     top: 110px;
   }
@@ -1419,7 +1419,7 @@ main {
   width: 46%;
 }
 
-.case-flip .case-shots {
+.case-flip .case-media {
   order: 2;
 }
 
@@ -1519,7 +1519,7 @@ main {
     grid-template-columns: 1fr;
   }
 
-  .case-flip .case-shots {
+  .case-flip .case-media {
     order: 0;
   }
 
@@ -2683,5 +2683,114 @@ address span {
 
   .legal-block .il {
     max-width: 260px;
+  }
+}
+
+/* ---------- Mobile refinements ---------- */
+.tab-short,
+.swipe-hint {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .tab-long {
+    display: none;
+  }
+
+  .tab-short {
+    display: inline;
+  }
+
+  .win-tabs button {
+    padding: 0.4rem 0.7rem;
+  }
+
+  .win-dots {
+    display: none;
+  }
+
+  /* case-study screens become a swipeable row of near full-width shots */
+  .case-shots {
+    position: static;
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 0 0 0.75rem;
+    margin-inline: calc(-1 * var(--gutter));
+    padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+
+  .case-shots::-webkit-scrollbar {
+    display: none;
+  }
+
+  .case-shots .shot,
+  .case-shots:has(.case-gallery) .shot-1 {
+    position: relative;
+    flex: 0 0 86%;
+    width: auto;
+    margin: 0;
+    right: auto;
+    left: auto;
+    bottom: auto;
+    scroll-snap-align: center;
+  }
+
+  .case-gallery {
+    display: contents;
+  }
+
+  .case {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .case-flip .case-media {
+    order: 0;
+  }
+
+  .swipe-hint {
+    display: block;
+    margin: 0.25rem 0 -0.25rem;
+    font-size: var(--step--1);
+    font-weight: 600;
+    color: var(--blue);
+  }
+
+  .method b {
+    font-size: 1.05rem;
+  }
+
+  .wa-float {
+    width: 50px;
+    height: 50px;
+  }
+
+  .footer-actions,
+  .footer-actions .btn {
+    width: 100%;
+  }
+
+  .footer-actions .btn {
+    padding-inline: 1rem;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-big {
+    font-size: clamp(2rem, 9vw, 2.6rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 1.5rem;
+  }
+
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
   }
 }

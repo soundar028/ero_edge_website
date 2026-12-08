@@ -6,9 +6,9 @@ import { useGoToWork } from './Layout.jsx';
 // Everything inside the window is built in code (no images), which is itself a demo of the work.
 
 const stages = [
-  { id: 'before', label: 'Your order book today' },
-  { id: 'dashboard', label: 'Your dashboard' },
-  { id: 'app', label: 'Your mobile app' },
+  { id: 'before', label: 'Your order book today', short: 'Order book' },
+  { id: 'dashboard', label: 'Your dashboard', short: 'Dashboard' },
+  { id: 'app', label: 'Your mobile app', short: 'Mobile app' },
 ];
 
 const orders = [
@@ -186,7 +186,8 @@ export default function TransformHero() {
                   className={stage === i ? 'is-on' : ''}
                   onClick={() => choose(i)}
                 >
-                  {s.label}
+                  <span className="tab-long">{s.label}</span>
+                  <span className="tab-short">{s.short}</span>
                   {stage === i && auto && <span className="win-progress" key={stage} />}
                 </button>
               ))}
