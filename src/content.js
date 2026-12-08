@@ -8,7 +8,7 @@ export const company = {
   phoneHref: 'tel:+919698143213',
   whatsapp: '919698143213',
   address: ['483, 3rd Floor, Block No. 18', 'Laakini Towers, Vasuki Street', 'Erode, Tamil Nadu'],
-  mapQuery: 'Ero Edge Technologies Private Limited, Erode',
+  mapQuery: 'Ero Edge Technologies Private Limited, Laakini Towers, Vasuki Street, Erode, Tamil Nadu',
   social: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/ero-edge-technologies-private-limited' },
     { label: 'Instagram', href: 'https://www.instagram.com/ero_edge_technologies/' },

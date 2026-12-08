@@ -1,4 +1,4 @@
-import { PageHero, Testimonials } from '../components/Blocks.jsx';
+import { PageHero, Testimonials, FeatureCards } from '../components/Blocks.jsx';
 import usePageMeta from '../components/usePageMeta.js';
 
 const strengths = [
@@ -31,6 +31,7 @@ export default function About() {
   return (
     <>
       <PageHero
+        art="about"
         title="A software team from Erode, building for businesses everywhere."
         intro="Ero Edge Technologies Private Limited was founded on a simple belief: technology should make running a business easier. We design and build the software, websites and apps that help our clients work faster and grow."
       />
@@ -52,30 +53,16 @@ export default function About() {
       </section>
 
       <section className="section section-tint">
-        <div className="wrap split">
+        <div className="wrap">
           <h2 className="section-title">What sets us apart</h2>
-          <dl className="feature-list">
-            {strengths.map((s) => (
-              <div key={s.name}>
-                <dt>{s.name}</dt>
-                <dd>{s.text}</dd>
-              </div>
-            ))}
-          </dl>
+          <FeatureCards items={strengths} />
         </div>
       </section>
 
       <section className="section">
-        <div className="wrap split">
+        <div className="wrap">
           <h2 className="section-title">Our commitment</h2>
-          <dl className="feature-list">
-            {commitments.map((s) => (
-              <div key={s.name}>
-                <dt>{s.name}</dt>
-                <dd>{s.text}</dd>
-              </div>
-            ))}
-          </dl>
+          <FeatureCards items={commitments} />
         </div>
       </section>
 

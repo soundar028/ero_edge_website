@@ -1,13 +1,38 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { company, services, whatsappLink } from '../content.js';
 import { asset } from './usePageMeta.js';
+
+// Goes to the "Our work" section on the home page from anywhere, without a hash URL
+// (hash URLs clash with the router in the static preview).
+export function useGoToWork() {
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+  return (e) => {
+    e?.preventDefault();
+    if (pathname === '/') {
+      document.getElementById('work')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      navigate('/', { state: { scrollTo: 'work' } });
+    }
+  };
+}
 
 function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const servicesRef = useRef(null);
   const { pathname, hash } = useLocation();
+  const goToWork = useGoToWork();
+
+  // Plain bar at the top of the page; floating pill once the visitor scrolls.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   useEffect(() => {
     setMenuOpen(false);
@@ -33,10 +58,11 @@ function Header() {
   const pill = ({ isActive }) => `pill-link${isActive ? ' is-active' : ''}`;
 
   return (
-    <header className="site-header">
+    <header className={`site-header${scrolled ? ' is-scrolled' : ''}${menuOpen ? ' menu-open' : ''}`}>
       <div className="bar">
         <Link to="/" className="brand" aria-label="Ero Edge Technologies home">
-          <img src={asset('assets/img/logo/ero_edge_logo.webp')} alt="Ero Edge Technologies" width="635" height="205" />
+          <img className="logo-on-dark" src={asset('assets/img/logo/ero_edge_logo_light.webp')} alt="Ero Edge Technologies" width="635" height="205" />
+          <img className="logo-on-light" src={asset('assets/img/logo/ero_edge_logo.webp')} alt="" width="635" height="205" />
         </Link>
 
         <nav id="site-nav" className={`site-nav${menuOpen ? ' is-open' : ''}`} aria-label="Main">
@@ -65,9 +91,7 @@ function Header() {
                 ))}
               </ul>
             </div>
-            <a href={pathname === '/' ? '#work' : `${import.meta.env.VITE_HASH_ROUTER ? '#/' : '/'}#work`} className="pill-link">
-              Our work
-            </a>
+            <a href="/" onClick={goToWork} className="pill-link">Our work</a>
             <NavLink to="/About" className={pill}>About</NavLink>
             <NavLink to="/Careers" className={pill}>Careers</NavLink>
             <NavLink to="/Contact" className={pill}>Contact</NavLink>
@@ -161,10 +185,14 @@ function Footer() {
 }
 
 export default function Layout() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+    if (state?.scrollTo) {
+      requestAnimationFrame(() => document.getElementById(state.scrollTo)?.scrollIntoView({ block: 'start' }));
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, state]);
 
   return (
     <>

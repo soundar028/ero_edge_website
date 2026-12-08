@@ -1,16 +1,47 @@
 import { Link } from 'react-router-dom';
 import { process, services, testimonials, faqs } from '../content.js';
 import { asset } from './usePageMeta.js';
+import Illustration, { HeroIllustration } from './Illustrations.jsx';
 
-export function PageHero({ title, intro, children }) {
+export function PageHero({ title, intro, children, art }) {
+  if (!art) {
+    return (
+      <section className="page-hero">
+        <div className="wrap">
+          <h1>{title}</h1>
+          {intro && <p className="lede">{intro}</p>}
+          {children}
+        </div>
+      </section>
+    );
+  }
   return (
-    <section className="page-hero">
-      <div className="wrap">
-        <h1>{title}</h1>
-        {intro && <p className="lede">{intro}</p>}
-        {children}
+    <section className="page-hero svc-hero">
+      <div className="wrap svc-hero-grid">
+        <div>
+          <h1>{title}</h1>
+          {intro && <p className="lede">{intro}</p>}
+          {children}
+        </div>
+        <div className="svc-hero-art">
+          <HeroIllustration slug={art} />
+        </div>
       </div>
     </section>
+  );
+}
+
+export function FeatureCards({ items }) {
+  return (
+    <ul className="feature-cards">
+      {items.map((o) => (
+        <li key={o.name}>
+          <Illustration name={o.name} />
+          <h3>{o.name}</h3>
+          <p>{o.text}</p>
+        </li>
+      ))}
+    </ul>
   );
 }
 

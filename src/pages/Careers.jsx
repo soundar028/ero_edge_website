@@ -1,4 +1,4 @@
-import { PageHero } from '../components/Blocks.jsx';
+import { PageHero, FeatureCards } from '../components/Blocks.jsx';
 import usePageMeta from '../components/usePageMeta.js';
 import { company, jobs, values } from '../content.js';
 
@@ -11,6 +11,7 @@ export default function Careers() {
   return (
     <>
       <PageHero
+        art="careers"
         title="Learn and grow with Ero Edge."
         intro="Work on real products for real businesses, alongside a talented team and leaders who will back you as you grow."
       />
@@ -45,16 +46,9 @@ export default function Careers() {
       </section>
 
       <section className="section section-tint">
-        <div className="wrap split">
+        <div className="wrap">
           <h2 className="section-title">What we value</h2>
-          <dl className="feature-list">
-            {values.map((v) => (
-              <div key={v.name}>
-                <dt>{v.name}</dt>
-                <dd>{v.text}</dd>
-              </div>
-            ))}
-          </dl>
+          <FeatureCards items={values} />
         </div>
       </section>
     </>

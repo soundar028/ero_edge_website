@@ -51,6 +51,110 @@ const Check = ({ cx, cy, r = 9 }) => (
 );
 
 const art = {
+  // ---------- About ----------
+  'Practical innovation': (
+    <>
+      <circle className="il-mint" cx="86" cy="58" r="30" />
+      <path className="il-ink-s" d="M74 96h24M77 104h18M70 54a16 16 0 1 1 32 0c0 9-6 11-6 20H76c0-9-6-11-6-20Z" />
+      <circle className="il-blue" cx="140" cy="84" r="20" />
+      <circle className="il-bg" cx="140" cy="84" r="7" />
+      <path className="il-blue-teeth" d="M140 58v-4M140 114v-4M114 84h-4M170 84h-4M122 66l-3-3M161 105l-3-3M122 102l-3 3M158 66l3-3" />
+    </>
+  ),
+  'One team, many skills': (
+    <>
+      {[[54, 'il-blue', '</>'], [100, 'il-mint', 'UI'], [146, 'il-blue', 'AI']].map(([x, c, t]) => (
+        <g key={x}>
+          <circle className={c} cx={x} cy="56" r="15" />
+          <path className={c} d={`M${x - 24} 108a24 24 0 0 1 48 0Z`} />
+          <rect className="il-card" x={x - 16} y="80" width="32" height="16" rx="8" />
+          <text className="il-badge" x={x} y="91">{t}</text>
+        </g>
+      ))}
+    </>
+  ),
+  'Your goals first': (
+    <>
+      {[44, 32, 20].map((r, i) => <circle key={r} className={['il-soft', 'il-card', 'il-blue'][i]} cx="86" cy="74" r={r} />)}
+      <circle className="il-mint" cx="86" cy="74" r="7" />
+      <path className="il-ink-s" d="M86 74V22" />
+      <path className="il-mint" d="M86 22h44l-10 10 10 10H86Z" />
+      <path className="il-ink-s" d="M86 22h44l-10 10 10 10H86Z" />
+      <rect className="il-card" x="136" y="86" width="44" height="26" rx="6" />
+      <path className="il-ink-s" d="M146 99l6 6 12-12" />
+    </>
+  ),
+  Quality: (
+    <>
+      <path className="il-blue" d="M84 82l-12 40 16-8 10 14 8-40Z" />
+      <path className="il-blue" d="M116 82l12 40-16-8-10 14-8-40Z" />
+      <circle className="il-mint" cx="100" cy="62" r="34" />
+      <circle className="il-card" cx="100" cy="62" r="24" />
+      <path className="il-ink-s" d="M89 62l8 8 15-16" />
+    </>
+  ),
+  'On-time delivery': (
+    <>
+      <rect className="il-card" x="34" y="30" width="86" height="84" rx="8" />
+      <rect className="il-ink" x="34" y="30" width="86" height="18" rx="8" />
+      <rect className="il-ink" x="34" y="40" width="86" height="8" />
+      {[0, 1, 2, 3].map((c) => [0, 1, 2].map((r) => (
+        <rect key={`${c}${r}`} className={c === 2 && r === 1 ? 'il-mint' : 'il-soft'} x={44 + c * 18} y={58 + r * 17} width="12" height="11" rx="2" />
+      )))}
+      <circle className="il-card" cx="146" cy="84" r="26" />
+      <path className="il-ink-s" d="M146 70v14l10 6" />
+      <Check cx={168} cy={62} r={10} />
+    </>
+  ),
+  'Always improving': (
+    <>
+      {[0, 1, 2, 3].map((i) => (
+        <rect key={i} className={i === 3 ? 'il-mint' : 'il-blue'} x={36 + i * 32} y={102 - i * 18} width="32" height={14 + i * 18} rx="2" />
+      ))}
+      <path className="il-line" d="M30 116h140" />
+      <path className="il-arrow" d="M40 70c20-40 80-50 120-34" />
+      <path className="il-arrow-head" d="M150 28l12 8-10 9" />
+    </>
+  ),
+
+  // ---------- Careers values ----------
+  Transparency: (
+    <>
+      <rect className="il-card" x="40" y="24" width="84" height="96" rx="6" />
+      {['Scope', 'Timeline', 'Price'].map((l, i) => (
+        <g key={l}>
+          <text className="il-field" x="50" y={46 + i * 22}>{l}</text>
+          <path className="il-line" d={`M96 ${43 + i * 22}h18`} />
+        </g>
+      ))}
+      <circle className="il-glass" cx="138" cy="80" r="22" />
+      <path className="il-ink-thick" d="M154 96l16 16" />
+      <path className="il-ink-s" d="M126 80c6-8 18-8 24 0-6 8-18 8-24 0Z" />
+      <circle className="il-ink" cx="138" cy="80" r="3" />
+    </>
+  ),
+  Togetherness: (
+    <>
+      <path className="il-blue" d="M40 40h40v14a8 8 0 1 0 0 16v14H40Z" />
+      <path className="il-mint" d="M80 40h40v14a8 8 0 1 1 0 16v14H80V70a8 8 0 1 0 0-16Z" />
+      <path className="il-blue" d="M120 40h40v44h-40V70a8 8 0 1 1 0-16Z" />
+      <path className="il-ink-s" d="M40 40h120v44H40Z" />
+      {[60, 100, 140].map((x, i) => (
+        <g key={x}>
+          <circle className={i === 1 ? 'il-mint' : 'il-blue'} cx={x} cy="104" r="7" />
+          <path className="il-line" d={`M${x - 11} 124a11 11 0 0 1 22 0`} />
+        </g>
+      ))}
+    </>
+  ),
+  Trust: (
+    <>
+      <path className="il-blue" d="M100 24 136 36v26c0 26-16 44-36 52-20-8-36-26-36-52V36Z" />
+      <path className="il-ink-s" d="M100 24 136 36v26c0 26-16 44-36 52-20-8-36-26-36-52V36Z" />
+      <path className="il-heart" d="M100 62c-8-12-26-4-18 10l18 18 18-18c8-14-10-22-18-10Z" />
+    </>
+  ),
+
   // ---------- Custom software ----------
   'Full-cycle development': (
     <>
@@ -458,6 +562,58 @@ const HeroFrame = ({ children }) => (
 );
 
 const heroes = {
+
+  about: (
+    <>
+      <path className="il-soft" d="M0 178c60-30 120-40 160-28s100 10 160-14v84H0Z" />
+      <rect className="il-card" x="40" y="62" width="110" height="112" rx="6" />
+      {[0, 1, 2].map((r) => [0, 1, 2].map((c) => (
+        <rect key={`${r}${c}`} className={r === 1 && c === 1 ? 'il-mint' : 'il-soft'} x={54 + c * 30} y={78 + r * 26} width="22" height="16" rx="2" />
+      )))}
+      <rect className="il-ink" x="82" y="148" width="26" height="26" rx="2" />
+      <text className="il-badge-dark" x="95" y="56">Erode</text>
+      <path className="il-pin" d="M80 30a15 15 0 0 1 30 0c0 12-15 24-15 24S80 42 80 30Z" />
+      <circle className="il-white" cx="95" cy="30" r="5" />
+      {[[196, 'il-blue'], [240, 'il-mint'], [284, 'il-blue']].map(([x, c]) => (
+        <g key={x}>
+          <circle className={c} cx={x} cy="104" r="16" />
+          <path className={c} d={`M${x - 26} 162a26 26 0 0 1 52 0Z`} />
+        </g>
+      ))}
+      <rect className="il-card" x="186" y="34" width="108" height="36" rx="18" />
+      <text className="il-field" x="200" y="57">Software for you</text>
+    </>
+  ),
+  careers: (
+    <>
+      <Window x={26} y={40} w={170} h={120} />
+      <rect className="il-ink" x="26" y="52" width="170" height="108" />
+      <text className="il-code" x="40" y="78">{'<App />'}</text>
+      <path className="il-mint-s" d="M40 94h80M52 108h96M52 122h60M40 136h70" />
+      <path className="il-line" d="M80 172h62M111 160v12" />
+      <circle className="il-blue" cx="248" cy="78" r="20" />
+      <path className="il-blue" d="M214 156a34 34 0 0 1 68 0Z" />
+      {[0, 1, 2].map((i) => (
+        <rect key={i} className={i === 2 ? 'il-mint' : 'il-soft'} x={214 + i * 22} y={186 - i * 12} width="20" height={14 + i * 12} rx="2" />
+      ))}
+      <path className="il-sparkle" d="M290 30l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z" />
+    </>
+  ),
+  contact: (
+    <>
+      <path className="il-soft" d="M0 150l60-20 50 30 60-36 70 24 80-30v102H0Z" />
+      <path className="il-line" d="M20 120l70 20 60-30 60 26 90-32" />
+      <path className="il-pin" d="M138 52a22 22 0 0 1 44 0c0 18-22 36-22 36s-22-18-22-36Z" />
+      <circle className="il-white" cx="160" cy="52" r="8" />
+      <Phone x={30} y={40} w={60} h={110} />
+      <rect className="il-mint" x="38" y="66" width="44" height="20" rx="10" />
+      <rect className="il-soft" x="38" y="92" width="36" height="16" rx="8" />
+      <rect className="il-card" x="214" y="42" width="84" height="56" rx="6" />
+      <path className="il-ink-s" d="M214 46l42 30 42-30" />
+      <rect className="il-blue" x="226" y="118" width="70" height="30" rx="15" />
+      <text className="il-btn" x="261" y="137">Call us</text>
+    </>
+  ),
   software: (
     <>
       <Window x={24} y={26} w={210} h={150} />

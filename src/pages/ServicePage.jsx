@@ -1,22 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ServiceIndex } from '../components/Blocks.jsx';
-import Illustration, { HeroIllustration } from '../components/Illustrations.jsx';
+import { ServiceIndex, FeatureCards } from '../components/Blocks.jsx';
+import { HeroIllustration } from '../components/Illustrations.jsx';
 import usePageMeta from '../components/usePageMeta.js';
 import { whatsappLink } from '../content.js';
-
-function FeatureCards({ items }) {
-  return (
-    <ul className="feature-cards">
-      {items.map((o) => (
-        <li key={o.name}>
-          <Illustration name={o.name} />
-          <h3>{o.name}</h3>
-          <p>{o.text}</p>
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 export default function ServicePage({ service }) {
   usePageMeta(service.metaTitle, service.metaDescription);

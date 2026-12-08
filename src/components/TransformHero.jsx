@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { whatsappLink } from '../content.js';
+import { useGoToWork } from './Layout.jsx';
 
 // The hero shows the transformation we sell: a handwritten order book becomes a dashboard, then an app.
 // Everything inside the window is built in code (no images), which is itself a demo of the work.
@@ -117,6 +118,7 @@ function Phone() {
 const panes = { before: Notebook, dashboard: Dashboard, app: Phone };
 
 export default function TransformHero() {
+  const goToWork = useGoToWork();
   const [stage, setStageRaw] = useState(0);
   const [prev, setPrev] = useState(null);
   const setStage = (next) =>
@@ -159,7 +161,7 @@ export default function TransformHero() {
               <a className="btn btn-mint" href={whatsappLink('Hi Ero Edge, I would like to start a project.')}>
                 Start a project
               </a>
-              <a className="btn btn-ghost-light" href="#work">See our work</a>
+              <a className="btn btn-ghost-light" href="/" onClick={goToWork}>See our work</a>
             </div>
           </div>
         </div>
