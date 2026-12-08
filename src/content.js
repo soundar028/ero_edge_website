@@ -215,18 +215,20 @@ export const work = [
   {
     slug: 'ero-impex',
     client: 'Ero Impex',
-    sector: 'Cashew kernels',
+    sector: 'Cashew and turmeric trade',
     location: 'Erode',
-    title: 'A digital presence for a cashew kernel supplier serving bulk buyers',
-    cover: 'cashew',
+    url: 'https://www.eroimpex.com',
+    title: 'A trade website for a cashew, turmeric and dry bag importer and exporter',
+    image: { src: 'assets/img/work/eroimpex-home.webp', alt: 'Ero Impex home page: Discover global cashew trade with us' },
   },
   {
     slug: 'chennimalai',
     client: 'Chennimalai Andavar',
-    sector: 'Temple and devotees',
+    sector: 'Chit funds',
     location: 'Chennimalai',
-    title: 'A website for the Chennimalai Andavar community',
-    cover: 'hill',
+    kind: 'Web application',
+    title: 'A web application to run and track chit funds',
+    cover: 'chit',
   },
 ];
 

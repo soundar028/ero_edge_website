@@ -43,6 +43,17 @@ export function Problems() {
 }
 
 function Cover({ kind, client }) {
+  if (kind === 'chit') {
+    // 20 monthly instalments, 13 paid: an abstract picture of a chit cycle, not a screen from the app
+    return (
+      <div className="cover cover-chit">
+        <div className="chit-dots" aria-hidden="true">
+          {Array.from({ length: 20 }, (_, i) => <span key={i} className={i < 13 ? 'is-paid' : ''} />)}
+        </div>
+        <span className="cover-word">{client}</span>
+      </div>
+    );
+  }
   if (kind === 'marble') {
     return (
       <div className="cover cover-marble">
@@ -120,8 +131,14 @@ export function Work() {
         <ul className="work-grid">
           {rest.map((w) => (
             <li key={w.slug}>
-              <Cover kind={w.cover} client={w.client} />
-              <p className="case-meta">{w.sector}, {w.location}</p>
+              {w.image ? (
+                <div className="cover cover-shot">
+                  <img src={asset(w.image.src)} alt={w.image.alt} loading="lazy" />
+                </div>
+              ) : (
+                <Cover kind={w.cover} client={w.client} />
+              )}
+              <p className="case-meta">{w.kind ? `${w.kind} for ${w.sector.toLowerCase()}` : w.sector}, {w.location}</p>
               <h3>{w.title}</h3>
               {w.url && (
                 <a className="text-link" href={w.url} target="_blank" rel="noreferrer">
