@@ -54,9 +54,9 @@ export function Process() {
   );
 }
 
-export function Testimonials() {
+export function Testimonials({ dark = false }) {
   return (
-    <section className="section">
+    <section className={`section${dark ? ' dark' : ''}`}>
       <div className="wrap">
         <h2 className="section-title">What clients say</h2>
         <div className="quotes">

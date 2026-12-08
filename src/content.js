@@ -161,6 +161,89 @@ export const services = [
   },
 ];
 
+// "Sound familiar?" — everyday problems, each paired with what we build.
+export const problems = [
+  {
+    before: 'Orders arrive on WhatsApp and get buried in the chat.',
+    after: 'An order system that logs every request and tracks it to delivery.',
+  },
+  {
+    before: 'Stock is in a notebook only one person understands.',
+    after: 'Live inventory the whole team can see, from the office or the floor.',
+  },
+  {
+    before: 'Every Friday someone exports from Tally to make a report.',
+    after: 'Dashboards that update themselves, on your laptop and your phone.',
+  },
+  {
+    before: 'Your website hasn’t brought in a single enquiry this year.',
+    after: 'A fast site that captures leads and sends them straight to your team.',
+  },
+];
+
+// Selected work. `featured` gets the large layout with screenshots.
+export const work = [
+  {
+    slug: 'kamp',
+    featured: true,
+    client: 'KAMP Info Services',
+    sector: 'Industrial sourcing',
+    location: 'Coimbatore',
+    url: 'https://www.kampinfoservices.com',
+    title: 'A lead engine for an aluminium die-casting sourcing firm',
+    challenge:
+      'KAMP connects manufacturers with verified die-casting suppliers across South India. They needed a site that explains a technical service clearly and captures both buyers and suppliers.',
+    solution:
+      'A React and Vite website with an interactive supplier map, a service catalogue for HPDC, GDC and LPDC casting, and a lead form that sorts each enquiry as supplier or customer.',
+    outcome:
+      'Every enquiry lands directly in the team’s Google Sheet, already tagged, so they can follow up the same day.',
+    stack: ['React', 'Vite', 'Google Apps Script'],
+    images: [
+      { src: 'assets/img/work/kamp-home.webp', alt: 'KAMP Info Services home page with supplier network diagram' },
+      { src: 'assets/img/work/kamp-lead.webp', alt: 'KAMP lead capture form sorting supplier and customer enquiries' },
+    ],
+  },
+  {
+    slug: 'ms-granites',
+    client: 'MS Granites',
+    sector: 'Granite and marble',
+    location: 'Tiruchengode',
+    url: 'https://www.msgranites.com',
+    title: 'A showroom website for a granite and marble supplier with its own quarries',
+    cover: 'marble',
+  },
+  {
+    slug: 'ero-impex',
+    client: 'Ero Impex',
+    sector: 'Cashew kernels',
+    location: 'Erode',
+    title: 'A digital presence for a cashew kernel supplier serving bulk buyers',
+    cover: 'cashew',
+  },
+  {
+    slug: 'chennimalai',
+    client: 'Chennimalai Andavar',
+    sector: 'Temple and devotees',
+    location: 'Chennimalai',
+    title: 'A website for the Chennimalai Andavar community',
+    cover: 'hill',
+  },
+];
+
+export const clients = [
+  'KAMP Info Services',
+  'Ero Impex',
+  'MS Granites',
+  'Chennimalai Andavar',
+  'Eternl Resilient Tech',
+  'CRERA',
+  'JanaVirucham',
+];
+
+export const stack = [
+  'React', 'Vite', 'Node.js', 'Laravel', 'PHP', 'Flutter', 'Python', 'MySQL', 'Firebase', 'Google Apps Script',
+];
+
 export const process = [
   { name: 'Talk to us', text: 'A free call to understand your business and what you need.' },
   { name: 'Plan and quote', text: 'A clear scope, timeline and fixed quote, with no surprises later.' },
