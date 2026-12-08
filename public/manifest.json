@@ -1,5 +1,5 @@
 {
-  "short_name": "Ero Edge Technologies Private Limited",
+  "short_name": "Ero Edge",
   "name": "Ero Edge Technologies Private Limited",
   "icons": [
     {
@@ -20,6 +20,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#000000",
+  "theme_color": "#0b1460",
   "background_color": "#ffffff"
 }

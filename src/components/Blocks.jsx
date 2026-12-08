@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { process, services, testimonials, faqs } from '../content.js';
+import { services, testimonials, faqs } from '../content.js';
 import { asset } from './usePageMeta.js';
 import Illustration, { HeroIllustration } from './Illustrations.jsx';
 
@@ -62,24 +62,6 @@ export function ServiceIndex({ heading = 'What we build', exclude }) {
               </li>
             ))}
         </ul>
-      </div>
-    </section>
-  );
-}
-
-export function Process() {
-  return (
-    <section className="section section-tint">
-      <div className="wrap">
-        <h2 className="section-title">How a project runs</h2>
-        <ol className="process">
-          {process.map((p) => (
-            <li key={p.name}>
-              <h3>{p.name}</h3>
-              <p>{p.text}</p>
-            </li>
-          ))}
-        </ol>
       </div>
     </section>
   );

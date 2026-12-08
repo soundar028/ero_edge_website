@@ -897,4 +897,3 @@ export default function Illustration({ name }) {
   return <Frame>{body}</Frame>;
 }
 
-export const hasIllustration = (name) => Boolean(art[name]);

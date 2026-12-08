@@ -67,28 +67,7 @@ function Cover({ kind, client }) {
       </div>
     );
   }
-  if (kind === 'cashew') {
-    return (
-      <div className="cover cover-cashew">
-        <svg viewBox="0 0 120 120" aria-hidden="true">
-          <path d="M84 22c-24-10-56 0-64 28-6 22 6 44 26 48 12 2 18-6 14-14-4-7-14-8-16-18-2-12 10-22 24-20 10 2 18 8 26 4 8-6 0-24-10-28Z" />
-        </svg>
-        <span className="cover-word">{client}</span>
-      </div>
-    );
-  }
-  return (
-    <div className="cover cover-hill">
-      <svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-        <circle cx="320" cy="60" r="26" className="sun" />
-        <path d="M0 240 L0 170 C 80 150, 140 100, 220 80 C 280 100, 330 140, 400 150 L400 240 Z" className="far" />
-        <path d="M0 240 L0 200 C 100 185, 180 160, 260 175 C 320 186, 360 200, 400 196 L400 240 Z" className="near" />
-        <rect x="212" y="62" width="16" height="18" className="temple" />
-        <path d="M208 62 L220 50 L232 62 Z" className="temple" />
-      </svg>
-      <span className="cover-word">{client}</span>
-    </div>
-  );
+  return null;
 }
 
 export function Work() {

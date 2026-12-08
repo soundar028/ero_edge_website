@@ -1597,53 +1597,6 @@ main {
   letter-spacing: 0.01em;
 }
 
-.cover-cashew {
-  background: #f3e3c3;
-  color: #5b3a12;
-}
-
-.cover-cashew {
-  place-items: center start;
-  padding-left: 1.5rem;
-}
-
-.cover-cashew svg {
-  inset: auto;
-  right: -4%;
-  bottom: -22%;
-  width: 44%;
-  height: auto;
-}
-
-.cover-cashew path {
-  fill: #e2c08a;
-  stroke: #c79b58;
-  stroke-width: 2;
-}
-
-.cover-hill {
-  background: linear-gradient(#ffb36b, #e2573b 70%);
-  color: var(--white);
-  place-items: end start;
-  padding: 1rem 1.25rem;
-}
-
-.cover-hill .sun {
-  fill: #ffe1a6;
-}
-
-.cover-hill .far {
-  fill: #8c2b2b;
-}
-
-.cover-hill .near {
-  fill: #4d1420;
-}
-
-.cover-hill .temple {
-  fill: #ffd27a;
-}
-
 .cover-shot {
   border: 1px solid var(--line);
 }
