@@ -1,0 +1,232 @@
+// All site copy lives here so it can be edited without touching layout code.
+
+export const company = {
+  name: 'Ero Edge Technologies',
+  legalName: 'Ero Edge Technologies Private Limited',
+  email: 'support@eroedgetechnologies.com',
+  phone: '+91 96981 43213',
+  phoneHref: 'tel:+919698143213',
+  whatsapp: '919698143213',
+  address: ['483, 3rd Floor, Block No. 18', 'Laakini Towers, Vasuki Street', 'Erode, Tamil Nadu'],
+  mapQuery: 'Ero Edge Technologies Private Limited, Erode',
+  social: [
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/ero-edge-technologies-private-limited' },
+    { label: 'Instagram', href: 'https://www.instagram.com/ero_edge_technologies/' },
+    { label: 'Facebook', href: 'https://www.facebook.com/p/Ero-Edge-Technologies-Private-Limited-61556438934930/' },
+  ],
+};
+
+export const whatsappLink = (text) =>
+  `https://wa.me/${company.whatsapp}?text=${encodeURIComponent(text)}`;
+
+// `path` keeps the old URLs (/Software, /Web …) so existing links and search results still work.
+export const services = [
+  {
+    slug: 'software',
+    path: '/Software',
+    name: 'Custom software',
+    short: 'Software built around how your business already works.',
+    ask: 'custom software for my business',
+    title: 'Custom software development',
+    metaTitle: 'Custom Software Development in Erode | Ero Edge Technologies',
+    metaDescription:
+      'Custom business software, ERP-style tools and legacy system upgrades, built by Ero Edge Technologies in Erode.',
+    intro:
+      'Spreadsheets, paper registers and off-the-shelf tools only go so far. We build software that fits the way your team actually works, from billing and inventory to production tracking and internal dashboards.',
+    offers: [
+      { name: 'Full-cycle development', text: 'We handle everything from the first requirement call to deployment and support.' },
+      { name: 'Custom business tools', text: 'Inventory, billing, CRM and reporting tools shaped around your process.' },
+      { name: 'Legacy system upgrades', text: 'We move ageing systems to a modern stack without losing your data.' },
+    ],
+    qualities: [
+      { name: 'Grows with you', text: 'Built to handle more users, branches and data as you expand.' },
+      { name: 'Secure by default', text: 'Role-based access, encrypted data and regular backups.' },
+      { name: 'Easy to use', text: 'Interfaces your staff can learn in an afternoon.' },
+    ],
+  },
+  {
+    slug: 'web',
+    path: '/Web',
+    name: 'Web applications',
+    short: 'Fast websites, portals and online stores that bring in enquiries.',
+    ask: 'a website or web application',
+    title: 'Web application development',
+    metaTitle: 'Web Application & Website Development | Ero Edge Technologies',
+    metaDescription:
+      'Responsive websites, customer portals and e-commerce stores built with modern frameworks by Ero Edge Technologies.',
+    intro:
+      'Your website is often the first place a customer meets you. We build fast, responsive sites, customer portals and online stores that look sharp on every phone and turn visits into enquiries.',
+    offers: [
+      { name: 'Custom web applications', text: 'Portals, booking systems and dashboards built for your exact need.' },
+      { name: 'Responsive websites', text: 'Company sites that load fast and work on every screen size.' },
+      { name: 'E-commerce', text: 'Secure online stores with payments, shipping and order management.' },
+    ],
+    qualities: [
+      { name: 'Built for search', text: 'Clean structure and page speed that search engines reward.' },
+      { name: 'Scales with demand', text: 'Handles seasonal traffic spikes without slowing down.' },
+      { name: 'Protected data', text: 'Secure hosting, HTTPS and safe handling of customer details.' },
+    ],
+  },
+  {
+    slug: 'mobile',
+    path: '/Mobile',
+    name: 'Mobile apps',
+    short: 'Android and iOS apps for your customers, staff or field teams.',
+    ask: 'a mobile app',
+    title: 'Mobile app development',
+    metaTitle: 'Android & iOS App Development | Ero Edge Technologies',
+    metaDescription:
+      'Android, iOS and cross-platform Flutter apps for customers, staff and field teams, built by Ero Edge Technologies.',
+    intro:
+      'Whether it is an ordering app for your customers or a tracking app for your sales team, we design and build mobile apps that are quick, reliable and simple to use.',
+    offers: [
+      { name: 'Android and iOS', text: 'Apps published to both the Play Store and the App Store.' },
+      { name: 'Cross-platform with Flutter', text: 'One codebase for both platforms, which saves time and cost.' },
+      { name: 'Native development', text: 'Platform-specific builds when you need maximum performance.' },
+    ],
+    qualities: [
+      { name: 'Clear interfaces', text: 'Screens designed around the few things users do most.' },
+      { name: 'Smooth on any phone', text: 'Tested on budget and flagship devices alike.' },
+      { name: 'Ready to scale', text: 'Backends that keep up as your user base grows.' },
+    ],
+  },
+  {
+    slug: 'ai',
+    path: '/AI',
+    name: 'AI solutions',
+    short: 'Chatbots, document reading and automation that save hours of manual work.',
+    ask: 'an AI solution',
+    title: 'Artificial intelligence',
+    metaTitle: 'AI Development & Automation Services | Ero Edge Technologies',
+    metaDescription:
+      'AI chatbots, document processing, computer vision and workflow automation for businesses, by Ero Edge Technologies.',
+    intro:
+      'AI is most useful when it takes repetitive work off your team. We build practical AI tools such as chat assistants that answer customer queries, systems that read invoices and forms, and vision models that inspect products.',
+    offers: [
+      { name: 'AI assistants and chatbots', text: 'Answer customer questions on your website or WhatsApp, day and night.' },
+      { name: 'Language and document AI', text: 'Pull data out of invoices, forms and emails automatically.' },
+      { name: 'Computer vision', text: 'Detect defects, count stock or read labels from camera images.' },
+    ],
+    qualities: [
+      { name: 'Insight from your data', text: 'Turn the records you already keep into decisions.' },
+      { name: 'Automation', text: 'Remove repetitive data entry and manual checks.' },
+      { name: 'Personalisation', text: 'Tailor offers and content to each customer.' },
+    ],
+  },
+  {
+    slug: 'ml',
+    path: '/ML',
+    name: 'Machine learning',
+    short: 'Forecasting and recommendations built on the data you already have.',
+    ask: 'a machine learning project',
+    title: 'Machine learning',
+    metaTitle: 'Machine Learning & Predictive Analytics | Ero Edge Technologies',
+    metaDescription:
+      'Demand forecasting, recommendation systems and pattern recognition built on your business data by Ero Edge Technologies.',
+    intro:
+      'Your sales history, production logs and customer records hold patterns worth acting on. We build machine learning models that forecast demand, recommend products and flag problems early.',
+    offers: [
+      { name: 'Predictive analytics', text: 'Forecast sales, demand and stock needs from historical data.' },
+      { name: 'Recommendation systems', text: 'Suggest the right product to the right customer.' },
+      { name: 'Pattern recognition', text: 'Spot anomalies, fraud or quality issues in large datasets.' },
+    ],
+    qualities: [
+      { name: 'Decisions backed by data', text: 'Clear reports your team can act on.' },
+      { name: 'Grows with your data', text: 'Models that adapt as your business changes.' },
+      { name: 'Keeps learning', text: 'Accuracy improves as more data comes in.' },
+    ],
+  },
+  {
+    slug: 'digital',
+    path: '/Digital',
+    name: 'Digital marketing',
+    short: 'SEO, social media and ads that get you found by the right customers.',
+    ask: 'help with digital marketing',
+    title: 'Digital marketing',
+    metaTitle: 'Digital Marketing, SEO & Social Media | Ero Edge Technologies',
+    metaDescription:
+      'SEO, social media marketing, Google and Meta ads and conversion optimisation by Ero Edge Technologies, Erode.',
+    intro:
+      'A good product still needs to be found. We help businesses grow online with search optimisation, social media and paid ads, and we measure every rupee spent.',
+    offers: [
+      { name: 'Search engine optimisation', text: 'Rank higher on Google and Google Maps for the searches that matter.' },
+      { name: 'Social media marketing', text: 'Consistent, on-brand content for Instagram, Facebook and LinkedIn.' },
+      { name: 'Google and Meta ads', text: 'Targeted campaigns that bring enquiries quickly.' },
+    ],
+    qualities: [
+      { name: 'Data-led strategy', text: 'Decisions based on analytics, not guesswork.' },
+      { name: 'Content that works', text: 'Posts, pages and videos that build trust.' },
+      { name: 'Conversion focus', text: 'More of your visitors become leads.' },
+    ],
+  },
+];
+
+export const process = [
+  { name: 'Talk to us', text: 'A free call to understand your business and what you need.' },
+  { name: 'Plan and quote', text: 'A clear scope, timeline and fixed quote, with no surprises later.' },
+  { name: 'Build and review', text: 'Working previews every week so you see progress as it happens.' },
+  { name: 'Launch and support', text: 'We go live together and stay on hand for fixes and updates.' },
+];
+
+export const testimonials = [
+  {
+    quote:
+      'Working with Ero Edge has been a game-changer for our project. Their commitment to excellence and timely delivery is commendable.',
+    name: 'Dr. Veeraragavan',
+    org: 'Eternl Resilient Tech',
+    logo: 'assets/img/testimonial/eternls.png',
+  },
+  {
+    quote:
+      'Ero Edge has consistently delivered outstanding results within the agreed timelines, without compromising on quality.',
+    name: 'Mr. Sankar Nagarajan',
+    org: 'Ero Impex',
+    logo: 'assets/img/testimonial/ero_impexs.png',
+  },
+  {
+    quote:
+      'The prompt completion of our project by the Ero Edge team was crucial to its success. Efficient communication and top-notch work.',
+    name: 'Mr. Santhosekumar',
+    org: 'CRERA',
+  },
+  {
+    quote:
+      'Ero Edge exceeded our expectations in every aspect. Their professionalism and attention to detail shine through in their work.',
+    name: 'Mr. Sengotuvel',
+    org: 'JanaVirucham',
+  },
+];
+
+export const faqs = [
+  {
+    q: 'How do I get started?',
+    a: 'Send us a WhatsApp message, call, or fill in the contact form. We will set up a short call to understand what you need and outline the next steps.',
+  },
+  {
+    q: 'Which industries do you work with?',
+    a: 'Manufacturing, export, textiles, healthcare, finance, retail and e-commerce, among others. We tailor every solution to the way that sector works.',
+  },
+  {
+    q: 'How long does a project take?',
+    a: 'A business website usually takes 2 to 4 weeks. Custom software and apps depend on scope; you will get a detailed timeline with your quote.',
+  },
+  {
+    q: 'How do you keep our data secure?',
+    a: 'We follow secure development practices at every stage, sign NDAs on request, and use encrypted hosting with regular backups.',
+  },
+  {
+    q: 'Do you support the software after launch?',
+    a: 'Yes. We offer maintenance plans that cover bug fixes, updates, hosting and small feature changes.',
+  },
+];
+
+export const jobs = [
+  { role: 'Software Developer (Flutter)', location: 'Erode', experience: '1 year' },
+  { role: 'Software Developer (Laravel)', location: 'Erode', experience: '1 to 3 years' },
+];
+
+export const values = [
+  { name: 'Transparency', text: 'Honest timelines and clear pricing build lasting trust with clients.' },
+  { name: 'Togetherness', text: 'We share problems and wins, and that is what makes the team strong.' },
+  { name: 'Trust', text: 'The foundation of every relationship, inside the team and out.' },
+];
