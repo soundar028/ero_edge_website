@@ -184,6 +184,30 @@ export const problems = [
 // Selected work. `featured` gets the large layout with screenshots.
 export const work = [
   {
+    slug: 'chennimalai',
+    featured: true,
+    client: 'Chennimalai Murugan Chit Fund',
+    sector: 'Chit funds',
+    location: 'Chennimalai',
+    title: 'A complete back office for a chit fund with hundreds of members',
+    challenge:
+      'Chit schemes run on weekly and monthly payments collected through dealers and sub-dealers, plus lot draws, prize deliveries and constant reminders. Keeping all of that in registers meant missed payments and late prizes.',
+    solution:
+      'A web admin console that handles schemes with slab instalments, the dealer to sub-dealer to customer chain, a payment register, lot entry and winners, inventory and delivery deadlines, and accounts. Payment confirmations and due reminders go out by SMS in Tamil.',
+    outcome:
+      'Collections, draws, deliveries and reminders run from one screen, and every member hears in Tamil the moment their payment is recorded.',
+    stack: ['React', 'Vite', 'Tamil SMS'],
+    images: [
+      { src: 'assets/img/work/chit-dashboard.webp', alt: 'Chit fund dashboard with alerts, scheme progress and collections' },
+      { src: 'assets/img/work/chit-sms.webp', alt: 'Send SMS screen with Tamil payment confirmation and reminder messages' },
+    ],
+    gallery: [
+      { src: 'assets/img/work/chit-customers.webp', alt: 'Customer list with Tamil names, products, places and status' },
+      { src: 'assets/img/work/chit-collections.webp', alt: 'Collections by month chart and members by status' },
+    ],
+    note: 'Screens shown with sample data.',
+  },
+  {
     slug: 'kamp',
     featured: true,
     client: 'KAMP Info Services',
@@ -221,22 +245,13 @@ export const work = [
     title: 'A trade website for a cashew, turmeric and dry bag importer and exporter',
     image: { src: 'assets/img/work/eroimpex-home.webp', alt: 'Ero Impex home page: Discover global cashew trade with us' },
   },
-  {
-    slug: 'chennimalai',
-    client: 'Chennimalai Andavar',
-    sector: 'Chit funds',
-    location: 'Chennimalai',
-    kind: 'Web application',
-    title: 'A web application to run and track chit funds',
-    cover: 'chit',
-  },
 ];
 
 export const clients = [
   'KAMP Info Services',
   'Ero Impex',
   'MS Granites',
-  'Chennimalai Andavar',
+  'Chennimalai Murugan Chit Fund',
   'Eternl Resilient Tech',
   'CRERA',
   'JanaVirucham',

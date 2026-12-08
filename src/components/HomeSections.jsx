@@ -98,8 +98,8 @@ export function Work() {
       <div className="wrap">
         <h2 className="section-title">Our work</h2>
 
-        {featured.map((w) => (
-          <article key={w.slug} className="case">
+        {featured.map((w, idx) => (
+          <article key={w.slug} className={`case${idx % 2 ? ' case-flip' : ''}`}>
             <div className="case-shots">
               {w.images.map((img, i) => (
                 <figure key={img.src} className={`shot shot-${i}`}>
@@ -107,6 +107,16 @@ export function Work() {
                   <img src={asset(img.src)} alt={img.alt} loading="lazy" />
                 </figure>
               ))}
+              {w.gallery && (
+                <div className="case-gallery">
+                  {w.gallery.map((img) => (
+                    <figure key={img.src} className="shot">
+                      <img src={asset(img.src)} alt={img.alt} loading="lazy" />
+                    </figure>
+                  ))}
+                </div>
+              )}
+              {w.note && <p className="case-note">{w.note}</p>}
             </div>
             <div className="case-body">
               <p className="case-meta">{w.client}, {w.location}</p>
