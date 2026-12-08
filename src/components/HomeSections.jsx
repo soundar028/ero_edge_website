@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { clients, problems, process, services, stack, work } from '../content.js';
 import { asset } from './usePageMeta.js';
+import Illustration from './Illustrations.jsx';
 
 export function ClientStrip() {
   // Rendered twice so the loop is seamless; the copy is hidden from screen readers.
@@ -215,8 +216,13 @@ export function ProcessTimeline() {
         <ol className="timeline" ref={ref}>
           {process.map((p) => (
             <li key={p.name}>
-              <h3>{p.name}</h3>
-              <p>{p.text}</p>
+              <div className="step-text">
+                <h3>{p.name}</h3>
+                <p>{p.text}</p>
+              </div>
+              <div className="step-art">
+                <Illustration name={p.name} />
+              </div>
             </li>
           ))}
         </ol>

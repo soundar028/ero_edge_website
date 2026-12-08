@@ -1,13 +1,21 @@
+import { useId } from 'react';
+
 // Spot illustrations for every service feature. Hand-built SVG in the brand palette
 // (navy ink, signal blue, mint, soft blue), so they stay sharp at any size and weigh almost nothing.
 // Colours come from CSS classes in styles.css (.il …).
 
-const Frame = ({ children }) => (
-  <svg className="il" viewBox="0 0 200 140" aria-hidden="true" focusable="false">
-    <rect className="il-bg" x="0" y="0" width="200" height="140" rx="14" />
-    {children}
-  </svg>
-);
+const Frame = ({ children }) => {
+  const id = useId();
+  return (
+    <svg className="il" viewBox="0 0 200 140" aria-hidden="true" focusable="false">
+      <clipPath id={id}><rect x="0" y="0" width="200" height="140" rx="14" /></clipPath>
+      <g clipPath={`url(#${id})`}>
+        <rect className="il-bg" x="0" y="0" width="200" height="140" />
+        {children}
+      </g>
+    </svg>
+  );
+};
 
 const Window = ({ x, y, w, h }) => (
   <g>
@@ -51,6 +59,73 @@ const Check = ({ cx, cy, r = 9 }) => (
 );
 
 const art = {
+  // ---------- How a project runs ----------
+  'Talk to us': (
+    <>
+      <Phone x={30} y={28} w={50} h={92} />
+      <circle className="il-mint" cx="55" cy="66" r="14" />
+      <path className="il-ink-s" d="M49 62c0 6 6 12 12 12l2-3-3-3-2 1c-2-1-4-3-5-5l1-2-3-3Z" />
+      <rect className="il-blue" x="92" y="30" width="80" height="26" rx="13" />
+      <path className="il-white-s" d="M104 43h50" />
+      <rect className="il-card" x="104" y="64" width="72" height="26" rx="13" />
+      <path className="il-line" d="M116 77h44" />
+      <rect className="il-mint" x="92" y="98" width="56" height="22" rx="11" />
+      <text className="il-tag" x="104" y="112">Free call</text>
+    </>
+  ),
+  'Plan and quote': (
+    <>
+      <path className="il-card" d="M36 18h70l14 14v92H36Z" />
+      <text className="il-field" x="46" y="38">Quote</text>
+      {[0, 1, 2].map((i) => (
+        <g key={i}>
+          <rect className="il-mint" x="46" y={50 + i * 16} width="9" height="9" rx="2" />
+          <path className="il-line" d={`M62 ${55 + i * 16}h44`} />
+        </g>
+      ))}
+      <path className="il-line" d="M46 102h64" />
+      <text className="il-num-s" x="46" y="116">Total ₹ fixed</text>
+      <rect className="il-card" x="128" y="44" width="52" height="56" rx="6" />
+      <rect className="il-ink" x="128" y="44" width="52" height="14" rx="6" />
+      <rect className="il-ink" x="128" y="52" width="52" height="6" />
+      {[0, 1, 2].map((c) => [0, 1].map((r) => (
+        <rect key={`${c}${r}`} className={c === 2 && r === 1 ? 'il-blue' : 'il-soft'} x={136 + c * 14} y={66 + r * 14} width="9" height="9" rx="2" />
+      )))}
+    </>
+  ),
+  'Build and review': (
+    <>
+      <Window x={24} y={22} w={120} h={92} />
+      <rect className="il-ink" x="24" y="34" width="44" height="80" />
+      <path className="il-mint-s" d="M32 48h22M38 60h24M38 72h16M32 84h26" />
+      <rect className="il-soft" x="76" y="44" width="58" height="22" rx="4" />
+      <rect className="il-blue" x="76" y="72" width="28" height="32" rx="4" />
+      <rect className="il-mint" x="108" y="72" width="26" height="32" rx="4" />
+      <circle className="il-pin" cx="150" cy="44" r="10" />
+      <text className="il-step" x="150" y="48">1</text>
+      <rect className="il-card" x="132" y="62" width="52" height="34" rx="8" />
+      <path className="il-line" d="M140 74h36M140 84h24" />
+      <text className="il-tag" x="24" y="128">Week 3 preview</text>
+    </>
+  ),
+  'Launch and support': (
+    <>
+      <path className="il-soft" d="M0 112c40-10 70 4 100-4s70-10 100 0v32H0Z" />
+      <g transform="rotate(35 82 64)">
+        <path className="il-card" d="M82 18c14 12 20 34 16 62H66c-4-28 2-50 16-62Z" />
+        <circle className="il-blue" cx="82" cy="46" r="8" />
+        <path className="il-blue" d="M66 66l-12 14h14ZM98 66l12 14H96Z" />
+        <path className="il-mint" d="M70 82h24l-6 18-6-8-6 8Z" />
+      </g>
+      <path className="il-arrow" d="M38 116c10-14 18-22 26-30" />
+      <rect className="il-mint" x="124" y="70" width="62" height="24" rx="12" />
+      <text className="il-tag" x="134" y="85">We're live</text>
+      <rect className="il-card" x="124" y="30" width="56" height="30" rx="8" />
+      <circle className="il-blue" cx="138" cy="45" r="6" />
+      <path className="il-line" d="M150 41h22M150 50h14" />
+    </>
+  ),
+
   // ---------- About ----------
   'Practical innovation': (
     <>
@@ -554,12 +629,18 @@ const art = {
 };
 
 // Larger hero scenes, one per service (wider canvas).
-const HeroFrame = ({ children }) => (
-  <svg className="il il-hero" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
-    <rect className="il-bg" x="0" y="0" width="320" height="220" rx="18" />
-    {children}
-  </svg>
-);
+const HeroFrame = ({ children }) => {
+  const id = useId();
+  return (
+    <svg className="il il-hero" viewBox="0 0 320 220" aria-hidden="true" focusable="false">
+      <clipPath id={id}><rect x="0" y="0" width="320" height="220" rx="18" /></clipPath>
+      <g clipPath={`url(#${id})`}>
+        <rect className="il-bg" x="0" y="0" width="320" height="220" />
+        {children}
+      </g>
+    </svg>
+  );
+};
 
 const heroes = {
 
