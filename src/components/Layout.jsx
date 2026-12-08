@@ -7,15 +7,15 @@ function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const servicesRef = useRef(null);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
   useEffect(() => {
     setMenuOpen(false);
     setServicesOpen(false);
-  }, [pathname]);
+  }, [pathname, hash]);
 
   useEffect(() => {
-    if (!servicesOpen) return;
+    if (!servicesOpen) return undefined;
     const close = (e) => {
       if (e.key === 'Escape' || (e.type === 'pointerdown' && !servicesRef.current?.contains(e.target))) {
         setServicesOpen(false);
@@ -30,51 +30,72 @@ function Header() {
   }, [servicesOpen]);
 
   const onServicePage = services.some((s) => s.path === pathname);
+  const pill = ({ isActive }) => `pill-link${isActive ? ' is-active' : ''}`;
 
   return (
     <header className="site-header">
-      <div className="wrap header-row">
+      <div className="bar">
         <Link to="/" className="brand" aria-label="Ero Edge Technologies home">
-          <img src={asset('assets/img/logo/ero_edge_logo_light.webp')} alt="Ero Edge Technologies" />
+          <img src={asset('assets/img/logo/ero_edge_logo.webp')} alt="Ero Edge Technologies" width="635" height="205" />
         </Link>
 
-        <button
-          className="menu-toggle"
-          aria-expanded={menuOpen}
-          aria-controls="site-nav"
-          onClick={() => setMenuOpen((o) => !o)}
-        >
-          {menuOpen ? 'Close' : 'Menu'}
-        </button>
-
         <nav id="site-nav" className={`site-nav${menuOpen ? ' is-open' : ''}`} aria-label="Main">
-          <div className="nav-services" ref={servicesRef}>
-            <button
-              className={`nav-link${onServicePage ? ' active' : ''}`}
-              aria-expanded={servicesOpen}
-              aria-controls="services-menu"
-              onClick={() => setServicesOpen((o) => !o)}
-            >
-              Services
-              <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
-                <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
-              </svg>
-            </button>
-            <ul id="services-menu" className={`services-menu${servicesOpen ? ' is-open' : ''}`}>
-              {services.map((s) => (
-                <li key={s.slug}>
-                  <NavLink to={s.path}>
-                    <strong>{s.name}</strong>
-                    <span>{s.short}</span>
-                  </NavLink>
-                </li>
-              ))}
-            </ul>
+          <div className="pill-track">
+            <NavLink to="/" end className={pill}>Home</NavLink>
+            <div className="nav-services" ref={servicesRef}>
+              <button
+                className={`pill-link${onServicePage ? ' is-active' : ''}`}
+                aria-expanded={servicesOpen}
+                aria-controls="services-menu"
+                onClick={() => setServicesOpen((o) => !o)}
+              >
+                Services
+                <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true">
+                  <path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+                </svg>
+              </button>
+              <ul id="services-menu" className={`services-menu${servicesOpen ? ' is-open' : ''}`}>
+                {services.map((s) => (
+                  <li key={s.slug}>
+                    <NavLink to={s.path}>
+                      <strong>{s.name}</strong>
+                      <span>{s.short}</span>
+                    </NavLink>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <a href={pathname === '/' ? '#work' : `${import.meta.env.VITE_HASH_ROUTER ? '#/' : '/'}#work`} className="pill-link">
+              Our work
+            </a>
+            <NavLink to="/About" className={pill}>About</NavLink>
+            <NavLink to="/Careers" className={pill}>Careers</NavLink>
+            <NavLink to="/Contact" className={pill}>Contact</NavLink>
           </div>
-          <NavLink to="/About" className="nav-link">About</NavLink>
-          <NavLink to="/Careers" className="nav-link">Careers</NavLink>
-          <NavLink to="/Contact" className="btn btn-mint nav-cta">Get a quote</NavLink>
         </nav>
+
+        <div className="bar-actions">
+          <a className="icon-btn" href={`mailto:${company.email}`} aria-label={`Email ${company.email}`}>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+              <path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+            </svg>
+          </a>
+          <Link to="/Contact" className="talk-btn">
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+              <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            Let’s talk
+          </Link>
+          <button
+            className="menu-toggle"
+            aria-expanded={menuOpen}
+            aria-controls="site-nav"
+            onClick={() => setMenuOpen((o) => !o)}
+          >
+            {menuOpen ? 'Close' : 'Menu'}
+          </button>
+        </div>
       </div>
     </header>
   );
