@@ -126,6 +126,52 @@ const art = {
     </>
   ),
 
+  // ---------- Privacy page ----------
+  Disclaimer: (
+    <>
+      <path className="il-card" d="M50 18h70l14 14v90H50Z" />
+      <path className="il-line" d="M62 46h58M62 58h58M62 70h40M62 82h58M62 94h30" />
+      <circle className="il-blue" cx="140" cy="94" r="22" />
+      <path className="il-white-s" d="M140 88v16" />
+      <circle className="il-white" cx="140" cy="81" r="2.6" />
+    </>
+  ),
+  'Privacy policy': (
+    <>
+      <rect className="il-card" x="30" y="26" width="92" height="92" rx="8" />
+      {['Name', 'Phone', 'Email'].map((l, i) => (
+        <g key={l}>
+          <text className="il-field" x="40" y={48 + i * 24}>{l}</text>
+          <rect className="il-soft" x="40" y={52 + i * 24} width="70" height="8" rx="3" />
+        </g>
+      ))}
+      <Shield x={150} y={34} />
+    </>
+  ),
+  'Linking policy': (
+    <>
+      <Window x={20} y={34} w={64} h={60} />
+      <rect className="il-soft" x="28" y="54" width="48" height="10" rx="3" />
+      <rect className="il-soft" x="28" y="70" width="32" height="10" rx="3" />
+      <Window x={116} y={46} w={64} h={60} />
+      <rect className="il-mint" x="124" y="66" width="48" height="10" rx="3" />
+      <rect className="il-soft" x="124" y="82" width="32" height="10" rx="3" />
+      <rect className="il-blue-ring" x="78" y="62" width="26" height="14" rx="7" transform="rotate(-20 91 69)" />
+      <rect className="il-blue-ring" x="96" y="68" width="26" height="14" rx="7" transform="rotate(-20 109 75)" />
+    </>
+  ),
+  'Copyrights and trademarks': (
+    <>
+      <circle className="il-blue" cx="84" cy="70" r="40" />
+      <circle className="il-bg" cx="84" cy="70" r="30" />
+      <path className="il-blue-s" d="M98 58a18 18 0 1 0 0 24" />
+      <rect className="il-mint" x="128" y="30" width="44" height="28" rx="6" />
+      <text className="il-badge" x="150" y="49">TM</text>
+      <rect className="il-card" x="128" y="76" width="44" height="28" rx="6" />
+      <text className="il-badge" x="150" y="95">®</text>
+    </>
+  ),
+
   // ---------- About ----------
   'Practical innovation': (
     <>
@@ -643,6 +689,25 @@ const HeroFrame = ({ children }) => {
 };
 
 const heroes = {
+
+  privacy: (
+    <>
+      <path className="il-card" d="M40 30h110l20 20v140H40Z" />
+      <text className="il-badge-dark" x="58" y="60" style={{ textAnchor: 'start' }}>Privacy policy</text>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <g key={i}>
+          <Check cx={62} cy={84 + i * 22} r={7} />
+          <path className="il-line" d={`M76 ${84 + i * 22}h${i % 2 ? 56 : 76}`} />
+        </g>
+      ))}
+      <g transform="translate(160 24) scale(1.6)">
+        <path className="il-blue" d="M30 0 58 10v24c0 22-12 38-28 46C14 72 2 56 2 34V10Z" />
+        <path className="il-ink-s" d="M30 0 58 10v24c0 22-12 38-28 46C14 72 2 56 2 34V10Z" />
+        <rect className="il-mint" x="19" y="34" width="22" height="18" rx="3" />
+        <path className="il-ink-s" d="M23 34v-6a7 7 0 0 1 14 0v6" />
+      </g>
+    </>
+  ),
 
   about: (
     <>

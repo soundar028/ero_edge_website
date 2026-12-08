@@ -2632,6 +2632,56 @@ address span {
 .il-step { font-size: 11px; font-weight: 800; fill: #fff; text-anchor: middle; }
 .il-step-dark { fill: var(--ink); }
 .il-label { font-size: 9px; font-weight: 700; fill: var(--ink); text-anchor: middle; }
+.il-blue-ring { fill: none; stroke: var(--blue); stroke-width: 5; }
 .il-badge { font-size: 9px; font-weight: 800; fill: var(--ink); text-anchor: middle; }
 .il-badge-dark { font-size: 11px; font-weight: 800; fill: var(--ink); text-anchor: middle; }
 .il-sparkle { fill: var(--mint); stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
+
+/* Privacy page: illustrated sections */
+.legal-sections {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2rem);
+}
+
+.legal-block {
+  display: grid;
+  grid-template-columns: minmax(160px, 240px) minmax(0, 1fr);
+  gap: 1.5rem clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.legal-block .il {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.legal-block h2 {
+  font-size: var(--step-2);
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.5rem;
+}
+
+.legal-block p {
+  color: var(--slate);
+  max-width: 68ch;
+}
+
+.legal-block p + p {
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .legal-block {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-block .il {
+    max-width: 260px;
+  }
+}
