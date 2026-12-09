@@ -64,7 +64,8 @@ Run `npm run build` and upload the **contents** of `dist/`.
 
 Each page exists as `dist/<Page>/index.html` and `dist/<Page>.html`, so `/Software` works on most hosts without extra setup:
 
-- **Netlify** and **Vercel**: work as-is (they serve `Software.html` for `/Software`).
+- **Vercel**: configured by `vercel.json` (Vite, `npm run build`, output `dist`, clean URLs). No dashboard changes needed.
+- **Netlify**: set the build command to `npm run build` and the publish directory to `dist`.
 - **Apache / cPanel**: works as-is through the `Software/` folder. Add `ErrorDocument 404 /404.html` to `.htaccess` for the custom not-found page.
 
 The contact form opens the visitor's email app with the enquiry filled in. To collect enquiries directly, connect a form service (for example Formspree or a Google Apps Script web app) in `src/pages/Contact.jsx`.
