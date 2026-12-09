@@ -154,8 +154,8 @@ export default function TransformHero() {
           <h1>We turn notebooks, spreadsheets and WhatsApp chats into software.</h1>
           <div className="hx-side">
             <p>
-              Ero Edge is a software company in Erode. We build custom software, websites, mobile apps and AI tools for
-              manufacturers, exporters and growing businesses.
+              Ero Edge Technologies is a software, website and mobile app development company in Erode, Tamil Nadu. We
+              build custom software, apps and AI tools for manufacturers, exporters and growing businesses.
             </p>
             <div className="hx-actions">
               <a className="btn btn-mint" href={whatsappLink('Hi Ero Edge, I would like to start a project.')}>

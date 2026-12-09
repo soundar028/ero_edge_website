@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { PageHero, Faq } from '../components/Blocks.jsx';
-import usePageMeta from '../components/usePageMeta.js';
 import { company, services, whatsappLink } from '../content.js';
 
 const mapsLink = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.mapQuery)}`;
@@ -43,10 +42,6 @@ function MapArt() {
 const empty = { name: '', phone: '', email: '', service: '', message: '' };
 
 export default function Contact() {
-  usePageMeta(
-    'Contact Ero Edge Technologies | Get a Quote',
-    'Talk to Ero Edge Technologies about your software, website, app or marketing project. Call, WhatsApp or email us in Erode.',
-  );
   const [form, setForm] = useState(empty);
   const [sent, setSent] = useState(false);
 

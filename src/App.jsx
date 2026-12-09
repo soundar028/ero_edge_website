@@ -12,23 +12,29 @@ import { services } from './content.js';
 // Static previews without server rewrites use hash URLs; production uses clean URLs.
 const Router = import.meta.env.VITE_HASH_ROUTER ? HashRouter : BrowserRouter;
 
+export function AppRoutes() {
+  return (
+    <Routes>
+      <Route element={<Layout />}>
+        <Route index element={<Home />} />
+        <Route path="Home" element={<Navigate to="/" replace />} />
+        {services.map((s) => (
+          <Route key={s.slug} path={s.path.slice(1)} element={<ServicePage service={s} />} />
+        ))}
+        <Route path="About" element={<About />} />
+        <Route path="Careers" element={<Careers />} />
+        <Route path="Contact" element={<Contact />} />
+        <Route path="Privacy" element={<Privacy />} />
+        <Route path="*" element={<NotFound />} />
+      </Route>
+    </Routes>
+  );
+}
+
 export default function App() {
   return (
     <Router>
-      <Routes>
-        <Route element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path="Home" element={<Navigate to="/" replace />} />
-          {services.map((s) => (
-            <Route key={s.slug} path={s.path.slice(1)} element={<ServicePage service={s} />} />
-          ))}
-          <Route path="About" element={<About />} />
-          <Route path="Careers" element={<Careers />} />
-          <Route path="Contact" element={<Contact />} />
-          <Route path="Privacy" element={<Privacy />} />
-          <Route path="*" element={<NotFound />} />
-        </Route>
-      </Routes>
+      <AppRoutes />
     </Router>
   );
 }

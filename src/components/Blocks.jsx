@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { services, testimonials, faqs } from '../content.js';
-import { asset } from './usePageMeta.js';
+import { areas, services, testimonials, faqs } from '../content.js';
+import { asset } from './asset.js';
 import Illustration, { HeroIllustration } from './Illustrations.jsx';
 
 export function PageHero({ title, intro, children, art }) {
@@ -96,18 +96,50 @@ export function Testimonials({ dark = false }) {
   );
 }
 
-export function Faq() {
+export function Faq({ items = faqs, title = 'Common questions', tint = true }) {
   return (
-    <section className="section section-tint">
+    <section className={`section${tint ? ' section-tint' : ''}`}>
       <div className="wrap faq-layout">
-        <h2 className="section-title">Common questions</h2>
+        <h2 className="section-title">{title}</h2>
         <div className="faq">
-          {faqs.map((f) => (
+          {items.map((f) => (
             <details key={f.q}>
               <summary>{f.q}</summary>
               <p>{f.a}</p>
             </details>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export function AreasServed() {
+  return (
+    <section className="section areas">
+      <div className="wrap areas-grid">
+        <div>
+          <h2 className="section-title">A software company in Erode, working across Tamil Nadu</h2>
+          <p className="prose">
+            Ero Edge Technologies is a software development company based in Erode. We build custom software,
+            websites, mobile apps and AI tools for manufacturers, textile and export businesses, traders, clinics
+            and service companies, and we meet clients in person around Erode or work online with businesses anywhere
+            in India.
+          </p>
+        </div>
+        <div>
+          <h3 className="areas-title">Places we work with businesses</h3>
+          <ul className="area-chips">
+            {areas.map((a) => (
+              <li key={a}>
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z" fill="currentColor" />
+                  <circle cx="12" cy="9" r="2.6" fill="#fff" />
+                </svg>
+                {a}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>

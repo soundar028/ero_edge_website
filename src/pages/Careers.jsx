@@ -1,13 +1,7 @@
 import { PageHero, FeatureCards } from '../components/Blocks.jsx';
-import usePageMeta from '../components/usePageMeta.js';
 import { company, jobs, values } from '../content.js';
 
 export default function Careers() {
-  usePageMeta(
-    'Careers at Ero Edge Technologies | Developer Jobs in Erode',
-    'Join Ero Edge Technologies in Erode. See open roles for Flutter and Laravel developers.',
-  );
-
   return (
     <>
       <PageHero

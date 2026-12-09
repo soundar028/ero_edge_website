@@ -28,9 +28,9 @@ export const services = [
     short: 'Software built around how your business already works.',
     ask: 'custom software for my business',
     title: 'Custom software development',
-    metaTitle: 'Custom Software Development in Erode | Ero Edge Technologies',
+    metaTitle: 'Custom Software Development Company in Erode, Tamil Nadu | Ero Edge',
     metaDescription:
-      'Custom business software, ERP-style tools and legacy system upgrades, built by Ero Edge Technologies in Erode.',
+      'Custom business software, ERP-style tools and legacy system upgrades for manufacturers, exporters and growing businesses in Erode, Coimbatore and Tiruppur.',
     intro:
       'Spreadsheets, paper registers and off-the-shelf tools only go so far. We build software that fits the way your team actually works, from billing and inventory to production tracking and internal dashboards.',
     offers: [
@@ -43,6 +43,20 @@ export const services = [
       { name: 'Secure by default', text: 'Role-based access, encrypted data and regular backups.' },
       { name: 'Easy to use', text: 'Interfaces your staff can learn in an afternoon.' },
     ],
+    faqs: [
+      {
+        q: 'How much does custom software cost?',
+        a: 'It depends on the number of screens, users and integrations. After a free call we send a fixed quote with a clear scope, so you know the full cost before we start.',
+      },
+      {
+        q: 'Can you connect the software to Tally or our existing tools?',
+        a: 'Yes. We regularly import and export data from Tally, Excel and other systems so your team does not have to type the same data twice.',
+      },
+      {
+        q: 'Will the software work on mobile phones too?',
+        a: 'Yes. Everything we build works in the browser on laptops, tablets and phones, and we can add a dedicated mobile app if your team needs one.',
+      },
+    ],
   },
   {
     slug: 'web',
@@ -51,9 +65,9 @@ export const services = [
     short: 'Fast websites, portals and online stores that bring in enquiries.',
     ask: 'a website or web application',
     title: 'Web application development',
-    metaTitle: 'Web Application & Website Development | Ero Edge Technologies',
+    metaTitle: 'Website & Web Application Development Company in Erode | Ero Edge',
     metaDescription:
-      'Responsive websites, customer portals and e-commerce stores built with modern frameworks by Ero Edge Technologies.',
+      'Fast, mobile-friendly websites, customer portals and e-commerce stores for businesses in Erode, Coimbatore, Tiruppur and across Tamil Nadu.',
     intro:
       'Your website is often the first place a customer meets you. We build fast, responsive sites, customer portals and online stores that look sharp on every phone and turn visits into enquiries.',
     offers: [
@@ -66,6 +80,20 @@ export const services = [
       { name: 'Scales with demand', text: 'Handles seasonal traffic spikes without slowing down.' },
       { name: 'Protected data', text: 'Secure hosting, HTTPS and safe handling of customer details.' },
     ],
+    faqs: [
+      {
+        q: 'How long does it take to build a business website?',
+        a: 'A typical company website takes 2 to 4 weeks from the first call to launch. Portals and online stores take longer, and you get a timeline with your quote.',
+      },
+      {
+        q: 'Will my website show up on Google?',
+        a: 'We build every site with clean page structure, fast loading and the right titles and descriptions, and we can set up your Google Business Profile so local customers find you.',
+      },
+      {
+        q: 'Can I update the website content myself?',
+        a: 'Yes. We can add an easy admin area for your text, photos, products and blog posts, or handle the updates for you on a maintenance plan.',
+      },
+    ],
   },
   {
     slug: 'mobile',
@@ -74,9 +102,9 @@ export const services = [
     short: 'Android and iOS apps for your customers, staff or field teams.',
     ask: 'a mobile app',
     title: 'Mobile app development',
-    metaTitle: 'Android & iOS App Development | Ero Edge Technologies',
+    metaTitle: 'Mobile App Development Company in Erode – Android & iOS | Ero Edge',
     metaDescription:
-      'Android, iOS and cross-platform Flutter apps for customers, staff and field teams, built by Ero Edge Technologies.',
+      'Android, iOS and Flutter apps for your customers, staff and field teams. Mobile app development by Ero Edge Technologies, Erode, Tamil Nadu.',
     intro:
       'Whether it is an ordering app for your customers or a tracking app for your sales team, we design and build mobile apps that are quick, reliable and simple to use.',
     offers: [
@@ -89,6 +117,20 @@ export const services = [
       { name: 'Smooth on any phone', text: 'Tested on budget and flagship devices alike.' },
       { name: 'Ready to scale', text: 'Backends that keep up as your user base grows.' },
     ],
+    faqs: [
+      {
+        q: 'Should I build for Android or iOS?',
+        a: 'Most businesses in Tamil Nadu start with Android because most customers use it. With Flutter we can build both from one codebase at little extra cost.',
+      },
+      {
+        q: 'Do you publish the app on the Play Store and App Store?',
+        a: 'Yes. We prepare the store listings, screenshots and privacy details and handle the submission on your developer accounts.',
+      },
+      {
+        q: 'Can the app work without internet?',
+        a: 'Yes. Apps for field teams can save work offline and sync automatically when the phone is back online.',
+      },
+    ],
   },
   {
     slug: 'ai',
@@ -97,9 +139,9 @@ export const services = [
     short: 'Chatbots, document reading and automation that save hours of manual work.',
     ask: 'an AI solution',
     title: 'Artificial intelligence',
-    metaTitle: 'AI Development & Automation Services | Ero Edge Technologies',
+    metaTitle: 'AI Development & Business Automation Services in Erode | Ero Edge',
     metaDescription:
-      'AI chatbots, document processing, computer vision and workflow automation for businesses, by Ero Edge Technologies.',
+      'AI chatbots for WhatsApp and websites, invoice and document reading, computer vision and workflow automation for businesses in Tamil Nadu.',
     intro:
       'AI is most useful when it takes repetitive work off your team. We build practical AI tools such as chat assistants that answer customer queries, systems that read invoices and forms, and vision models that inspect products.',
     offers: [
@@ -112,6 +154,20 @@ export const services = [
       { name: 'Automation', text: 'Remove repetitive data entry and manual checks.' },
       { name: 'Personalisation', text: 'Tailor offers and content to each customer.' },
     ],
+    faqs: [
+      {
+        q: 'Can you build a WhatsApp chatbot for my business?',
+        a: 'Yes. We build assistants that answer common customer questions on WhatsApp or your website and pass complex enquiries to your team.',
+      },
+      {
+        q: 'Is AI useful for a small or mid-sized business?',
+        a: 'Yes, when it removes repetitive work, such as reading invoices, answering the same questions or checking products. We start with one clear task and measure the time saved.',
+      },
+      {
+        q: 'Is our business data safe with AI tools?',
+        a: 'We choose providers and settings that do not use your data for training, and we keep sensitive information inside your own systems wherever possible.',
+      },
+    ],
   },
   {
     slug: 'ml',
@@ -120,9 +176,9 @@ export const services = [
     short: 'Forecasting and recommendations built on the data you already have.',
     ask: 'a machine learning project',
     title: 'Machine learning',
-    metaTitle: 'Machine Learning & Predictive Analytics | Ero Edge Technologies',
+    metaTitle: 'Machine Learning & Predictive Analytics Services | Ero Edge, Erode',
     metaDescription:
-      'Demand forecasting, recommendation systems and pattern recognition built on your business data by Ero Edge Technologies.',
+      'Demand forecasting, recommendation systems and anomaly detection built on your own business data by Ero Edge Technologies, Erode.',
     intro:
       'Your sales history, production logs and customer records hold patterns worth acting on. We build machine learning models that forecast demand, recommend products and flag problems early.',
     offers: [
@@ -135,6 +191,20 @@ export const services = [
       { name: 'Grows with your data', text: 'Models that adapt as your business changes.' },
       { name: 'Keeps learning', text: 'Accuracy improves as more data comes in.' },
     ],
+    faqs: [
+      {
+        q: 'How much data do we need for machine learning?',
+        a: 'Often less than you think. One or two years of sales, stock or production records is usually enough to start forecasting.',
+      },
+      {
+        q: 'What can machine learning predict for my business?',
+        a: 'Common uses are sales and demand forecasts, stock reorder levels, likely late payments and which products a customer will buy next.',
+      },
+      {
+        q: 'How do we see the results?',
+        a: 'We deliver predictions in a simple dashboard or inside the software your team already uses, with plain-language explanations.',
+      },
+    ],
   },
   {
     slug: 'digital',
@@ -143,9 +213,9 @@ export const services = [
     short: 'SEO, social media and ads that get you found by the right customers.',
     ask: 'help with digital marketing',
     title: 'Digital marketing',
-    metaTitle: 'Digital Marketing, SEO & Social Media | Ero Edge Technologies',
+    metaTitle: 'Digital Marketing & SEO Services in Erode | Ero Edge Technologies',
     metaDescription:
-      'SEO, social media marketing, Google and Meta ads and conversion optimisation by Ero Edge Technologies, Erode.',
+      'SEO, Google Business Profile, social media marketing and Google and Meta ads that bring enquiries to businesses in Erode and across Tamil Nadu.',
     intro:
       'A good product still needs to be found. We help businesses grow online with search optimisation, social media and paid ads, and we measure every rupee spent.',
     offers: [
@@ -157,6 +227,20 @@ export const services = [
       { name: 'Data-led strategy', text: 'Decisions based on analytics, not guesswork.' },
       { name: 'Content that works', text: 'Posts, pages and videos that build trust.' },
       { name: 'Conversion focus', text: 'More of your visitors become leads.' },
+    ],
+    faqs: [
+      {
+        q: 'How long does SEO take to show results?',
+        a: 'Local SEO and Google Business Profile improvements often show within weeks; competitive search terms usually take 3 to 6 months of steady work.',
+      },
+      {
+        q: 'Do you manage Google and Meta ads?',
+        a: 'Yes. We plan, run and optimise campaigns on Google, Facebook and Instagram, and report the enquiries and cost per lead every month.',
+      },
+      {
+        q: 'Can you help us get more Google reviews?',
+        a: 'Yes. We set up simple review requests by WhatsApp and SMS and help you reply to reviews professionally.',
+      },
     ],
   },
 ];
@@ -324,6 +408,12 @@ export const faqs = [
     q: 'Do you support the software after launch?',
     a: 'Yes. We offer maintenance plans that cover bug fixes, updates, hosting and small feature changes.',
   },
+];
+
+// Places we serve, used for local search content.
+export const areas = [
+  'Erode', 'Perundurai', 'Chennimalai', 'Bhavani', 'Gobichettipalayam', 'Tiruppur', 'Coimbatore',
+  'Salem', 'Namakkal', 'Tiruchengode', 'Karur', 'Chennai', 'Bengaluru',
 ];
 
 export const jobs = [

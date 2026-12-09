@@ -1,5 +1,4 @@
 import { PageHero, Testimonials, FeatureCards } from '../components/Blocks.jsx';
-import usePageMeta from '../components/usePageMeta.js';
 
 const strengths = [
   {
@@ -23,11 +22,6 @@ const commitments = [
 ];
 
 export default function About() {
-  usePageMeta(
-    'About Ero Edge Technologies | Software Company in Erode',
-    'Ero Edge Technologies is a software development company in Erode, Tamil Nadu, helping businesses grow with custom digital solutions.',
-  );
-
   return (
     <>
       <PageHero

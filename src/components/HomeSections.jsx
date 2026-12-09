@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { clients, problems, process, services, stack, work } from '../content.js';
-import { asset } from './usePageMeta.js';
+import { asset } from './asset.js';
 import Illustration, { HeroIllustration, Sketch } from './Illustrations.jsx';
 
 export function ClientStrip() {

@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { company, services, whatsappLink } from '../content.js';
-import { asset } from './usePageMeta.js';
+import { asset } from './asset.js';
+import { applyHead } from '../seo.js';
 
 // Goes to the "Our work" section on the home page from anywhere, without a hash URL
 // (hash URLs clash with the router in the static preview).
@@ -141,7 +142,7 @@ function Footer() {
 
         <div className="footer-grid">
           <div>
-            <h2 className="footer-title">Visit</h2>
+            <p className="footer-title">Visit</p>
             <address>
               {company.address.map((line) => (
                 <span key={line}>{line}</span>
@@ -150,7 +151,7 @@ function Footer() {
             <a href={company.phoneHref}>{company.phone}</a>
           </div>
           <div>
-            <h2 className="footer-title">Services</h2>
+            <p className="footer-title">Services</p>
             <ul>
               {services.map((s) => (
                 <li key={s.slug}><Link to={s.path}>{s.name}</Link></li>
@@ -158,7 +159,7 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h2 className="footer-title">Company</h2>
+            <p className="footer-title">Company</p>
             <ul>
               <li><Link to="/About">About us</Link></li>
               <li><Link to="/Careers">Careers</Link></li>
@@ -167,7 +168,7 @@ function Footer() {
             </ul>
           </div>
           <div>
-            <h2 className="footer-title">Follow</h2>
+            <p className="footer-title">Follow</p>
             <ul>
               {company.social.map((s) => (
                 <li key={s.label}>
@@ -178,7 +179,10 @@ function Footer() {
           </div>
         </div>
 
-        <p className="copyright">© {new Date().getFullYear()} {company.legalName}</p>
+        <p className="copyright">
+          © {new Date().getFullYear()} {company.legalName}. Software, website and mobile app development company in
+          Erode, Tamil Nadu.
+        </p>
       </div>
     </footer>
   );
@@ -186,6 +190,9 @@ function Footer() {
 
 export default function Layout() {
   const { pathname, state } = useLocation();
+  useEffect(() => {
+    applyHead(pathname);
+  }, [pathname]);
   useEffect(() => {
     if (state?.scrollTo) {
       requestAnimationFrame(() => document.getElementById(state.scrollTo)?.scrollIntoView({ block: 'start' }));

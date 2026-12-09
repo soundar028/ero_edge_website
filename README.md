@@ -16,13 +16,15 @@ Then open the address it prints (normally http://localhost:5173).
 | Command           | What it does                                  |
 | ----------------- | --------------------------------------------- |
 | `npm run dev`     | Local development server with live reload     |
-| `npm run build`   | Production build into `dist/`                 |
+| `npm run build`   | Production build into `dist/`, with every page prerendered to HTML, plus `sitemap.xml` and `robots.txt` |
 | `npm run preview` | Serves the `dist/` build locally to check it  |
 
 ## Where things live
 
 | Path | What it holds |
 | --- | --- |
+| `src/seo.js` | **SEO**: page titles, descriptions, canonical URLs, social-sharing tags and Google structured data (business, services, FAQs, breadcrumbs). Change the domain in `SITE_URL` here. |
+| `scripts/prerender.mjs` | Build step that writes each page as static HTML with its own SEO tags, plus the sitemap and robots.txt |
 | `src/content.js` | **All the text**: services, case studies, problems, process steps, testimonials, FAQs, jobs, contact details. Edit copy here. |
 | `src/components/Layout.jsx` | Header (plain at the top, floating pill on scroll), footer, WhatsApp button |
 | `src/components/TransformHero.jsx` | Home hero: the order book → dashboard → mobile app window |
@@ -44,14 +46,25 @@ Add an entry to the `art` map in `src/components/Illustrations.jsx` using the **
 Old URLs are kept so existing links and Google results keep working:
 `/Software`, `/Web`, `/Mobile`, `/AI`, `/ML`, `/Digital`, `/About`, `/Careers`, `/Contact`, `/Privacy`. `/Home` redirects to `/`.
 
+## SEO
+
+- Every page is **prerendered**: `dist/Software/index.html`, `dist/Contact/index.html` and so on contain the full page text and their own title, description, canonical link, Open Graph/Twitter tags and JSON-LD. Google and link previews (WhatsApp, LinkedIn, Facebook) read them without running JavaScript.
+- `dist/sitemap.xml` and `dist/robots.txt` are generated on each build.
+- `public/og-image.png` (1200×630) is the image shown when the site is shared.
+- To change a page's title or description, edit `src/seo.js` (service pages use `metaTitle` and `metaDescription` in `src/content.js`).
+
+After going live:
+1. Add the site in **Google Search Console** and submit `https://eroedgetechnologies.com/sitemap.xml`.
+2. Make sure the **Google Business Profile** website link points to `https://eroedgetechnologies.com/`.
+3. Test a page in Google's Rich Results Test and share a link on WhatsApp to check the preview.
+
 ## Deploying
 
-The site uses clean URLs, so the host must send every unknown path to `index.html` (single-page-app fallback):
+Run `npm run build` and upload the **contents** of `dist/`.
 
-- **Netlify**: add a `public/_redirects` file containing `/*  /index.html  200`
-- **Vercel**: works out of the box with the Vite preset
-- **Apache / cPanel**: add an `.htaccess` that rewrites missing files to `index.html`
+Each page exists as `dist/<Page>/index.html` and `dist/<Page>.html`, so `/Software` works on most hosts without extra setup:
 
-Build with `npm run build` and upload the contents of `dist/`.
+- **Netlify** and **Vercel**: work as-is (they serve `Software.html` for `/Software`).
+- **Apache / cPanel**: works as-is through the `Software/` folder. Add `ErrorDocument 404 /404.html` to `.htaccess` for the custom not-found page.
 
 The contact form opens the visitor's email app with the enquiry filled in. To collect enquiries directly, connect a form service (for example Formspree or a Google Apps Script web app) in `src/pages/Contact.jsx`.

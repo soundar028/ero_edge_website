@@ -1,13 +1,7 @@
 import { PageHero } from '../components/Blocks.jsx';
 import Illustration from '../components/Illustrations.jsx';
-import usePageMeta from '../components/usePageMeta.js';
 
 export default function Privacy() {
-  usePageMeta(
-    'Privacy Policy | Ero Edge Technologies',
-    'Privacy policy, disclaimer and linking policy for the Ero Edge Technologies website.',
-  );
-
   return (
     <>
       <PageHero art="privacy" title="Privacy policy" intro="How we handle information on this website, what we are responsible for, and how you may link to us." />

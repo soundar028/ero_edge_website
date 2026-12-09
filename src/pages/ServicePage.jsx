@@ -1,11 +1,9 @@
 import { Link } from 'react-router-dom';
-import { ServiceIndex, FeatureCards } from '../components/Blocks.jsx';
+import { ServiceIndex, FeatureCards, Faq } from '../components/Blocks.jsx';
 import { HeroIllustration } from '../components/Illustrations.jsx';
-import usePageMeta from '../components/usePageMeta.js';
 import { whatsappLink } from '../content.js';
 
 export default function ServicePage({ service }) {
-  usePageMeta(service.metaTitle, service.metaDescription);
   const message = `Hi Ero Edge, I need ${service.ask}. Can we talk?`;
 
   return (
@@ -39,6 +37,8 @@ export default function ServicePage({ service }) {
           <FeatureCards items={service.qualities} />
         </div>
       </section>
+
+      <Faq items={service.faqs} title={`${service.name}: common questions`} tint={false} />
 
       <ServiceIndex heading="Other services" exclude={service.slug} />
     </>
