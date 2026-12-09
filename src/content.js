@@ -164,18 +164,22 @@ export const services = [
 // "Sound familiar?" — everyday problems, each paired with what we build.
 export const problems = [
   {
+    id: 'orders',
     before: 'Orders arrive on WhatsApp and get buried in the chat.',
     after: 'An order system that logs every request and tracks it to delivery.',
   },
   {
+    id: 'stock',
     before: 'Stock is in a notebook only one person understands.',
     after: 'Live inventory the whole team can see, from the office or the floor.',
   },
   {
+    id: 'reports',
     before: 'Every Friday someone exports from Tally to make a report.',
     after: 'Dashboards that update themselves, on your laptop and your phone.',
   },
   {
+    id: 'leads',
     before: 'Your website hasn’t brought in a single enquiry this year.',
     after: 'A fast site that captures leads and sends them straight to your team.',
   },
@@ -234,7 +238,8 @@ export const work = [
     location: 'Tiruchengode',
     url: 'https://www.msgranites.com',
     title: 'A showroom website for a granite and marble supplier with its own quarries',
-    cover: 'marble',
+    image: { src: 'assets/img/work/msgranites-gallery.webp', alt: 'MS Granites gallery page with a marble interior header' },
+    side: { src: 'assets/img/work/msgranites-quarry.webp', alt: 'MS Granites gallery of quarry photos' },
   },
   {
     slug: 'ero-impex',
@@ -244,6 +249,7 @@ export const work = [
     url: 'https://www.eroimpex.com',
     title: 'A trade website for a cashew, turmeric and dry bag importer and exporter',
     image: { src: 'assets/img/work/eroimpex-home.webp', alt: 'Ero Impex home page: Discover global cashew trade with us' },
+    side: { src: 'assets/img/work/eroimpex-features.webp', alt: 'Ero Impex highlights: premium products, serving the world, trusted partner' },
   },
 ];
 

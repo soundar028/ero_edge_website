@@ -56,6 +56,7 @@ export function ServiceIndex({ heading = 'What we build', exclude }) {
             .map((s) => (
               <li key={s.slug}>
                 <Link to={s.path}>
+                  <span className="service-art"><HeroIllustration slug={s.slug} /></span>
                   <span className="service-name">{s.name}</span>
                   <span className="service-short">{s.short}</span>
                 </Link>

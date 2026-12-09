@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { clients, problems, process, services, stack, work } from '../content.js';
 import { asset } from './usePageMeta.js';
-import Illustration from './Illustrations.jsx';
+import Illustration, { HeroIllustration, Sketch } from './Illustrations.jsx';
 
 export function ClientStrip() {
   // Rendered twice so the loop is seamless; the copy is hidden from screen readers.
@@ -30,11 +30,17 @@ export function Problems() {
         <ul className="probs">
           {problems.map((p) => (
             <li key={p.before}>
-              <p className="prob-before">{p.before}</p>
+              <div className="prob-side prob-side-before">
+                <Sketch id={p.id} />
+                <p className="prob-before">{p.before}</p>
+              </div>
               <svg className="prob-arrow" viewBox="0 0 40 12" aria-hidden="true">
                 <path d="M0 6h36M31 1l6 5-6 5" fill="none" stroke="currentColor" strokeWidth="1.6" />
               </svg>
-              <p className="prob-after">{p.after}</p>
+              <div className="prob-side prob-side-after">
+                <Illustration name={`after-${p.id}`} />
+                <p className="prob-after">{p.after}</p>
+              </div>
             </li>
           ))}
         </ul>
@@ -52,18 +58,6 @@ function Cover({ kind, client }) {
           {Array.from({ length: 20 }, (_, i) => <span key={i} className={i < 13 ? 'is-paid' : ''} />)}
         </div>
         <span className="cover-word">{client}</span>
-      </div>
-    );
-  }
-  if (kind === 'marble') {
-    return (
-      <div className="cover cover-marble">
-        <svg viewBox="0 0 400 240" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M-10 60 C 80 40, 120 120, 200 90 S 330 30, 420 70" />
-          <path d="M-10 170 C 60 150, 140 210, 230 170 S 340 120, 420 160" />
-          <path d="M120 -10 C 140 60, 100 120, 160 250" className="thin" />
-        </svg>
-        <span className="cover-word serif">{client}</span>
       </div>
     );
   }
@@ -125,8 +119,17 @@ export function Work() {
           {rest.map((w) => (
             <li key={w.slug}>
               {w.image ? (
-                <div className="cover cover-shot">
-                  <img src={asset(w.image.src)} alt={w.image.alt} loading="lazy" />
+                <div className="mini-shots">
+                  <figure className="shot mini-main">
+                    <div className="shot-bar" aria-hidden="true"><i /><i /><i /></div>
+                    <img src={asset(w.image.src)} alt={w.image.alt} loading="lazy" />
+                  </figure>
+                  {w.side && (
+                    <figure className="shot mini-side">
+                      <div className="shot-bar" aria-hidden="true"><i /><i /><i /></div>
+                      <img src={asset(w.side.src)} alt={w.side.alt} loading="lazy" />
+                    </figure>
+                  )}
                 </div>
               ) : (
                 <Cover kind={w.cover} client={w.client} />
@@ -155,6 +158,7 @@ export function Capabilities() {
           {services.map((s) => (
             <li key={s.slug}>
               <Link to={s.path}>
+                <span className="service-art"><HeroIllustration slug={s.slug} /></span>
                 <span className="service-name">{s.name}</span>
                 <span className="service-short">{s.short}</span>
               </Link>

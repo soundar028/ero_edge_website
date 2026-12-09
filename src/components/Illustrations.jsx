@@ -59,6 +59,59 @@ const Check = ({ cx, cy, r = 9 }) => (
 );
 
 const art = {
+  // ---------- Home: "Sound familiar?" after-states ----------
+  'after-orders': (
+    <>
+      <Window x={22} y={20} w={156} h={100} />
+      {[['ORD-1042', 'Dispatched', 'il-mint'], ['ORD-1043', 'Packing', 'il-blue'], ['ORD-1044', 'New', 'il-soft']].map(([id, st, c], i) => (
+        <g key={id}>
+          <rect className="il-card" x="30" y={40 + i * 24} width="140" height="18" rx="4" />
+          <text className="il-field" x="36" y={52 + i * 24}>{id}</text>
+          <rect className={c} x="116" y={43 + i * 24} width="48" height="12" rx="6" />
+          <text className="il-tag" x="122" y={52 + i * 24}>{st}</text>
+        </g>
+      ))}
+    </>
+  ),
+  'after-stock': (
+    <>
+      <Window x={18} y={26} w={110} h={86} />
+      {[['Yarn', 78, 'il-mint'], ['W320', 34, 'il-pin'], ['Bags', 58, 'il-blue']].map(([l, w, c], i) => (
+        <g key={l}>
+          <text className="il-field" x="26" y={56 + i * 18}>{l}</text>
+          <rect className="il-soft" x="56" y={48 + i * 18} width="62" height="9" rx="4.5" />
+          <rect className={c} x="56" y={48 + i * 18} width={w * 0.62} height="9" rx="4.5" />
+        </g>
+      ))}
+      <Phone x={142} y={34} w={40} h={74} />
+      <rect className="il-pin" x="148" y="52" width="28" height="16" rx="4" />
+      <text className="il-tag" x="151" y="63" style={{ fill: '#fff' }}>Low!</text>
+      <path className="il-arrow" d="M130 70h10" />
+    </>
+  ),
+  'after-reports': (
+    <>
+      <Window x={22} y={20} w={156} h={100} />
+      <Bars x={40} base={108} heights={[22, 36, 30, 52, 44]} accent={3} />
+      <circle className="il-mint" cx="160" cy="44" r="12" />
+      <path className="il-ink-s" d="M154 44a6 6 0 1 1 2 4.5M154 49v-5h5" />
+      <text className="il-tag" x="128" y="68">Live</text>
+    </>
+  ),
+  'after-leads': (
+    <>
+      <rect className="il-card" x="22" y="22" width="84" height="96" rx="8" />
+      {[0, 1, 2].map((i) => <rect key={i} className="il-soft" x="32" y={36 + i * 18} width="64" height="10" rx="3" />)}
+      <rect className="il-blue" x="32" y="94" width="64" height="14" rx="7" />
+      <path className="il-arrow" d="M110 70h18" />
+      <path className="il-arrow-head" d="M124 64l7 6-7 6" />
+      <Phone x={138} y={30} w={44} h={82} />
+      <rect className="il-mint" x="143" y="48" width="34" height="28" rx="6" />
+      <text className="il-tag" x="148" y="60">New</text>
+      <text className="il-tag" x="148" y="70">lead</text>
+    </>
+  ),
+
   // ---------- How a project runs ----------
   'Talk to us': (
     <>
@@ -673,6 +726,56 @@ const art = {
     </>
   ),
 };
+
+
+// Hand-drawn "before" doodles for the problems strip: warm paper, wobbly ink.
+const sketches = {
+  orders: (
+    <>
+      <rect className="sk" x="34" y="10" width="52" height="96" rx="9" />
+      {[22, 36, 50, 64, 78].map((y, i) => (
+        <rect key={y} className="sk-fill" x={i % 2 ? 48 : 40} y={y} width="32" height="10" rx="5" />
+      ))}
+      <text className="sk-text" x="88" y="40" style={{ fontSize: 20 }}>99+</text>
+      <text className="sk-text" x="96" y="80">?</text>
+    </>
+  ),
+  stock: (
+    <>
+      <rect className="sk" x="26" y="14" width="68" height="88" rx="3" />
+      {[24, 34, 44, 54, 64, 74, 84, 94].map((y) => <circle key={y} className="sk-fill" cx="26" cy={y} r="2.5" />)}
+      <path className="sk" d="M36 34c8-3 16 3 24 0s16 2 24-1M36 50c10 2 14-3 22 0M36 66c6-2 14 3 24-1s10 2 18 0M40 82l30-6" />
+      <text className="sk-text" x="98" y="56">??</text>
+    </>
+  ),
+  reports: (
+    <>
+      <rect className="sk" x="14" y="20" width="76" height="70" rx="3" />
+      <path className="sk" d="M14 36h76M14 52h76M14 68h76M38 20v70M64 20v70" />
+      <circle className="sk" cx="104" cy="34" r="14" />
+      <path className="sk" d="M104 26v8l6 4" />
+      <text className="sk-text" x="92" y="74">Fri</text>
+    </>
+  ),
+  leads: (
+    <>
+      <rect className="sk" x="14" y="16" width="86" height="72" rx="4" />
+      <path className="sk" d="M14 30h86" />
+      <path className="sk" d="M30 48l26 18 26-18v26H30Z" />
+      <text className="sk-text" x="104" y="62">0</text>
+    </>
+  ),
+};
+
+export function Sketch({ id }) {
+  const body = sketches[id];
+  if (!body) return null;
+  return (
+    <svg className="sketch" viewBox="0 0 120 112" aria-hidden="true" focusable="false">
+      {body}
+    </svg>
+  );
+}
 
 // Larger hero scenes, one per service (wider canvas).
 const HeroFrame = ({ children }) => {
