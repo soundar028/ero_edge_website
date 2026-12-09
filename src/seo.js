@@ -3,7 +3,7 @@
 // (scripts/prerender.js writes these tags into each page's static HTML).
 import { areas, company, faqs, services } from './content.js';
 
-export const SITE_URL = 'https://eroedgetechnologies.com';
+export const SITE_URL = 'https://www.eroedgetechnologies.com';
 const OG_IMAGE = `${SITE_URL}/og-image.png`;
 
 const staticPages = {
