@@ -54,8 +54,8 @@ Old URLs are kept so existing links and Google results keep working:
 - To change a page's title or description, edit `src/seo.js` (service pages use `metaTitle` and `metaDescription` in `src/content.js`).
 
 After going live:
-1. Add the site in **Google Search Console** and submit `https://eroedgetechnologies.com/sitemap.xml`.
-2. Make sure the **Google Business Profile** website link points to `https://eroedgetechnologies.com/`.
+1. Add the site in **Google Search Console** and submit `https://www.eroedgetechnologies.com/sitemap.xml`.
+2. Make sure the **Google Business Profile** website link points to `https://www.eroedgetechnologies.com/`.
 3. Test a page in Google's Rich Results Test and share a link on WhatsApp to check the preview.
 
 ## Deploying
